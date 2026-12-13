@@ -1,5 +1,6 @@
 import { libraryRecipes } from '../../data/library'
 import { updateSettings } from '../../db/settings'
+import { BackupSection } from '../components/BackupSection'
 import { NumberField } from '../components/NumberField'
 import { ScreenHead } from '../components/ScreenHead'
 import { SlotEditor } from '../components/SlotEditor'
@@ -57,6 +58,9 @@ export function SettingsScreen() {
       <h2 className="section-title">Dagsmal</h2>
       <p className="muted small">Måltidene hver dag starter med. Du kan endre enkeltdager fra ukeplanen.</p>
       <SlotEditor slots={settings.slots} onChange={(slots) => updateSettings({ slots })} />
+
+      <h2 className="section-title">Sikkerhetskopi</h2>
+      <BackupSection />
 
       <h2 className="section-title">Om</h2>
       <section className="panel stack small">
