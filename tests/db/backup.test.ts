@@ -5,7 +5,7 @@ import { backupFileName, exportBackup, importBackup, parseBackup, type BackupV1 
 import { db } from '../../src/db/db'
 import { addMeal, setDayOverride } from '../../src/db/plan-repo'
 import { getPhoto, setPhoto } from '../../src/db/photos-repo'
-import { saveOwnRecipe } from '../../src/db/recipes-repo'
+import { commitSwap, saveOwnRecipe } from '../../src/db/recipes-repo'
 import { updateSettings } from '../../src/db/settings'
 import { setChecked } from '../../src/db/shopping-repo'
 
@@ -51,6 +51,15 @@ describe('backup', () => {
     const photo = await getPhoto(own.id)
     expect(photo?.type).toBe('image/jpeg')
     expect(new Uint8Array(await photo!.arrayBuffer())).toEqual(bytes)
+  })
+
+  it('alt appen kan lagre, kan gjenopprettes – også en egen versjon med over 5 kg av en ingrediens', async () => {
+    // Bytte-arket regner gram = vist mengde / skala, så 1500 g vist for 1 av 4 porsjoner blir 6000 g.
+    const big = await commitSwap({ recipe: own, index: 0, toFoodId: '03.205', grams: 6000 })
+    const text = JSON.stringify(await exportBackup())
+    await Promise.all(db.tables.map((t) => t.clear()))
+    await importBackup(parseBackup(text))
+    expect((await db.ownRecipes.get(big.id))?.ingredients[0].qty).toBe(6000)
   })
 
   it('import erstatter det som var der fra før', async () => {

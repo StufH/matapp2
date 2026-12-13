@@ -1,7 +1,6 @@
 import { z } from 'zod'
 import { toDateKey } from '../core/dates'
-import { CATEGORIES, MAIN_PROTEINS } from '../core/recipe-rules'
-import { IngredientInput } from '../core/recipe-schema'
+import { CATEGORIES, MAIN_PROTEINS, UNITS } from '../core/recipe-rules'
 import type { DayOverride, PlannedMeal, Recipe, Settings, ShoppingCheck } from '../core/types'
 import { db } from './db'
 import { getSettings } from './settings'
@@ -29,6 +28,13 @@ const SlotSchema = z.object({
   myPortion: z.number().positive(),
   forHousehold: z.boolean(),
 })
+// Bevisst løsere enn bibliotekets forfatterregler: alt appen selv kan lagre, må kunne gjenopprettes.
+const OwnIngredient = z.object({
+  foodId: z.string().min(1),
+  qty: z.number().positive().finite(),
+  unit: z.enum(UNITS as [string, ...string[]]),
+  note: z.string().optional(),
+})
 const BackupSchema = z.object({
   app: z.literal('matapp'),
   version: z.literal(1),
@@ -49,7 +55,7 @@ const BackupSchema = z.object({
       minutes: z.number(),
       servings: z.number().positive(),
       tags: z.array(z.string()),
-      ingredients: z.array(IngredientInput),
+      ingredients: z.array(OwnIngredient),
       steps: z.array(z.string()),
       source: z.literal('egen'),
       baseRecipeId: z.string().optional(),
