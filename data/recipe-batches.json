@@ -1,0 +1,22 @@
+[
+  { "file": "frokost-egg", "category": "frokost", "theme": "eggeretter: omelett, eggerøre, eggemuffins, shakshuka", "count": 25 },
+  { "file": "frokost-skyr-yoghurt", "category": "frokost", "theme": "bowls, overnight oats, smoothies med skyr/kvarg/cottage cheese", "count": 25 },
+  { "file": "frokost-havre-bakst", "category": "frokost", "theme": "grøt, proteinpannekaker, vafler, proteinbakst", "count": 25 },
+  { "file": "frokost-brod-wraps", "category": "frokost", "theme": "brødskiver/knekkebrød med pålegg, frokostwraps, toast", "count": 25 },
+  { "file": "lunsj-salater", "category": "lunsj", "theme": "matsalater med kylling, fisk, egg, bønner", "count": 25 },
+  { "file": "lunsj-wraps-sandwich", "category": "lunsj", "theme": "wraps, sandwicher, pitaer, quesadillas", "count": 25 },
+  { "file": "lunsj-supper", "category": "lunsj", "theme": "supper med høyt protein", "count": 25 },
+  { "file": "lunsj-bowls-matbokser", "category": "lunsj", "theme": "ris-/quinoa-bowls og matbokser som tåler kjøleskap", "count": 25 },
+  { "file": "lunsj-rask-varm", "category": "lunsj", "theme": "raske varme lunsjer under 15 min", "count": 20 },
+  { "file": "middag-kylling-asiatisk", "category": "middag", "theme": "kylling og kalkun med asiatiske smaker", "count": 25 },
+  { "file": "middag-kylling-vestlig", "category": "middag", "theme": "kylling og kalkun: italiensk, meksikansk, norsk", "count": 25 },
+  { "file": "middag-kjottdeig", "category": "middag", "theme": "kjøttdeig av storfe, kylling eller kalkun", "count": 25 },
+  { "file": "middag-storfe-svin-lam", "category": "middag", "theme": "biff, svinefilet, lam, pulled", "count": 25 },
+  { "file": "middag-laks-orret", "category": "middag", "theme": "laks og ørret", "count": 20 },
+  { "file": "middag-hvitfisk-skalldyr", "category": "middag", "theme": "torsk, sei, hyse, reker, scampi", "count": 25 },
+  { "file": "middag-pasta", "category": "middag", "theme": "proteinrike pastaretter", "count": 25 },
+  { "file": "middag-vegetar", "category": "middag", "theme": "bønner, linser, tofu, egg og ost", "count": 25 },
+  { "file": "middag-gryter-ovn", "category": "middag", "theme": "gryter, ovnsretter, langkok", "count": 25 },
+  { "file": "snacks-salte", "category": "snacks", "theme": "salte proteinsnacks", "count": 30 },
+  { "file": "snacks-sote-dessert", "category": "snacks", "theme": "søte snacks og proteindesserter", "count": 30 }
+]
