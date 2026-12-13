@@ -1,0 +1,1090 @@
+[
+  {
+    "id": "kyllingquesadilla-med-salsa",
+    "title": "Kyllingquesadilla med ost og salsa",
+    "category": "lunsj",
+    "mainProtein": "kylling",
+    "minutes": 15,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "ovn-fri"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.205",
+        "qty": 200,
+        "unit": "g",
+        "note": "i tynne strimler"
+      },
+      {
+        "foodId": "x.007",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "01.219",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.202",
+        "qty": 80,
+        "unit": "g"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Stek kyllingstrimlene i halvparten av oljen i 5 minutter til de er gjennomstekt.",
+      "Fordel kylling, salsa og revet ost på den ene halvdelen av hver tortilla, og brett dem sammen.",
+      "Stek quesadillaene i resten av oljen i 2–3 minutter på hver side til osten har smeltet.",
+      "Skjær i trekanter og server med litt ekstra salsa."
+    ]
+  },
+  {
+    "id": "eggestekt-ris-med-reker",
+    "title": "Eggestekt ris med reker og erter",
+    "category": "lunsj",
+    "mainProtein": "skalldyr",
+    "minutes": 12,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "asiatisk"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.387",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 4,
+        "unit": "stk"
+      },
+      {
+        "foodId": "05.254",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.027",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.113",
+        "qty": 2,
+        "unit": "stk",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.105",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Stek de frosne ertene og risen i en varm panne i 3 minutter.",
+      "Skyv risen til siden, og pisk eggene ut i pannen. Rør til de stivner.",
+      "Bland inn reker og vårløk, og varm i 2 minutter.",
+      "Smak til med soyasaus og sesamolje før servering."
+    ]
+  },
+  {
+    "id": "proteinpasta-med-tunfisk-og-tomat",
+    "title": "Proteinpasta med tunfisk og tomat",
+    "category": "lunsj",
+    "mainProtein": "blandet",
+    "minutes": 15,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "høyt protein"
+    ],
+    "ingredients": [
+      {
+        "foodId": "x.003",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "04.107",
+        "qty": 1,
+        "unit": "boks"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.163",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Kok proteinpastaen etter anvisningen på pakken.",
+      "Fres hvitløk i olivenolje i 1 minutt, og tilsett hakkede tomater og oregano.",
+      "La saucen småkoke i 5 minutter, og rør inn tunfisken.",
+      "Bland pastaen med saucen og server med en gang."
+    ]
+  },
+  {
+    "id": "halloumi-i-pita-med-hummus",
+    "title": "Stekt halloumi i pita med hummus",
+    "category": "lunsj",
+    "mainProtein": "meieri",
+    "minutes": 12,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "vegetar"
+    ],
+    "ingredients": [
+      {
+        "foodId": "01.270",
+        "qty": 200,
+        "unit": "g",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "05.188",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.679",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.010",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.069",
+        "qty": 2,
+        "unit": "stk",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.058",
+        "qty": 1,
+        "unit": "dl"
+      }
+    ],
+    "steps": [
+      "Stek halloumiskivene i en tørr panne i 2 minutter på hver side til de er gyllene.",
+      "Varm pitabrødene kort i brødristeren eller i pannen.",
+      "Smør hummus inni pitaene, og legg i salat, agurk og tomat.",
+      "Fyll med halloumi og server varm."
+    ]
+  },
+  {
+    "id": "stekt-ris-med-kylling-og-wok",
+    "title": "Stekt ris med kylling og wokgrønnsaker",
+    "category": "lunsj",
+    "mainProtein": "kylling",
+    "minutes": 15,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "asiatisk"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.205",
+        "qty": 200,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "05.254",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.106",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.108",
+        "qty": 1,
+        "unit": "ts",
+        "note": "revet"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Stek kyllingen i rapsolje i 5 minutter til den er gjennomstekt.",
+      "Tilsett wokgrønnsaker og ingefær, og stek i 3 minutter.",
+      "Ha i risen og varm gjennom. Skyv alt til siden og rør eggene til eggerøre i pannen.",
+      "Bland alt sammen og smak til med soyasaus."
+    ]
+  },
+  {
+    "id": "rask-rod-linsesuppe-med-feta",
+    "title": "Rask rød linsesuppe med feta",
+    "category": "lunsj",
+    "mainProtein": "belgvekster",
+    "minutes": 15,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "vegetar"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.184",
+        "qty": 200,
+        "unit": "g",
+        "note": "skylt"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.080",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.158",
+        "qty": 2,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.780",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.064",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.188",
+        "qty": 60,
+        "unit": "g",
+        "note": "smuldret"
+      },
+      {
+        "foodId": "10.100",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Fres løk, karri og tomatpuré i en kjele i 2 minutter.",
+      "Tilsett linser, buljongpulver og 6 dl vann, og kok i 10–12 minutter til linsene er møre.",
+      "Rør inn kokosmelk og spinat, og la det trekke i 1 minutt.",
+      "Server med smuldret feta på toppen."
+    ]
+  },
+  {
+    "id": "biffwok-med-brokkoli-og-nudler",
+    "title": "Biffwok med brokkoli og risnudler",
+    "category": "lunsj",
+    "mainProtein": "storfe",
+    "minutes": 15,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "asiatisk"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.056",
+        "qty": 250,
+        "unit": "g",
+        "note": "i tynne strimler"
+      },
+      {
+        "foodId": "06.018",
+        "qty": 150,
+        "unit": "g",
+        "note": "i buketter"
+      },
+      {
+        "foodId": "06.106",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "05.331",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "08.105",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Bløtlegg risnudlene i varmt vann etter anvisningen på pakken.",
+      "Stek biffstrimlene i en het wok i 2 minutter, og ta dem ut.",
+      "Wok brokkoli, wokgrønnsaker og hvitløk i 4 minutter.",
+      "Ha biffen og de avrente nudlene tilbake, og vend inn soyasaus og sesamolje."
+    ]
+  },
+  {
+    "id": "laks-i-panne-med-couscous-og-spinat",
+    "title": "Lakse-couscous med sitron og spinat",
+    "category": "lunsj",
+    "mainProtein": "laks",
+    "minutes": 15,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "omega-3"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.220",
+        "qty": 300,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "05.225",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.064",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.550",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "10.100",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Rør buljongpulver ut i 2 dl kokende vann, og hell det over couscousen. La den trekke tildekket i 5 minutter.",
+      "Stek laksebitene i olivenolje i 4–5 minutter.",
+      "Rør spinat inn i couscousen så den faller sammen.",
+      "Topp med laksen, og press over saft fra sitronen."
+    ]
+  },
+  {
+    "id": "torsk-med-chorizo-og-hvite-bonner",
+    "title": "Torsk med chorizo og hvite bønner",
+    "category": "lunsj",
+    "mainProtein": "hvitfisk",
+    "minutes": 15,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "spansk"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.038",
+        "qty": 300,
+        "unit": "g",
+        "note": "i store biter"
+      },
+      {
+        "foodId": "03.363",
+        "qty": 60,
+        "unit": "g",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.134",
+        "qty": 2.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.050",
+        "qty": 1,
+        "unit": "ss",
+        "note": "hakket"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Stek chorizo i olivenolje i 2 minutter til fettet renner.",
+      "Tilsett hvitløk, bønner og hakkede tomater, og la det koke i 3 minutter.",
+      "Legg torskebitene oppi, og la dem dampe tildekket i 5–6 minutter.",
+      "Dryss over persille og server."
+    ]
+  },
+  {
+    "id": "sitronsvinefilet-med-couscous",
+    "title": "Sitronsvinefilet med couscous og ruccola",
+    "category": "lunsj",
+    "mainProtein": "svin",
+    "minutes": 15,
+    "servings": 2,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.209",
+        "qty": 250,
+        "unit": "g",
+        "note": "i tynne skiver"
+      },
+      {
+        "foodId": "05.225",
+        "qty": 1.25,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.100",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.550",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "10.100",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Rør buljongpulver ut i 1,5 dl kokende vann, og hell det over couscousen. La den trekke i 5 minutter.",
+      "Stek svinefiletskivene i olivenolje i 2–3 minutter på hver side.",
+      "Riv skallet av sitronen og press ut saften. Vend begge inn i couscousen.",
+      "Server svinefilet på couscous med ruccola."
+    ]
+  },
+  {
+    "id": "kalkunbiffer-i-pita-med-tzatziki",
+    "title": "Kalkunbiffer i pita med tzatziki",
+    "category": "lunsj",
+    "mainProtein": "kalkun",
+    "minutes": 15,
+    "servings": 2,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.239",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "05.188",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.673",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.010",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.164",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Bland kalkunkjøttet med løk og paprikapulver, og form fire små biffer.",
+      "Stek bifferne i rapsolje i 4 minutter på hver side til de er gjennomstekt.",
+      "Varm pitabrødene, og fyll dem med tzatziki, agurk og biffer."
+    ]
+  },
+  {
+    "id": "scampi-pasta-med-hvitlok-og-chili",
+    "title": "Scampi-pasta med hvitløk og chili",
+    "category": "lunsj",
+    "mainProtein": "skalldyr",
+    "minutes": 15,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "italiensk"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.340",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "foodId": "05.016",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 3,
+        "unit": "fedd",
+        "note": "tynne skiver"
+      },
+      {
+        "foodId": "06.115",
+        "qty": 1,
+        "unit": "stk",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.050",
+        "qty": 2,
+        "unit": "ss",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.550",
+        "qty": 0.5,
+        "unit": "stk"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 2,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Kok pastaen etter anvisningen på pakken.",
+      "Fres hvitløk og chili i olivenolje i 1 minutt.",
+      "Tilsett scampi og stek i 3 minutter til de er rosa.",
+      "Vend pastaen inn i pannen med persille og en klem sitron."
+    ]
+  },
+  {
+    "id": "tofu-med-peanottsaus-og-nudler",
+    "title": "Stekt tofu med peanøttsaus og nudler",
+    "category": "lunsj",
+    "mainProtein": "tofu",
+    "minutes": 15,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "vegetar"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.704",
+        "qty": 300,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "05.331",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.197",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.559",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.603",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Bløtlegg risnudlene i varmt vann etter anvisningen på pakken.",
+      "Stek tofuen i rapsolje i 6 minutter til den er gyllen.",
+      "Rør peanøttsmør, soyasaus, limesaft og 2 ss varmt vann til en saus.",
+      "Bland nudler, edamame og tofu med sausen, og server varmt."
+    ]
+  },
+  {
+    "id": "tempeh-wok-med-cashew",
+    "title": "Tempeh-wok med paprika og cashew",
+    "category": "lunsj",
+    "mainProtein": "tofu",
+    "minutes": 15,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "vegansk"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.685",
+        "qty": 250,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.582",
+        "qty": 40,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.048",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i strimler"
+      },
+      {
+        "foodId": "06.018",
+        "qty": 150,
+        "unit": "g",
+        "note": "i buketter"
+      },
+      {
+        "foodId": "05.254",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Stek tempehen i rapsolje i 5 minutter til den er gyllenbrun.",
+      "Tilsett paprika og brokkoli, og wok i 4 minutter.",
+      "Ha i cashewnøtter og ris, og varm gjennom.",
+      "Smak til med soyasaus."
+    ]
+  },
+  {
+    "id": "paneer-karri-med-spinat",
+    "title": "Paneer-karri med spinat",
+    "category": "lunsj",
+    "mainProtein": "meieri",
+    "minutes": 15,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "vegetar"
+    ],
+    "ingredients": [
+      {
+        "foodId": "01.301",
+        "qty": 250,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.064",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "10.131",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.780",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Fres løk og hvitløk i rapsolje i 3 minutter.",
+      "Rør inn karripasta, hakkede tomater og kokosmelk, og la det småkoke i 5 minutter.",
+      "Ha i paneer og spinat, og la det varme i 3 minutter til spinaten faller sammen.",
+      "Server med brød eller ris."
+    ]
+  },
+  {
+    "id": "panini-med-kalkun-mozzarella-og-pesto",
+    "title": "Panini med kalkun, mozzarella og pesto",
+    "category": "lunsj",
+    "mainProtein": "kalkun",
+    "minutes": 10,
+    "servings": 2,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.342",
+        "qty": 4,
+        "unit": "skive"
+      },
+      {
+        "foodId": "03.323",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.138",
+        "qty": 100,
+        "unit": "g",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.144",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.069",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i skiver"
+      }
+    ],
+    "steps": [
+      "Smør pesto på to av brødskivene.",
+      "Legg på kalkun, mozzarella og tomat, og avslutt med de andre skivene.",
+      "Stek i en tørr panne eller i et vaffeljern i 3–4 minutter på hver side til osten har smeltet."
+    ]
+  },
+  {
+    "id": "eggepanne-med-potet-og-chorizo",
+    "title": "Eggepanne med potet, chorizo og paprika",
+    "category": "lunsj",
+    "mainProtein": "egg",
+    "minutes": 15,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "glutenfri"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.004",
+        "qty": 300,
+        "unit": "g",
+        "note": "i tynne skiver"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 5,
+        "unit": "stk"
+      },
+      {
+        "foodId": "03.363",
+        "qty": 80,
+        "unit": "g",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.048",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "01.200",
+        "qty": 20,
+        "unit": "g",
+        "note": "revet"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Stek potetskivene i olivenolje i 7 minutter til de er møre.",
+      "Tilsett chorizo og paprika, og stek i 2 minutter.",
+      "Pisk eggene og hell dem over. Rør forsiktig til de er nesten stivnet.",
+      "Dryss over parmesan og server rett fra pannen."
+    ]
+  },
+  {
+    "id": "makrell-i-tomat-pa-toast-med-speilegg",
+    "title": "Makrell i tomat på varm toast med speilegg",
+    "category": "lunsj",
+    "mainProtein": "blandet",
+    "minutes": 10,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "omega-3"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.378",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "05.342",
+        "qty": 4,
+        "unit": "skive"
+      },
+      {
+        "foodId": "06.034",
+        "qty": 1,
+        "unit": "ss",
+        "note": "hakket"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Rist brødskivene.",
+      "Stek eggene som speilegg i smør i 3 minutter.",
+      "Varm makrellen i tomat i en liten kjele i 2 minutter.",
+      "Legg makrell og speilegg på toasten, og dryss over gressløk."
+    ]
+  },
+  {
+    "id": "carbonara-med-proteinpasta-og-erter",
+    "title": "Carbonara med proteinpasta og erter",
+    "category": "lunsj",
+    "mainProtein": "egg",
+    "minutes": 15,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "italiensk"
+    ],
+    "ingredients": [
+      {
+        "foodId": "x.003",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "x.008",
+        "qty": 100,
+        "unit": "g",
+        "note": "i strimler"
+      },
+      {
+        "foodId": "01.200",
+        "qty": 30,
+        "unit": "g",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.027",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "12.111",
+        "qty": 1,
+        "unit": "klype"
+      }
+    ],
+    "steps": [
+      "Kok proteinpastaen etter anvisningen, og ha i erter de siste 2 minuttene. Spar litt kokevann.",
+      "Stek baconet sprøtt i en panne.",
+      "Pisk egg og parmesan sammen med pepper.",
+      "Vend pasta og bacon sammen med eggeblandingen og litt kokevann utenfor varmen til saucen blir kremet."
+    ]
+  },
+  {
+    "id": "krydret-lammedeig-med-bulgur-og-yoghurt",
+    "title": "Krydret lammedeig med bulgur og yoghurt",
+    "category": "lunsj",
+    "mainProtein": "lam",
+    "minutes": 15,
+    "servings": 2,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.479",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "foodId": "05.233",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "01.334",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.069",
+        "qty": 2,
+        "unit": "stk",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.010",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.266",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.050",
+        "qty": 1,
+        "unit": "ss",
+        "note": "hakket"
+      }
+    ],
+    "steps": [
+      "Kok bulguren i 3 dl lettsaltet vann i 10 minutter, og la den trekke.",
+      "Stek lammedeigen med spisskummen i en tørr panne i 6–7 minutter.",
+      "Bland tomat og agurk inn i bulguren.",
+      "Server lammedeig på bulgur med yoghurt og persille."
+    ]
+  }
+]

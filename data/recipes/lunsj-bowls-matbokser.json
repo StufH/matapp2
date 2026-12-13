@@ -1,0 +1,1813 @@
+[
+  {
+    "id": "teriyaki-kyllingbowl-med-jasminris",
+    "title": "Teriyaki-kyllingbowl med jasminris og edamame",
+    "category": "lunsj",
+    "mainProtein": "kylling",
+    "minutes": 30,
+    "servings": 2,
+    "tags": [
+      "meal prep",
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.205",
+        "qty": 300,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "05.306",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.197",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.036",
+        "qty": 1,
+        "unit": "stk",
+        "note": "strimlet"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.108",
+        "qty": 1,
+        "unit": "ts",
+        "note": "revet"
+      },
+      {
+        "foodId": "05.147",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.113",
+        "qty": 2,
+        "unit": "stk",
+        "note": "i ringer"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Kok jasminrisen etter anvisningen på pakken, og la den dampe under lokk.",
+      "Bland soyasaus, honning og revet ingefær i en liten skål.",
+      "Stek kyllingen i rapsolje på middels høy varme i 6–8 minutter til den er gjennomstekt.",
+      "Hell sausen over kyllingen og la den boble inn i 1–2 minutter til den glaserer.",
+      "Del risen, kyllingen, edamame og gulrot mellom to matbokser, og dryss over sesamfrø og vårløk."
+    ]
+  },
+  {
+    "id": "bibimbap-bowl-med-storfe-og-egg",
+    "title": "Bibimbap-bowl med storfe, spinat og egg",
+    "category": "lunsj",
+    "mainProtein": "storfe",
+    "minutes": 35,
+    "servings": 2,
+    "tags": [
+      "meal prep",
+      "koreansk"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.397",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "foodId": "05.212",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.064",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.036",
+        "qty": 1,
+        "unit": "stk",
+        "note": "strimlet"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "x.005",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.105",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "05.147",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Kok risen etter anvisningen på pakken.",
+      "Stek kjøttdeigen med hvitløk, halvparten av soyasausen og gochujang til den er gjennomstekt og smuldrete.",
+      "Surr spinat og gulrot i en panne med sesamolje og resten av soyasausen i 2 minutter.",
+      "Stek eggene som speilegg.",
+      "Fordel ris, kjøtt og grønnsaker i to boller, topp med speilegg og sesamfrø, og rør alt sammen før servering."
+    ]
+  },
+  {
+    "id": "quinoabowl-med-laks-og-avokado",
+    "title": "Quinoabowl med ovnsbakt laks og avokado",
+    "category": "lunsj",
+    "mainProtein": "laks",
+    "minutes": 30,
+    "servings": 2,
+    "tags": [
+      "ovn",
+      "meal prep",
+      "uten gluten"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.220",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.663",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.524",
+        "qty": 150,
+        "unit": "g",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.010",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.197",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.603",
+        "qty": 1,
+        "unit": "stk",
+        "note": "saft"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "05.147",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 200 °C.",
+      "Skyll quinoaen og kok den i dobbelt mengde vann i 12–15 minutter, og la den svelle under lokk.",
+      "Legg laksen på bakepapir, drypp over olivenolje og bak i 12 minutter.",
+      "Tin edamamebønnene i kokende vann i 2 minutter.",
+      "Fordel quinoa, laks i biter, avokado, agurk og edamame i to bokser, og drypp over soyasaus, limesaft og sesamfrø."
+    ]
+  },
+  {
+    "id": "burritobowl-med-kalkun-og-svarte-bonner",
+    "title": "Burritobowl med kalkun og svarte bønner",
+    "category": "lunsj",
+    "mainProtein": "kalkun",
+    "minutes": 30,
+    "servings": 2,
+    "tags": [
+      "meal prep",
+      "tex-mex"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.239",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "05.212",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.132",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.736",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "x.009",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.202",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.603",
+        "qty": 1,
+        "unit": "stk",
+        "note": "saft"
+      },
+      {
+        "foodId": "06.121",
+        "qty": 1,
+        "unit": "ss",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.048",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Kok risen etter anvisningen på pakken, og rør inn limesaft og koriander.",
+      "Stek kalkunkjøttet i rapsolje til det er gjennomstekt og smuldrete.",
+      "Rør inn tacokrydder og 1 dl vann, og la det koke inn i 3 minutter.",
+      "Varm bønner og mais i en liten kjele.",
+      "Del risen, kalkunen, bønnene, maisen og paprikaen mellom to bowls, og topp med salsa."
+    ]
+  },
+  {
+    "id": "kikert-og-quinoabowl-med-feta-og-tahini",
+    "title": "Kikert- og quinoabowl med feta og tahinidressing",
+    "category": "lunsj",
+    "mainProtein": "blandet",
+    "minutes": 25,
+    "servings": 2,
+    "tags": [
+      "meal prep",
+      "vegetar"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.663",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.128",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "01.188",
+        "qty": 100,
+        "unit": "g",
+        "note": "smuldret"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 2,
+        "unit": "stk",
+        "note": "kokte"
+      },
+      {
+        "foodId": "06.702",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.729",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.010",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.069",
+        "qty": 2,
+        "unit": "stk",
+        "note": "i båter"
+      },
+      {
+        "foodId": "06.050",
+        "qty": 2,
+        "unit": "ss",
+        "note": "hakket"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Skyll quinoaen og kok den i 12–15 minutter i dobbelt mengde vann.",
+      "Kok eggene i 8 minutter, avkjøl dem i kaldt vann og skrell dem.",
+      "Rør tahini, sitronsaft og 3 ss vann til en jevn dressing.",
+      "Surr kikertene i olivenolje i 4 minutter.",
+      "Fordel quinoa, kikerter, grønnsaker, feta og halverte egg i to bokser, og ha dressingen i et eget glass."
+    ]
+  },
+  {
+    "id": "poke-bowl-med-tunfisk-og-avokado",
+    "title": "Pokébowl med tunfisk, avokado og nori",
+    "category": "lunsj",
+    "mainProtein": "blandet",
+    "minutes": 25,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "hawaiisk"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.043",
+        "qty": 300,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "05.306",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.524",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.010",
+        "qty": 0.5,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.197",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.105",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.139",
+        "qty": 1,
+        "unit": "stk",
+        "note": "strimlet"
+      },
+      {
+        "foodId": "x.006",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "05.147",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Kok jasminrisen etter anvisningen på pakken og la den kjølne litt.",
+      "Bland tunfisk, soyasaus, sesamolje og sriracha, og la det trekke i 10 minutter i kjøleskapet.",
+      "Tin edamamebønnene i kokende vann i 2 minutter.",
+      "Skjær avokado og agurk i terninger.",
+      "Fordel risen i to boller, topp med tunfisk, grønnsaker, nori og sesamfrø."
+    ]
+  },
+  {
+    "id": "rekebowl-med-mango-og-lime",
+    "title": "Rekebowl med mango, lime og koriander",
+    "category": "lunsj",
+    "mainProtein": "skalldyr",
+    "minutes": 20,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "uten gluten"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.387",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "05.306",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.542",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.010",
+        "qty": 0.5,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.603",
+        "qty": 2,
+        "unit": "stk",
+        "note": "saft"
+      },
+      {
+        "foodId": "06.121",
+        "qty": 2,
+        "unit": "ss",
+        "note": "hakket"
+      },
+      {
+        "foodId": "x.004",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.115",
+        "qty": 1,
+        "unit": "stk",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.524",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Kok jasminrisen etter anvisningen på pakken.",
+      "Bland limesaft, fiskesaus, honning og chili til en dressing.",
+      "Tin rekene hvis de er frosne, og klapp dem tørre.",
+      "Bland mango, agurk, avokado og koriander i en bolle.",
+      "Del risen i to bowls, topp med reker og mangoblanding, og hell dressingen over."
+    ]
+  },
+  {
+    "id": "linsematboks-med-rokt-orret-og-quinoa",
+    "title": "Linsematboks med røkt ørret og quinoa",
+    "category": "lunsj",
+    "mainProtein": "hvitfisk",
+    "minutes": 20,
+    "servings": 2,
+    "tags": [
+      "meal prep",
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.260",
+        "qty": 200,
+        "unit": "g",
+        "note": "i biter"
+      },
+      {
+        "foodId": "06.130",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.663",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.057",
+        "qty": 1,
+        "unit": "stk",
+        "note": "kokt og i terninger"
+      },
+      {
+        "foodId": "06.064",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.334",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.729",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.008",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.120",
+        "qty": 1,
+        "unit": "ss",
+        "note": "hakket"
+      }
+    ],
+    "steps": [
+      "Skyll quinoaen og kok den i 12–15 minutter, og la den kjølne.",
+      "Skyll og dren linsene.",
+      "Rør sammen gresk yoghurt, sitronsaft, sennep og dill til en dressing.",
+      "Bland quinoa, linser, rødbete og spinat.",
+      "Fordel i to bokser, legg ørretbitene på toppen, og ha dressingen i et eget glass."
+    ]
+  },
+  {
+    "id": "indisk-kyllingkarri-med-basmatiris",
+    "title": "Indisk kyllingkarri med basmatiris",
+    "category": "lunsj",
+    "mainProtein": "kylling",
+    "minutes": 35,
+    "servings": 2,
+    "tags": [
+      "meal prep",
+      "karri"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.205",
+        "qty": 350,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "05.305",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.780",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "10.131",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.080",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.064",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.108",
+        "qty": 1,
+        "unit": "ts",
+        "note": "revet"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Kok basmatirisen etter anvisningen på pakken.",
+      "Fres løk, hvitløk og ingefær i rapsolje i 4 minutter.",
+      "Rør inn karripasta og tomatpuré, og la det steke i 1 minutt.",
+      "Tilsett kylling og kokosmelk, og la det småkoke i 12 minutter til kyllingen er gjennomkokt.",
+      "Vend inn spinaten, la den falle sammen, og del karrien og risen i to matbokser."
+    ]
+  },
+  {
+    "id": "chili-con-carne-matboks-med-ris",
+    "title": "Chili con carne-matboks med ris",
+    "category": "lunsj",
+    "mainProtein": "storfe",
+    "minutes": 40,
+    "servings": 2,
+    "tags": [
+      "meal prep",
+      "tex-mex"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.397",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "05.212",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.133",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "hakket"
+      },
+      {
+        "foodId": "x.009",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.736",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.080",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Fres løk og hvitløk i rapsolje i 3 minutter.",
+      "Stek kjøttdeigen i 5 minutter til den er gjennomstekt.",
+      "Rør inn tacokrydder og tomatpuré, og tilsett hakkede tomater, bønner og mais.",
+      "La chilien småkoke i 20 minutter, og rør innimellom.",
+      "Kok risen etter anvisningen på pakken, og del ris og chili i to matbokser."
+    ]
+  },
+  {
+    "id": "tofu-teriyakibowl-med-brun-ris",
+    "title": "Tofu-teriyakibowl med brun ris og brokkoli",
+    "category": "lunsj",
+    "mainProtein": "tofu",
+    "minutes": 35,
+    "servings": 2,
+    "tags": [
+      "vegetar",
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.704",
+        "qty": 400,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "05.021",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.018",
+        "qty": 250,
+        "unit": "g",
+        "note": "i buketter"
+      },
+      {
+        "foodId": "06.197",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.036",
+        "qty": 1,
+        "unit": "stk",
+        "note": "strimlet"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.108",
+        "qty": 1,
+        "unit": "ts",
+        "note": "revet"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "05.147",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Kok fullkornsrisen etter anvisningen på pakken.",
+      "Press tofuen tørr med et kjøkkenhåndkle og stek den sprø i rapsolje på middels høy varme i 8 minutter.",
+      "Damp brokkoli og edamamebønner i 3 minutter.",
+      "Bland soyasaus, honning og ingefær, hell det over tofuen og la den glaseres i 1–2 minutter.",
+      "Fordel risen, tofuen og grønnsakene i to bokser, og dryss over sesamfrø."
+    ]
+  },
+  {
+    "id": "gresk-kyllingbowl-med-quinoa-og-tzatziki",
+    "title": "Gresk kyllingbowl med quinoa og tzatziki",
+    "category": "lunsj",
+    "mainProtein": "kylling",
+    "minutes": 30,
+    "servings": 2,
+    "tags": [
+      "meal prep",
+      "uten gluten"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.205",
+        "qty": 300,
+        "unit": "g",
+        "note": "i strimler"
+      },
+      {
+        "foodId": "06.663",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.673",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.010",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.069",
+        "qty": 2,
+        "unit": "stk",
+        "note": "i båter"
+      },
+      {
+        "foodId": "06.611",
+        "qty": 0.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "01.188",
+        "qty": 60,
+        "unit": "g",
+        "note": "smuldret"
+      },
+      {
+        "foodId": "06.163",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.729",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Skyll quinoaen og kok den i 12–15 minutter i dobbelt mengde vann.",
+      "Vend kyllingen i olivenolje, oregano og sitronsaft.",
+      "Stek kyllingen i en varm panne i 6–8 minutter til den er gjennomstekt.",
+      "Del quinoaen i to bokser og legg på agurk, tomat, oliven og feta.",
+      "Topp med kylling og en god klatt tzatziki."
+    ]
+  },
+  {
+    "id": "kremet-rod-linsedal-med-ris",
+    "title": "Kremet rød linsedal med ris og yoghurt",
+    "category": "lunsj",
+    "mainProtein": "belgvekster",
+    "minutes": 30,
+    "servings": 2,
+    "tags": [
+      "vegetar",
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.184",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "05.212",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.701",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.108",
+        "qty": 1,
+        "unit": "ss",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.153",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.064",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.334",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Fres løk, hvitløk og ingefær i rapsolje i 3 minutter, og rør inn gurkemeie.",
+      "Tilsett linser, kokosmelk og 4 dl vann, og la det småkoke i 15–18 minutter til linsene er møre.",
+      "Kok risen etter anvisningen på pakken.",
+      "Vend inn spinaten og la den falle sammen.",
+      "Del risen og dalen i to bokser, og topp med gresk yoghurt."
+    ]
+  },
+  {
+    "id": "laks-teriyaki-matboks-med-ris-og-brokkoli",
+    "title": "Laksematboks med soya, ris og brokkoli",
+    "category": "lunsj",
+    "mainProtein": "laks",
+    "minutes": 30,
+    "servings": 2,
+    "tags": [
+      "ovn",
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.220",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "05.212",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.018",
+        "qty": 300,
+        "unit": "g",
+        "note": "i buketter"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.108",
+        "qty": 1,
+        "unit": "ts",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 1,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "05.147",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.105",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 200 °C, og kok risen etter anvisningen på pakken.",
+      "Bland soyasaus, honning, ingefær og hvitløk.",
+      "Legg laksen på en bakeplate, pensle med marinaden og bak i 12–14 minutter.",
+      "Legg brokkolien rundt laksen de siste 8 minuttene, og drypp over sesamolje.",
+      "Del ris, laks og brokkoli i to bokser, og strø over sesamfrø."
+    ]
+  },
+  {
+    "id": "meksikansk-quinoabox-med-kylling",
+    "title": "Meksikansk quinoabox med kylling og mais",
+    "category": "lunsj",
+    "mainProtein": "kylling",
+    "minutes": 30,
+    "servings": 2,
+    "tags": [
+      "meal prep",
+      "tex-mex"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.205",
+        "qty": 300,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.663",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.132",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.736",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.048",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "x.009",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.603",
+        "qty": 1,
+        "unit": "stk",
+        "note": "saft"
+      },
+      {
+        "foodId": "06.121",
+        "qty": 1,
+        "unit": "ss",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Skyll quinoaen og kok den i 12–15 minutter i dobbelt mengde vann.",
+      "Stek kyllingen med tacokrydder i rapsolje i 6–8 minutter til den er gjennomstekt.",
+      "Bland bønner, mais, paprika og løk i en bolle med limesaft og koriander.",
+      "Rør quinoaen inn i grønnsaksblandingen.",
+      "Fordel i to bokser og legg kyllingen på toppen."
+    ]
+  },
+  {
+    "id": "stekt-ris-med-egg-og-skinke",
+    "title": "Stekt ris med egg, skinke og erter",
+    "category": "lunsj",
+    "mainProtein": "egg",
+    "minutes": 20,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.254",
+        "qty": 400,
+        "unit": "g",
+        "note": "kald"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 4,
+        "unit": "stk"
+      },
+      {
+        "foodId": "03.103",
+        "qty": 120,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.027",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.036",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.113",
+        "qty": 2,
+        "unit": "stk",
+        "note": "i ringer"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.105",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Varm rapsolje i en stor panne, og stek gulrot og erter i 3 minutter.",
+      "Skyv grønnsakene til siden, og lag eggerøre av eggene i pannen.",
+      "Tilsett skinke og kokt ris, og stek på høy varme i 4–5 minutter til risen er varm og litt sprø.",
+      "Smak til med soyasaus og sesamolje.",
+      "Strø over vårløk, og del i to matbokser."
+    ]
+  },
+  {
+    "id": "hoisin-svinefilet-med-ris-og-pak-choi",
+    "title": "Hoisin-svinefilet med ris og pak choi",
+    "category": "lunsj",
+    "mainProtein": "svin",
+    "minutes": 30,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.209",
+        "qty": 300,
+        "unit": "g",
+        "note": "i strimler"
+      },
+      {
+        "foodId": "05.212",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.175",
+        "qty": 200,
+        "unit": "g",
+        "note": "i biter"
+      },
+      {
+        "foodId": "10.197",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.108",
+        "qty": 1,
+        "unit": "ts",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "05.147",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Kok risen etter anvisningen på pakken.",
+      "Bland hoisinsaus, soyasaus, ingefær og hvitløk.",
+      "Stek svinefiletstrimlene i rapsolje på høy varme i 4–5 minutter.",
+      "Tilsett pak choi og sausen, og la det koke i 2 minutter.",
+      "Del risen og svinekjøttet i to matbokser, og strø over sesamfrø."
+    ]
+  },
+  {
+    "id": "tempeh-og-sotpotetbowl-med-quinoa",
+    "title": "Tempeh- og søtpotetbowl med quinoa og grønnkål",
+    "category": "lunsj",
+    "mainProtein": "blandet",
+    "minutes": 40,
+    "servings": 2,
+    "tags": [
+      "ovn",
+      "vegetar"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.685",
+        "qty": 250,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.136",
+        "qty": 300,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.663",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.035",
+        "qty": 100,
+        "unit": "g",
+        "note": "rørt"
+      },
+      {
+        "foodId": "06.702",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.729",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.164",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 200 °C.",
+      "Vend søtpotet og tempeh i olivenolje, paprikapulver og soyasaus, og bak på en plate i 25 minutter.",
+      "Skyll quinoaen og kok den i 12–15 minutter.",
+      "Masser grønnkålen med sitronsaft og tahini til den blir myk.",
+      "Fordel quinoa, grønnkål, søtpotet og tempeh i to bowls."
+    ]
+  },
+  {
+    "id": "cottage-cheese-quinoabowl-med-rodbeter",
+    "title": "Cottage cheese-quinoabowl med rødbeter og valnøtter",
+    "category": "lunsj",
+    "mainProtein": "meieri",
+    "minutes": 20,
+    "servings": 2,
+    "tags": [
+      "vegetar",
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "01.028",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.663",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.077",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 2,
+        "unit": "stk",
+        "note": "kokte"
+      },
+      {
+        "foodId": "06.560",
+        "qty": 30,
+        "unit": "g",
+        "note": "grovhakket"
+      },
+      {
+        "foodId": "06.064",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.729",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.111",
+        "qty": 1,
+        "unit": "klype"
+      }
+    ],
+    "steps": [
+      "Skyll quinoaen og kok den i 12–15 minutter, og la den kjølne.",
+      "Kok eggene i 8 minutter, avkjøl og skrell dem.",
+      "Bland quinoa, spinat, olivenolje, sitronsaft og pepper.",
+      "Fordel quinoaen i to bokser, og topp med cottage cheese, rødbeter og halverte egg.",
+      "Strø over valnøtter like før servering."
+    ]
+  },
+  {
+    "id": "thai-basilikum-kylling-med-jasminris",
+    "title": "Thai-kylling med chili og jasminris",
+    "category": "lunsj",
+    "mainProtein": "kylling",
+    "minutes": 25,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "thai"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.366",
+        "qty": 350,
+        "unit": "g"
+      },
+      {
+        "foodId": "05.306",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.098",
+        "qty": 150,
+        "unit": "g",
+        "note": "i biter"
+      },
+      {
+        "foodId": "06.115",
+        "qty": 1,
+        "unit": "stk",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 3,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "x.004",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.111",
+        "qty": 1,
+        "unit": "dl",
+        "note": "revet"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Kok jasminrisen etter anvisningen på pakken.",
+      "Stek kyllingkjøttdeigen i rapsolje på høy varme til den er gjennomstekt.",
+      "Tilsett chili, hvitløk og aspargesbønner, og stek i 3 minutter.",
+      "Smak til med fiskesaus og soyasaus, og vend inn basilikum.",
+      "Stek eggene som speilegg, og server over ris og kylling i to bokser eller boller."
+    ]
+  },
+  {
+    "id": "lammekoftebowl-med-ris-og-tzatziki",
+    "title": "Lammekoftebowl med ris og tzatziki",
+    "category": "lunsj",
+    "mainProtein": "lam",
+    "minutes": 35,
+    "servings": 2,
+    "tags": [
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.479",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "05.305",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.673",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.010",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.069",
+        "qty": 2,
+        "unit": "stk",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.266",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.050",
+        "qty": 2,
+        "unit": "ss",
+        "note": "hakket"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Bland lammekjøttdeig, revet løk, spisskummen og halvparten av persillen, og form små kofter.",
+      "Stek koftene i olivenolje i 8–10 minutter til de er gjennomstekt.",
+      "Kok basmatirisen etter anvisningen på pakken.",
+      "Bland agurk, tomat og resten av persillen.",
+      "Del risen, koftene og salaten i to bokser, og topp med tzatziki."
+    ]
+  },
+  {
+    "id": "tunfisk-og-quinoamatboks-med-hvite-bonner",
+    "title": "Tunfisk- og quinoamatboks med hvite bønner",
+    "category": "lunsj",
+    "mainProtein": "blandet",
+    "minutes": 20,
+    "servings": 2,
+    "tags": [
+      "meal prep",
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.108",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.663",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.134",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.752",
+        "qty": 150,
+        "unit": "g",
+        "note": "halverte"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "tynne skiver"
+      },
+      {
+        "foodId": "06.050",
+        "qty": 2,
+        "unit": "ss",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.729",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.129",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Skyll quinoaen og kok den i 12–15 minutter, og la den kjølne.",
+      "Skyll og dren hvite bønner og tunfisk.",
+      "Rør sammen olivenolje, sitronsaft og kapers.",
+      "Bland quinoa, bønner, tomater, løk og persille med dressingen.",
+      "Del i to bokser og topp med tunfisken."
+    ]
+  },
+  {
+    "id": "satay-kyllingbowl-med-peanottsaus",
+    "title": "Satay-kyllingbowl med peanøttsaus og jasminris",
+    "category": "lunsj",
+    "mainProtein": "kylling",
+    "minutes": 30,
+    "servings": 2,
+    "tags": [
+      "meal prep",
+      "thai"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.205",
+        "qty": 300,
+        "unit": "g",
+        "note": "i strimler"
+      },
+      {
+        "foodId": "05.306",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.559",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.780",
+        "qty": 0.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.603",
+        "qty": 1,
+        "unit": "stk",
+        "note": "saft"
+      },
+      {
+        "foodId": "06.010",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "i staver"
+      },
+      {
+        "foodId": "06.036",
+        "qty": 1,
+        "unit": "stk",
+        "note": "strimlet"
+      },
+      {
+        "foodId": "x.006",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Kok jasminrisen etter anvisningen på pakken.",
+      "Stek kyllingstrimlene i rapsolje i 6–8 minutter til de er gjennomstekt.",
+      "Varm peanøttsmør, kokosmelk, halvparten av soyasausen, sriracha og limesaft i en liten kjele til sausen er jevn.",
+      "Vend kyllingen i halvparten av sausen.",
+      "Del risen, kyllingen, agurk og gulrot i to bokser, og ha resten av sausen i et eget glass."
+    ]
+  },
+  {
+    "id": "torsk-i-tomatsaus-med-ris",
+    "title": "Torsk i tomatsaus med oliven og ris",
+    "category": "lunsj",
+    "mainProtein": "hvitfisk",
+    "minutes": 30,
+    "servings": 2,
+    "tags": [
+      "meal prep",
+      "uten gluten"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.038",
+        "qty": 350,
+        "unit": "g",
+        "note": "i biter"
+      },
+      {
+        "foodId": "05.212",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.611",
+        "qty": 0.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.129",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.111",
+        "qty": 1,
+        "unit": "ss",
+        "note": "hakket"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Kok risen etter anvisningen på pakken.",
+      "Fres løk og hvitløk i olivenolje i 3 minutter.",
+      "Tilsett hakkede tomater, oliven og kapers, og la sausen småkoke i 8 minutter.",
+      "Legg torskebitene i sausen og la dem trekke under lokk i 6–8 minutter til fisken er gjennomkokt.",
+      "Strø over basilikum, og del ris og fisk i to matbokser."
+    ]
+  },
+  {
+    "id": "kalkunboller-med-quinoa-og-tomatsaus",
+    "title": "Kalkunboller med quinoa og tomatsaus",
+    "category": "lunsj",
+    "mainProtein": "kalkun",
+    "minutes": 40,
+    "servings": 2,
+    "tags": [
+      "meal prep",
+      "ovn"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.239",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "05.003",
+        "qty": 0.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.663",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.085",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.163",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "01.200",
+        "qty": 20,
+        "unit": "g",
+        "note": "revet"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 200 °C.",
+      "Bland kalkunkjøtt, egg, havregryn, oregano og halvparten av hvitløken, og form 10–12 boller.",
+      "Stek bollene i ovnen i 15–18 minutter til de er gjennomstekt.",
+      "Kok tomater, squash og resten av hvitløken i olivenolje i 10 minutter, og skyll og kok quinoaen i 12–15 minutter.",
+      "Del quinoa, boller og saus i to bokser, og strø over parmesan."
+    ]
+  }
+]

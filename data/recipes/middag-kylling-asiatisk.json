@@ -1,0 +1,1904 @@
+[
+  {
+    "id": "teriyaki-kylling-med-jasminris",
+    "title": "Teriyakikylling med jasminris",
+    "category": "middag",
+    "mainProtein": "kylling",
+    "minutes": 30,
+    "servings": 4,
+    "tags": [
+      "rask",
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.205",
+        "qty": 700,
+        "unit": "g",
+        "note": "i biter"
+      },
+      {
+        "foodId": "05.306",
+        "qty": 4,
+        "unit": "dl"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 5,
+        "unit": "ss"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.108",
+        "qty": 2,
+        "unit": "ss",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 3,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.018",
+        "qty": 300,
+        "unit": "g",
+        "note": "i buketter"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "05.015",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "05.147",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Kok jasminrisen etter anvisningen på pakken.",
+      "Rør sammen soyasaus, honning, ingefær og hvitløk i en skål.",
+      "Stek kyllingbitene i olje på middels høy varme i 6–8 minutter til de er gylne.",
+      "Tilsett brokkoli og 1 dl vann, og damp under lokk i 3 minutter.",
+      "Rør maisenna ut i litt kaldt vann, hell det sammen med soyablandingen over kyllingen og la det koke til en blank saus.",
+      "Server over risen og dryss over sesamfrø."
+    ]
+  },
+  {
+    "id": "kylling-i-kokoskarri",
+    "title": "Kylling i kokoskarri",
+    "category": "middag",
+    "mainProtein": "kylling",
+    "minutes": 35,
+    "servings": 4,
+    "tags": [
+      "gryte",
+      "uten gluten"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.205",
+        "qty": 700,
+        "unit": "g",
+        "note": "i strimler"
+      },
+      {
+        "foodId": "06.701",
+        "qty": 4,
+        "unit": "dl"
+      },
+      {
+        "foodId": "10.131",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 3,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.048",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i strimler"
+      },
+      {
+        "foodId": "05.306",
+        "qty": 4,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.729",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.121",
+        "qty": 1,
+        "unit": "dl",
+        "note": "hakket"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Kok risen etter anvisningen på pakken.",
+      "Fres løk og hvitløk i olje i 3 minutter.",
+      "Rør inn karripasta og la den fres i ett minutt.",
+      "Tilsett kyllingstrimlene og stek til de er lyse på alle sider.",
+      "Hell i kokosmelk og paprika, og la det småkoke i 10 minutter.",
+      "Smak til med sitronsaft og salt, og server med ris og koriander."
+    ]
+  },
+  {
+    "id": "sitrongress-kalkunwok",
+    "title": "Kalkunwok med sitrongress-smak og nudler",
+    "category": "middag",
+    "mainProtein": "kalkun",
+    "minutes": 25,
+    "servings": 3,
+    "tags": [
+      "rask",
+      "wok"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.204",
+        "qty": 500,
+        "unit": "g",
+        "note": "i tynne strimler"
+      },
+      {
+        "foodId": "05.222",
+        "qty": 3,
+        "unit": "pakke"
+      },
+      {
+        "foodId": "06.106",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.729",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.108",
+        "qty": 1,
+        "unit": "ss",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "x.010",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.113",
+        "qty": 3,
+        "unit": "stk",
+        "note": "i skiver"
+      }
+    ],
+    "steps": [
+      "Kok nudlene etter anvisningen på pakken og skyll dem i kaldt vann.",
+      "Stek kalkunstrimlene i olje på høy varme i 4 minutter.",
+      "Tilsett hvitløk, ingefær og sambal oelek, og rør i 30 sekunder.",
+      "Ha i wokgrønnsakene og stek i 4 minutter.",
+      "Bland inn nudlene, soyasaus og sitronsaft, og varm gjennom.",
+      "Dryss over vårløk og server med en gang."
+    ]
+  },
+  {
+    "id": "kylling-satay-med-peanottsaus",
+    "title": "Kyllingsatay med peanøttsaus",
+    "category": "middag",
+    "mainProtein": "kylling",
+    "minutes": 35,
+    "servings": 4,
+    "tags": [
+      "grill",
+      "fest"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.205",
+        "qty": 700,
+        "unit": "g",
+        "note": "i strimler"
+      },
+      {
+        "foodId": "06.559",
+        "qty": 6,
+        "unit": "ss"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.780",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "10.177",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.603",
+        "qty": 1,
+        "unit": "stk",
+        "note": "saften"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.158",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "05.306",
+        "qty": 4,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.010",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Mariner kyllingstrimlene i soyasaus, karri og halvparten av hvitløken i 15 minutter.",
+      "Kok risen etter anvisningen på pakken.",
+      "Træ kyllingen på spyd og stek dem i panne i 3–4 minutter på hver side.",
+      "Varm peanøttsmør, kokosmelk, sweet chili, limesaft og resten av hvitløken i en liten kjele til en jevn saus.",
+      "Server spydene med peanøttsaus, ris og agurk."
+    ]
+  },
+  {
+    "id": "kylling-bulgogi-bowl",
+    "title": "Kylling bulgogi-bowl",
+    "category": "middag",
+    "mainProtein": "kylling",
+    "minutes": 30,
+    "servings": 3,
+    "tags": [
+      "koreansk"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.205",
+        "qty": 550,
+        "unit": "g",
+        "note": "i tynne skiver"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 4,
+        "unit": "ss"
+      },
+      {
+        "foodId": "09.001",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.105",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 3,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.108",
+        "qty": 1,
+        "unit": "ss",
+        "note": "revet"
+      },
+      {
+        "foodId": "05.306",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.036",
+        "qty": 2,
+        "unit": "stk",
+        "note": "stavet"
+      },
+      {
+        "foodId": "06.010",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "i tynne staver"
+      },
+      {
+        "foodId": "06.113",
+        "qty": 3,
+        "unit": "stk",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "05.147",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Bland soyasaus, sukker, sesamolje, hvitløk og ingefær, og mariner kyllingen i 15 minutter.",
+      "Kok risen etter anvisningen på pakken.",
+      "Stek kyllingen i en varm panne i 5–6 minutter til den er gjennomstekt og har fått farge.",
+      "Fordel ris i tre skåler og legg kylling, gulrot og agurk ved siden av.",
+      "Dryss over vårløk og sesamfrø."
+    ]
+  },
+  {
+    "id": "gochujang-kalkun-med-ris",
+    "title": "Gochujang-kalkun med ris og pak choi",
+    "category": "middag",
+    "mainProtein": "kalkun",
+    "minutes": 30,
+    "servings": 3,
+    "tags": [
+      "krydret"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.204",
+        "qty": 550,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "x.005",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 3,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.175",
+        "qty": 300,
+        "unit": "g",
+        "note": "delt i fire"
+      },
+      {
+        "foodId": "05.306",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "05.147",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Kok risen etter anvisningen på pakken.",
+      "Rør sammen gochujang, soyasaus, honning og hvitløk.",
+      "Stek kalkunbitene i olje i 5 minutter til de er gylne.",
+      "Tilsett sausen og la kalkunen bli blank i 2 minutter.",
+      "Legg pak choi i pannen, sett på lokk og damp i 2–3 minutter.",
+      "Server med ris og dryss over sesamfrø."
+    ]
+  },
+  {
+    "id": "kylling-pad-thai",
+    "title": "Kylling pad thai",
+    "category": "middag",
+    "mainProtein": "kylling",
+    "minutes": 30,
+    "servings": 3,
+    "tags": [
+      "nudler",
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.205",
+        "qty": 500,
+        "unit": "g",
+        "note": "i strimler"
+      },
+      {
+        "foodId": "05.331",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.145",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "x.004",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "09.001",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.080",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.603",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i båter"
+      },
+      {
+        "foodId": "06.557",
+        "qty": 4,
+        "unit": "ss",
+        "note": "grovhakket"
+      },
+      {
+        "foodId": "06.113",
+        "qty": 3,
+        "unit": "stk",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 2,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Bløtlegg risnudlene i varmt vann etter anvisningen på pakken, og dryp av.",
+      "Rør sammen fiskesaus, soyasaus, sukker og tomatpuré.",
+      "Stek kyllingen i olje på høy varme til den er gjennomstekt.",
+      "Dytt kyllingen til siden, og lag eggerøre i samme panne.",
+      "Tilsett nudlene, sausen og bønnespirene, og vend alt sammen i 2 minutter.",
+      "Server med peanøtter, vårløk og limebåter."
+    ]
+  },
+  {
+    "id": "kalkun-larb-i-salatblad",
+    "title": "Kalkun-larb i salatblad",
+    "category": "middag",
+    "mainProtein": "kalkun",
+    "minutes": 20,
+    "servings": 3,
+    "tags": [
+      "rask",
+      "uten gluten"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.239",
+        "qty": 600,
+        "unit": "g",
+        "note": "kjøttdeig eller hakket"
+      },
+      {
+        "foodId": "06.603",
+        "qty": 2,
+        "unit": "stk",
+        "note": "saften"
+      },
+      {
+        "foodId": "x.004",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "x.010",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.124",
+        "qty": 2,
+        "unit": "ss",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.259",
+        "qty": 1,
+        "unit": "klype"
+      },
+      {
+        "foodId": "06.121",
+        "qty": 1,
+        "unit": "dl",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.138",
+        "qty": 200,
+        "unit": "g",
+        "note": "blader"
+      },
+      {
+        "foodId": "05.306",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Kok risen etter anvisningen på pakken.",
+      "Stek kalkunen i olje til den er gjennomstekt og smuldrer.",
+      "Ta pannen av varmen og bland inn limesaft, fiskesaus og sambal oelek.",
+      "Rør inn løk, mynte og koriander.",
+      "Server kalkunmassen i salatblader med ris ved siden av."
+    ]
+  },
+  {
+    "id": "sesamkylling-med-nudler",
+    "title": "Sesamkylling med eggnudler",
+    "category": "middag",
+    "mainProtein": "kylling",
+    "minutes": 30,
+    "servings": 3,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.205",
+        "qty": 550,
+        "unit": "g",
+        "note": "i strimler"
+      },
+      {
+        "foodId": "05.330",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.105",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "05.147",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.031",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.036",
+        "qty": 2,
+        "unit": "stk",
+        "note": "i tynne staver"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Kok eggnudlene etter anvisningen på pakken.",
+      "Stek kyllingen i olje til den er gylden.",
+      "Tilsett hvitløk, gulrot og sukkererter, og stek i 3 minutter.",
+      "Rør sammen soyasaus, sesamolje og honning, og hell over.",
+      "Vend inn nudlene og halvparten av sesamfrøene, og la alt varmes gjennom.",
+      "Dryss over resten av sesamfrøene før servering."
+    ]
+  },
+  {
+    "id": "kylling-tikka-fusion",
+    "title": "Kylling med ingefær og hvitløk i ovn",
+    "category": "middag",
+    "mainProtein": "kylling",
+    "minutes": 45,
+    "servings": 4,
+    "tags": [
+      "ovn",
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.333",
+        "qty": 900,
+        "unit": "g"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.108",
+        "qty": 2,
+        "unit": "ss",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 4,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "x.006",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "05.306",
+        "qty": 4,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.018",
+        "qty": 400,
+        "unit": "g",
+        "note": "i buketter"
+      },
+      {
+        "foodId": "08.105",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 200 °C.",
+      "Bland soyasaus, ingefær, hvitløk, honning, sriracha og sesamolje.",
+      "Vend kyllinglårfiletene i marinaden og legg dem i en ildfast form.",
+      "Stek i ovnen i 25 minutter, og legg brokkoli rundt de siste 10 minuttene.",
+      "Kok risen etter anvisningen på pakken.",
+      "Server kyllingen med ris, brokkoli og sausen fra formen."
+    ]
+  },
+  {
+    "id": "thai-rod-karri-med-kalkun",
+    "title": "Thai rød karri med kalkun",
+    "category": "middag",
+    "mainProtein": "kalkun",
+    "minutes": 30,
+    "servings": 4,
+    "tags": [
+      "gryte"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.204",
+        "qty": 650,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.701",
+        "qty": 4,
+        "unit": "dl"
+      },
+      {
+        "foodId": "10.131",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.048",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i strimler"
+      },
+      {
+        "foodId": "06.085",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "x.004",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "09.001",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.603",
+        "qty": 1,
+        "unit": "stk",
+        "note": "saften"
+      },
+      {
+        "foodId": "05.306",
+        "qty": 4,
+        "unit": "dl"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Kok risen etter anvisningen på pakken.",
+      "Fres karripastaen i olje i ett minutt.",
+      "Hell i kokosmelken og rør ut pastaen.",
+      "Tilsett kalkun, paprika og squash, og la det småkoke i 12 minutter.",
+      "Smak til med fiskesaus, sukker og limesaft.",
+      "Server karrien med ris."
+    ]
+  },
+  {
+    "id": "kyllingspring-rolls-i-ovn",
+    "title": "Kyllingrispapirruller med peanøttdip",
+    "category": "middag",
+    "mainProtein": "kylling",
+    "minutes": 35,
+    "servings": 3,
+    "tags": [
+      "uten koking",
+      "fersk"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.205",
+        "qty": 450,
+        "unit": "g",
+        "note": "kokt og strimlet"
+      },
+      {
+        "foodId": "05.550",
+        "qty": 45,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.010",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i staver"
+      },
+      {
+        "foodId": "06.036",
+        "qty": 2,
+        "unit": "stk",
+        "note": "i staver"
+      },
+      {
+        "foodId": "06.259",
+        "qty": 1,
+        "unit": "klype"
+      },
+      {
+        "foodId": "06.121",
+        "qty": 1,
+        "unit": "dl",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.559",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "10.177",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "05.306",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.603",
+        "qty": 1,
+        "unit": "stk",
+        "note": "saften"
+      }
+    ],
+    "steps": [
+      "Kok kyllingfileten i lett saltet vann i 12–15 minutter, og strimle den.",
+      "Kok risen etter anvisningen på pakken.",
+      "Rør sammen peanøttsmør, soyasaus, sweet chili og limesaft med litt varmt vann til en dip.",
+      "Bløtlegg ett rispapir om gangen i varmt vann i 10 sekunder.",
+      "Legg kylling, ris, agurk, gulrot og urter på papiret og rull det stramt sammen.",
+      "Server rullene med dippen."
+    ]
+  },
+  {
+    "id": "hoisin-kalkun-lettuce-wraps",
+    "title": "Hoisin-kalkun i salatwraps",
+    "category": "middag",
+    "mainProtein": "kalkun",
+    "minutes": 20,
+    "servings": 3,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.239",
+        "qty": 600,
+        "unit": "g",
+        "note": "kjøttdeig eller hakket"
+      },
+      {
+        "foodId": "10.197",
+        "qty": 4,
+        "unit": "ss"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.108",
+        "qty": 1,
+        "unit": "ss",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.062",
+        "qty": 150,
+        "unit": "g",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.138",
+        "qty": 200,
+        "unit": "g",
+        "note": "blader"
+      },
+      {
+        "foodId": "06.036",
+        "qty": 2,
+        "unit": "stk",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.113",
+        "qty": 3,
+        "unit": "stk",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "05.306",
+        "qty": 3,
+        "unit": "dl"
+      }
+    ],
+    "steps": [
+      "Kok risen etter anvisningen på pakken.",
+      "Stek kalkunen i olje til den er gjennomstekt.",
+      "Tilsett sopp, hvitløk og ingefær, og stek i 4 minutter.",
+      "Rør inn hoisinsaus og soyasaus.",
+      "Server fyllet i salatblader med gulrot, vårløk og ris."
+    ]
+  },
+  {
+    "id": "kylling-fried-rice",
+    "title": "Kylling fried rice med egg",
+    "category": "middag",
+    "mainProtein": "kylling",
+    "minutes": 25,
+    "servings": 3,
+    "tags": [
+      "rask",
+      "rester"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.205",
+        "qty": 500,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "05.212",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 3,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.027",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.036",
+        "qty": 2,
+        "unit": "stk",
+        "note": "i små terninger"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.105",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.113",
+        "qty": 3,
+        "unit": "stk",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 2,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Kok risen, og la den avkjøles litt.",
+      "Stek kyllingen i olje til den er gjennomstekt, og ta den ut.",
+      "Stek gulrot og hvitløk i 3 minutter, og tilsett erter.",
+      "Skyv grønnsakene til siden og lag eggerøre i pannen.",
+      "Ha i ris, kylling, soyasaus og sesamolje, og stek til alt er varmt.",
+      "Dryss over vårløk."
+    ]
+  },
+  {
+    "id": "kylling-kung-pao",
+    "title": "Kylling kung pao med cashew",
+    "category": "middag",
+    "mainProtein": "kylling",
+    "minutes": 30,
+    "servings": 3,
+    "tags": [
+      "krydret",
+      "wok"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.205",
+        "qty": 550,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.582",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.048",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.119",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "09.002",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.115",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 3,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.108",
+        "qty": 1,
+        "unit": "ss",
+        "note": "revet"
+      },
+      {
+        "foodId": "05.015",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "05.306",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Kok risen etter anvisningen på pakken.",
+      "Rør sammen soyasaus, rødvinseddik, sukker og maisenna med litt vann.",
+      "Stek kyllingen i olje på høy varme til den er gylden.",
+      "Tilsett chili, hvitløk, ingefær og paprika, og stek i 2 minutter.",
+      "Hell over sausen og la den tykne.",
+      "Vend inn cashewnøttene og server med ris."
+    ]
+  },
+  {
+    "id": "tandoori-inspirert-asiatisk-spyd",
+    "title": "Soyamarinerte kyllingspyd med ananas",
+    "category": "middag",
+    "mainProtein": "kylling",
+    "minutes": 30,
+    "servings": 3,
+    "tags": [
+      "grill"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.205",
+        "qty": 600,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.517",
+        "qty": 250,
+        "unit": "g",
+        "note": "i biter"
+      },
+      {
+        "foodId": "06.048",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i biter"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.108",
+        "qty": 1,
+        "unit": "ss",
+        "note": "revet"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "05.306",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.603",
+        "qty": 1,
+        "unit": "stk"
+      }
+    ],
+    "steps": [
+      "Bland soyasaus, honning, hvitløk, ingefær og olje, og mariner kyllingen i 15 minutter.",
+      "Kok risen etter anvisningen på pakken.",
+      "Træ kylling, ananas og paprika på spyd.",
+      "Stek spydene i grillpanne i 10–12 minutter og snu dem jevnlig.",
+      "Press lime over og server med ris."
+    ]
+  },
+  {
+    "id": "kalkun-i-sursot-saus",
+    "title": "Kalkun i søtsur saus med ananas",
+    "category": "middag",
+    "mainProtein": "kalkun",
+    "minutes": 30,
+    "servings": 3,
+    "tags": [
+      "wok"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.204",
+        "qty": 600,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.517",
+        "qty": 250,
+        "unit": "g",
+        "note": "i biter"
+      },
+      {
+        "foodId": "06.048",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i biter"
+      },
+      {
+        "foodId": "06.047",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i biter"
+      },
+      {
+        "foodId": "06.079",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.027",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "09.001",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "05.015",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "05.306",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Kok risen etter anvisningen på pakken.",
+      "Rør sammen ketchup, eddik, soyasaus, sukker og maisenna med 1 dl vann.",
+      "Stek kalkunen i olje til den er gjennomstekt.",
+      "Tilsett paprika og ananas, og stek i 3 minutter.",
+      "Hell over sausen og la den koke til den blir tykk og blank.",
+      "Server med ris."
+    ]
+  },
+  {
+    "id": "kylling-ramen-med-egg",
+    "title": "Kyllingramen med egg og pak choi",
+    "category": "middag",
+    "mainProtein": "kylling",
+    "minutes": 30,
+    "servings": 2,
+    "tags": [
+      "suppe"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.205",
+        "qty": 350,
+        "unit": "g",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "05.222",
+        "qty": 2,
+        "unit": "pakke"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 8,
+        "unit": "dl"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.108",
+        "qty": 1,
+        "unit": "ss",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.175",
+        "qty": 200,
+        "unit": "g",
+        "note": "delt i to"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.113",
+        "qty": 2,
+        "unit": "stk",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "08.105",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Kok eggene i 7 minutter, avkjøl og skrell dem.",
+      "Kok opp kraft med soyasaus, ingefær og hvitløk, og la det trekke i 5 minutter.",
+      "Legg kyllingskivene i kraften og la dem koke i 6–8 minutter til de er gjennomkokte.",
+      "Kok nudlene i eget vann etter anvisningen på pakken.",
+      "Ha pak choi i kraften i de siste 2 minuttene.",
+      "Fordel nudler i bollene, øs over suppe og kylling, og topp med halverte egg, vårløk og sesamolje."
+    ]
+  },
+  {
+    "id": "kylling-adobo-med-ris",
+    "title": "Kylling adobo med ris",
+    "category": "middag",
+    "mainProtein": "kylling",
+    "minutes": 50,
+    "servings": 4,
+    "tags": [
+      "langkok",
+      "gryte"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.333",
+        "qty": 800,
+        "unit": "g"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 4,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.027",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 6,
+        "unit": "fedd",
+        "note": "knust"
+      },
+      {
+        "foodId": "06.177",
+        "qty": 1,
+        "unit": "klype"
+      },
+      {
+        "foodId": "12.111",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "09.001",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "05.306",
+        "qty": 4,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i båter"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Brun kyllinglårfiletene i olje i en gryte og ta dem ut.",
+      "Fres løk og hvitløk i samme gryte i 3 minutter.",
+      "Legg kyllingen tilbake og tilsett soyasaus, eddik, laurbær, pepper, sukker og 2 dl vann.",
+      "La det småkoke under lokk i 25 minutter.",
+      "Ta av lokket og kok inn sausen i 8 minutter.",
+      "Server med nykokt ris."
+    ]
+  },
+  {
+    "id": "indonesisk-kylling-med-sambal",
+    "title": "Indonesisk kylling med sambal og søtpotet",
+    "category": "middag",
+    "mainProtein": "kylling",
+    "minutes": 40,
+    "servings": 4,
+    "tags": [
+      "ovn",
+      "krydret"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.333",
+        "qty": 850,
+        "unit": "g"
+      },
+      {
+        "foodId": "x.010",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 3,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.136",
+        "qty": 600,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.603",
+        "qty": 1,
+        "unit": "stk",
+        "note": "saften"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.121",
+        "qty": 0.5,
+        "unit": "dl",
+        "note": "hakket"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 210 °C.",
+      "Bland sambal oelek, soyasaus, honning, hvitløk og halvparten av oljen.",
+      "Vend kyllingen i marinaden og la den stå i 10 minutter.",
+      "Legg kylling og søtpotet i en langpanne og drypp over resten av oljen.",
+      "Stek i 25–30 minutter til kyllingen er gjennomstekt.",
+      "Dryss over koriander og limesaft før servering."
+    ]
+  },
+  {
+    "id": "miso-lignende-kalkun-og-soppsuppe",
+    "title": "Kalkunsuppe med shiitake og tofu",
+    "category": "middag",
+    "mainProtein": "kalkun",
+    "minutes": 30,
+    "servings": 3,
+    "tags": [
+      "suppe",
+      "lett"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.204",
+        "qty": 500,
+        "unit": "g",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.127",
+        "qty": 200,
+        "unit": "g",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.704",
+        "qty": 200,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 8,
+        "unit": "dl"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.108",
+        "qty": 1,
+        "unit": "ss",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.175",
+        "qty": 200,
+        "unit": "g",
+        "note": "grovhakket"
+      },
+      {
+        "foodId": "06.113",
+        "qty": 3,
+        "unit": "stk",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "05.331",
+        "qty": 100,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Kok opp kraft med soyasaus og ingefær.",
+      "Legg i soppen og la den småkoke i 5 minutter.",
+      "Tilsett kalkunskivene og la dem koke i 6–8 minutter til de er gjennomkokte.",
+      "Ha i risnudler, tofu og pak choi, og kok i 3 minutter til.",
+      "Server med vårløk strødd over."
+    ]
+  },
+  {
+    "id": "kylling-lo-mein",
+    "title": "Kylling lo mein med grønnsaker",
+    "category": "middag",
+    "mainProtein": "kylling",
+    "minutes": 25,
+    "servings": 3,
+    "tags": [
+      "rask",
+      "nudler"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.205",
+        "qty": 500,
+        "unit": "g",
+        "note": "i strimler"
+      },
+      {
+        "foodId": "05.330",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.106",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "10.197",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "08.105",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.113",
+        "qty": 3,
+        "unit": "stk",
+        "note": "i skiver"
+      }
+    ],
+    "steps": [
+      "Kok nudlene etter anvisningen på pakken og dryp av.",
+      "Stek kyllingen i olje på høy varme til den er gjennomstekt.",
+      "Tilsett hvitløk og wokgrønnsaker, og stek i 4 minutter.",
+      "Rør sammen soyasaus, hoisinsaus og sesamolje, og hell over.",
+      "Vend inn nudlene og varm gjennom.",
+      "Dryss over vårløk."
+    ]
+  },
+  {
+    "id": "grillet-kylling-med-sitrongress-og-lime",
+    "title": "Lime- og ingefærkylling med quinoa",
+    "category": "middag",
+    "mainProtein": "kylling",
+    "minutes": 30,
+    "servings": 3,
+    "tags": [
+      "rask",
+      "uten gluten"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.205",
+        "qty": 550,
+        "unit": "g",
+        "note": "delt i tynne fileter"
+      },
+      {
+        "foodId": "06.603",
+        "qty": 2,
+        "unit": "stk",
+        "note": "saften"
+      },
+      {
+        "foodId": "06.108",
+        "qty": 1,
+        "unit": "ss",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "x.004",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.663",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.010",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.121",
+        "qty": 1,
+        "unit": "dl",
+        "note": "hakket"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Bland limesaft, ingefær, hvitløk, fiskesaus og honning, og mariner kyllingen i 10 minutter.",
+      "Kok quinoaen etter anvisningen på pakken.",
+      "Stek kyllingen i olje i 3–4 minutter på hver side.",
+      "Skjær kyllingen i skiver.",
+      "Server på quinoa med agurk og koriander, og hell over litt av marinaden som er kokt opp."
+    ]
+  },
+  {
+    "id": "kalkunboller-i-asiatisk-buljong",
+    "title": "Kalkunboller med ingefær i buljong",
+    "category": "middag",
+    "mainProtein": "kalkun",
+    "minutes": 35,
+    "servings": 3,
+    "tags": [
+      "suppe"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.239",
+        "qty": 600,
+        "unit": "g",
+        "note": "kjøttdeig eller hakket"
+      },
+      {
+        "foodId": "06.108",
+        "qty": 1,
+        "unit": "ss",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 8,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.175",
+        "qty": 250,
+        "unit": "g",
+        "note": "delt"
+      },
+      {
+        "foodId": "05.331",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.113",
+        "qty": 3,
+        "unit": "stk",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 1,
+        "unit": "stk"
+      }
+    ],
+    "steps": [
+      "Bland kalkun, halvparten av ingefæren og hvitløken, egg og 1 ss soyasaus, og rull til små boller.",
+      "Kok opp kraft med resten av ingefær, hvitløk og soyasaus.",
+      "Legg ballene forsiktig i kraften og la dem småkoke i 8 minutter.",
+      "Tilsett risnudler og pak choi og kok i 3 minutter.",
+      "Server med vårløk."
+    ]
+  },
+  {
+    "id": "kylling-og-brokkoli-i-ostersaus-stil",
+    "title": "Kylling og brokkoli i hoisinsaus",
+    "category": "middag",
+    "mainProtein": "kylling",
+    "minutes": 25,
+    "servings": 3,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.205",
+        "qty": 550,
+        "unit": "g",
+        "note": "i strimler"
+      },
+      {
+        "foodId": "06.018",
+        "qty": 450,
+        "unit": "g",
+        "note": "i buketter"
+      },
+      {
+        "foodId": "10.197",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "05.015",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.108",
+        "qty": 1,
+        "unit": "ss",
+        "note": "revet"
+      },
+      {
+        "foodId": "05.306",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Kok risen etter anvisningen på pakken.",
+      "Bland hoisinsaus, soyasaus, maisenna og 1 dl vann.",
+      "Stek kyllingen i olje til den er gylden.",
+      "Tilsett hvitløk, ingefær og brokkoli, og stek i 3 minutter med et skvall vann.",
+      "Hell over sausen og la den tykne i 1–2 minutter.",
+      "Server med ris."
+    ]
+  }
+]

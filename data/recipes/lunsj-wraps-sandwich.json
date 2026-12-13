@@ -1,0 +1,1518 @@
+[
+  {
+    "id": "kyllingquesadilla-svarte-bonner",
+    "title": "Kyllingquesadilla med svarte bønner",
+    "category": "lunsj",
+    "mainProtein": "kylling",
+    "minutes": 20,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "stekepanne"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.205",
+        "qty": 200,
+        "unit": "g",
+        "note": "i tynne strimler"
+      },
+      {
+        "foodId": "x.007",
+        "qty": 4,
+        "unit": "stk"
+      },
+      {
+        "foodId": "01.219",
+        "qty": 80,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.132",
+        "qty": 100,
+        "unit": "g",
+        "note": "skylt og avrent"
+      },
+      {
+        "foodId": "06.202",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.266",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Krydre kyllingstrimlene med spisskummen og stek dem i halvparten av oljen i 5–6 minutter til de er gjennomstekt.",
+      "Bland kylling, svarte bønner og salsa i en skål.",
+      "Fordel fyllet og osten på to tortillalefser og legg de to andre lefsene oppå.",
+      "Stek quesadillaene i resten av oljen i 2–3 minutter på hver side til osten har smeltet.",
+      "Del i trekanter og server varm."
+    ]
+  },
+  {
+    "id": "lammepita-med-tzatziki",
+    "title": "Lammepita med tzatziki og tomat",
+    "category": "lunsj",
+    "mainProtein": "lam",
+    "minutes": 25,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "stekepanne"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.479",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.266",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.164",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "05.188",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.673",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.069",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.010",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "i tynne ringer"
+      }
+    ],
+    "steps": [
+      "Bland lammekjøttdeig med spisskummen, paprikapulver og hvitløk.",
+      "Stek kjøttdeigen i en tørr panne i 7–8 minutter til den er gjennomstekt og lett brunet.",
+      "Varm pitabrødene i en tørr panne eller i brødristeren.",
+      "Fyll pitaene med kjøttdeig, tomat, agurk og løk.",
+      "Topp med tzatziki og server med en gang."
+    ]
+  },
+  {
+    "id": "varm-tunfiskpita-med-cheddar",
+    "title": "Varm tunfiskpita med mais og cheddar",
+    "category": "lunsj",
+    "mainProtein": "blandet",
+    "minutes": 15,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "ovn"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.108",
+        "qty": 200,
+        "unit": "g",
+        "note": "godt avrent"
+      },
+      {
+        "foodId": "06.736",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.027",
+        "qty": 50,
+        "unit": "g",
+        "note": "revet"
+      },
+      {
+        "foodId": "08.022",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.008",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "05.188",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.113",
+        "qty": 2,
+        "unit": "stk",
+        "note": "i tynne skiver"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 200 °C.",
+      "Bland tunfisk, mais, majones, sennep og vårløk.",
+      "Skjær pitaene opp i lommer og fyll dem med tunfiskblandingen.",
+      "Dryss over cheddar og bak i ovnen i 5–6 minutter til osten er gyllen.",
+      "Server varm."
+    ]
+  },
+  {
+    "id": "laksewrap-med-avokado-og-agurk",
+    "title": "Laksewrap med avokado og agurk",
+    "category": "lunsj",
+    "mainProtein": "laks",
+    "minutes": 10,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "uten koking"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.018",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "x.007",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "01.150",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.524",
+        "qty": 100,
+        "unit": "g",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.010",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "i staver"
+      },
+      {
+        "foodId": "06.729",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.120",
+        "qty": 1,
+        "unit": "ss",
+        "note": "hakket"
+      }
+    ],
+    "steps": [
+      "Rør kremost sammen med sitronsaft og dill.",
+      "Smør kremblandingen utover tortillalefsene.",
+      "Legg på røkt laks, avokado og agurk.",
+      "Rull stramt sammen og del i to."
+    ]
+  },
+  {
+    "id": "kalkun-clubsandwich",
+    "title": "Kalkun-clubsandwich med egg og bacon",
+    "category": "lunsj",
+    "mainProtein": "kalkun",
+    "minutes": 20,
+    "servings": 2,
+    "tags": [
+      "lunsj",
+      "stekepanne"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.342",
+        "qty": 6,
+        "unit": "skive"
+      },
+      {
+        "foodId": "03.323",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "foodId": "x.008",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.069",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.058",
+        "qty": 30,
+        "unit": "g"
+      },
+      {
+        "foodId": "08.022",
+        "qty": 2,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Stek baconet sprøtt i en panne og legg det på kjøkkenpapir.",
+      "Stek eggene som speilegg i samme panne.",
+      "Rist brødskivene lett og smør dem med majones.",
+      "Legg kalkunpålegg, tomat og salat på fire skiver, og stable bacon og egg på to av dem.",
+      "Sett sammen to dobbeltdekkere og skjær dem diagonalt."
+    ]
+  },
+  {
+    "id": "roastbiffsandwich-med-gruyere",
+    "title": "Varm roastbiffsandwich med gruyère og sennep",
+    "category": "lunsj",
+    "mainProtein": "storfe",
+    "minutes": 15,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "stekepanne"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.342",
+        "qty": 4,
+        "unit": "skive"
+      },
+      {
+        "foodId": "03.354",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.262",
+        "qty": 60,
+        "unit": "g",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "12.008",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.076",
+        "qty": 30,
+        "unit": "g",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Smør brødskivene med sennep.",
+      "Legg roastbiff, gruyère og sylteagurk på to av skivene.",
+      "Legg på de to andre skivene og smør utsiden lett med smør.",
+      "Stek sandwichene i en panne på middels varme i 3 minutter på hver side til osten har smeltet.",
+      "Skjær i to og server varm."
+    ]
+  },
+  {
+    "id": "halloumiwrap-med-kikerter",
+    "title": "Halloumiwrap med kikerter og hummus",
+    "category": "lunsj",
+    "mainProtein": "meieri",
+    "minutes": 20,
+    "servings": 2,
+    "tags": [
+      "vegetar",
+      "stekepanne"
+    ],
+    "ingredients": [
+      {
+        "foodId": "01.270",
+        "qty": 200,
+        "unit": "g",
+        "note": "i staver"
+      },
+      {
+        "foodId": "06.128",
+        "qty": 100,
+        "unit": "g",
+        "note": "skylt og avrent"
+      },
+      {
+        "foodId": "x.007",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.679",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.010",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "i staver"
+      },
+      {
+        "foodId": "06.069",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.729",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Stek halloumien gyllen i olje i 2–3 minutter på hver side.",
+      "Knus halvparten av kikertene lett og bland med sitronsaft.",
+      "Smør hummus på tortillalefsene.",
+      "Fordel kikerter, halloumi, agurk og tomat utover.",
+      "Rull sammen og del i to."
+    ]
+  },
+  {
+    "id": "tofuwrap-med-peanottsaus",
+    "title": "Tofuwrap med peanøttsaus og edamame",
+    "category": "lunsj",
+    "mainProtein": "tofu",
+    "minutes": 25,
+    "servings": 2,
+    "tags": [
+      "vegetar",
+      "stekepanne"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.704",
+        "qty": 300,
+        "unit": "g",
+        "note": "i staver"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.559",
+        "qty": 30,
+        "unit": "g"
+      },
+      {
+        "foodId": "10.177",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.729",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "x.007",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.197",
+        "qty": 80,
+        "unit": "g",
+        "note": "tint"
+      },
+      {
+        "foodId": "06.036",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i staver"
+      },
+      {
+        "foodId": "06.121",
+        "qty": 1,
+        "unit": "ss",
+        "note": "hakket"
+      }
+    ],
+    "steps": [
+      "Tørk tofuen godt og stek den gyllen i olje i 8–10 minutter.",
+      "Rør peanøttsmør, sweet chili-saus og sitronsaft sammen med litt vann til en jevn saus.",
+      "Varm tortillalefsene kort i en tørr panne.",
+      "Fyll med tofu, edamame, gulrot og koriander, og ha over sausen.",
+      "Rull sammen og server."
+    ]
+  },
+  {
+    "id": "eggesalatsandwich-med-cottage-cheese",
+    "title": "Eggesalatsandwich med cottage cheese",
+    "category": "lunsj",
+    "mainProtein": "egg",
+    "minutes": 20,
+    "servings": 2,
+    "tags": [
+      "vegetar"
+    ],
+    "ingredients": [
+      {
+        "foodId": "02.001",
+        "qty": 6,
+        "unit": "stk"
+      },
+      {
+        "foodId": "01.028",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "08.022",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.008",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.034",
+        "qty": 1,
+        "unit": "ss",
+        "note": "hakket"
+      },
+      {
+        "foodId": "05.342",
+        "qty": 4,
+        "unit": "skive"
+      },
+      {
+        "foodId": "06.058",
+        "qty": 20,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Kok eggene i 9 minutter, kjøl dem ned og skrell dem.",
+      "Hakk eggene grovt og bland med cottage cheese, majones, sennep og gressløk.",
+      "Smak til med salt og pepper.",
+      "Legg salat og eggesalat på to brødskiver og dekk med resten.",
+      "Skjær i to og server."
+    ]
+  },
+  {
+    "id": "kyllingsalat-pita-med-druer",
+    "title": "Kyllingsalat-pita med druer og valnøtter",
+    "category": "lunsj",
+    "mainProtein": "kylling",
+    "minutes": 20,
+    "servings": 2,
+    "tags": [
+      "meal prep",
+      "stekepanne"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.205",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "01.334",
+        "qty": 80,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.528",
+        "qty": 70,
+        "unit": "g",
+        "note": "halvert"
+      },
+      {
+        "foodId": "06.560",
+        "qty": 20,
+        "unit": "g",
+        "note": "grovhakket"
+      },
+      {
+        "foodId": "05.188",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.100",
+        "qty": 20,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.729",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Stek kyllingfileten i olje i 5–6 minutter på hver side til den er gjennomstekt.",
+      "La kyllingen hvile og skjær den i terninger.",
+      "Bland yoghurt, sitronsaft, druer og valnøtter i en skål og vend inn kyllingen.",
+      "Varm pitabrødene og skjær dem opp i lommer.",
+      "Fyll med ruccola og kyllingsalat."
+    ]
+  },
+  {
+    "id": "burritowrap-med-kjottdeig-og-bonner",
+    "title": "Burritowrap med kjøttdeig og kidneybønner",
+    "category": "lunsj",
+    "mainProtein": "storfe",
+    "minutes": 30,
+    "servings": 2,
+    "tags": [
+      "tex-mex",
+      "stekepanne"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.397",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "x.009",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.133",
+        "qty": 100,
+        "unit": "g",
+        "note": "skylt og avrent"
+      },
+      {
+        "foodId": "x.007",
+        "qty": 4,
+        "unit": "stk"
+      },
+      {
+        "foodId": "01.219",
+        "qty": 40,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.202",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.058",
+        "qty": 30,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Stek kjøttdeigen med løk i 6–8 minutter til den er gjennomstekt.",
+      "Rør inn tacokrydder, kidneybønner og 1 dl vann og la det småkoke i 5 minutter.",
+      "Varm tortillalefsene.",
+      "Fordel fyllet, ost, salsa og salat på lefsene.",
+      "Brett inn sidene og rull sammen til burritoer."
+    ]
+  },
+  {
+    "id": "caprese-pita-med-kylling-og-pesto",
+    "title": "Caprese-pita med kylling og pesto",
+    "category": "lunsj",
+    "mainProtein": "kylling",
+    "minutes": 20,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "stekepanne"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.205",
+        "qty": 200,
+        "unit": "g",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "05.188",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.144",
+        "qty": 30,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.297",
+        "qty": 125,
+        "unit": "g",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.069",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.100",
+        "qty": 15,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Stek kyllingskivene i olje i 3–4 minutter på hver side til de er gjennomstekt.",
+      "Varm pitabrødene og smør innsiden med pesto.",
+      "Fyll med kylling, mozzarella, tomat og ruccola.",
+      "Server med en gang."
+    ]
+  },
+  {
+    "id": "svinepita-med-rodkal-og-yoghurt",
+    "title": "Svinepita med rødkålsalat og yoghurt",
+    "category": "lunsj",
+    "mainProtein": "svin",
+    "minutes": 25,
+    "servings": 2,
+    "tags": [
+      "stekepanne"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.209",
+        "qty": 250,
+        "unit": "g",
+        "note": "i tynne skiver"
+      },
+      {
+        "foodId": "06.164",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.093",
+        "qty": 70,
+        "unit": "g",
+        "note": "finstrimlet"
+      },
+      {
+        "foodId": "01.334",
+        "qty": 80,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.729",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "05.188",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.050",
+        "qty": 1,
+        "unit": "ss",
+        "note": "hakket"
+      }
+    ],
+    "steps": [
+      "Krydre svinefileten med paprikapulver, salt og pepper.",
+      "Stek kjøttet i olje i 2–3 minutter på hver side og la det hvile.",
+      "Bland rødkål, halvparten av yoghurten og sitronsaft til en salat.",
+      "Varm pitabrødene og fyll dem med kjøtt og kålsalat.",
+      "Topp med resten av yoghurten og persille."
+    ]
+  },
+  {
+    "id": "quesadilla-med-spinat-feta-og-kikerter",
+    "title": "Quesadilla med spinat, feta og kikerter",
+    "category": "lunsj",
+    "mainProtein": "meieri",
+    "minutes": 20,
+    "servings": 2,
+    "tags": [
+      "vegetar",
+      "stekepanne"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.064",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.188",
+        "qty": 100,
+        "unit": "g",
+        "note": "smuldret"
+      },
+      {
+        "foodId": "01.138",
+        "qty": 80,
+        "unit": "g",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.128",
+        "qty": 100,
+        "unit": "g",
+        "note": "skylt og avrent"
+      },
+      {
+        "foodId": "x.007",
+        "qty": 4,
+        "unit": "stk"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 1,
+        "unit": "fedd",
+        "note": "finhakket"
+      }
+    ],
+    "steps": [
+      "Visn spinat med hvitløk i en panne i 1 minutt og press ut væsken.",
+      "Bland spinat, feta, mozzarella og kikerter.",
+      "Fordel fyllet på to tortillalefser og dekk med de to andre.",
+      "Stek quesadillaene i olje i 2–3 minutter på hver side til de er gyllene.",
+      "Del i biter og server."
+    ]
+  },
+  {
+    "id": "makrellsandwich-med-rodbeter",
+    "title": "Makrellsandwich med rødbeter og kremost",
+    "category": "lunsj",
+    "mainProtein": "blandet",
+    "minutes": 10,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "uten koking"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.024",
+        "qty": 250,
+        "unit": "g",
+        "note": "i biter"
+      },
+      {
+        "foodId": "05.064",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "01.150",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.077",
+        "qty": 60,
+        "unit": "g",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.057",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "i tynne ringer"
+      },
+      {
+        "foodId": "06.729",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.100",
+        "qty": 15,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Skjær rundstykkene i to og rist dem lett.",
+      "Smør kremost på de nederste halvdelene.",
+      "Legg på makrell, rødbeter, løk og ruccola.",
+      "Drypp over sitronsaft og sett på lokkene."
+    ]
+  },
+  {
+    "id": "torskewrap-med-remulade-og-kal",
+    "title": "Torskewrap med remulade og hodekål",
+    "category": "lunsj",
+    "mainProtein": "hvitfisk",
+    "minutes": 25,
+    "servings": 2,
+    "tags": [
+      "stekepanne"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.038",
+        "qty": 300,
+        "unit": "g",
+        "note": "i strimler"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "x.007",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "08.013",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.037",
+        "qty": 60,
+        "unit": "g",
+        "note": "finstrimlet"
+      },
+      {
+        "foodId": "06.729",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.120",
+        "qty": 1,
+        "unit": "ss",
+        "note": "hakket"
+      }
+    ],
+    "steps": [
+      "Krydre torsken med salt og pepper.",
+      "Stek fisken i smør i 2–3 minutter på hver side til den flaker seg.",
+      "Bland hodekål med sitronsaft og dill.",
+      "Smør remulade på tortillalefsene og legg på kål og fisk.",
+      "Rull sammen og server."
+    ]
+  },
+  {
+    "id": "rekesandwich-med-egg-og-dill",
+    "title": "Rekesandwich med egg og dill",
+    "category": "lunsj",
+    "mainProtein": "skalldyr",
+    "minutes": 15,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "uten koking"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.387",
+        "qty": 250,
+        "unit": "g",
+        "note": "avrent"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "08.022",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.120",
+        "qty": 1,
+        "unit": "ss",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.729",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "05.342",
+        "qty": 4,
+        "unit": "skive"
+      },
+      {
+        "foodId": "06.058",
+        "qty": 20,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Kok eggene i 9 minutter, kjøl dem ned og skrell dem.",
+      "Bland reker, majones, dill og sitronsaft.",
+      "Legg salat, eggeskiver og rekesalat på to brødskiver.",
+      "Dekk med resten av brødet og skjær i to."
+    ]
+  },
+  {
+    "id": "hoisinkyllingwrap-med-sesam",
+    "title": "Hoisinkyllingwrap med sesam og agurk",
+    "category": "lunsj",
+    "mainProtein": "kylling",
+    "minutes": 20,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "stekepanne"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.205",
+        "qty": 250,
+        "unit": "g",
+        "note": "i strimler"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "10.197",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "x.007",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.010",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "i staver"
+      },
+      {
+        "foodId": "06.113",
+        "qty": 2,
+        "unit": "stk",
+        "note": "i strimler"
+      },
+      {
+        "foodId": "05.147",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Stek kyllingstrimlene i olje i 5–6 minutter til de er gjennomstekt.",
+      "Rør inn hoisinsaus og la den karamellisere i 1 minutt.",
+      "Varm tortillalefsene.",
+      "Fyll med kylling, agurk og vårløk.",
+      "Dryss over sesamfrø, rull sammen og server."
+    ]
+  },
+  {
+    "id": "kalkunburger-med-cheddar",
+    "title": "Kalkunburger med cheddar og tomat",
+    "category": "lunsj",
+    "mainProtein": "kalkun",
+    "minutes": 25,
+    "servings": 2,
+    "tags": [
+      "stekepanne"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.239",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 1,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "01.027",
+        "qty": 40,
+        "unit": "g",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "05.061",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.069",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.058",
+        "qty": 20,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.079",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Bland kalkunkjøtt, hvitløk og salt og form to burgere.",
+      "Stek burgerne i olje i 4–5 minutter på hver side til de er gjennomstekt.",
+      "Legg cheddar på burgerne siste minutt så den smelter.",
+      "Rist hamburgerbrødene lett og smør med ketchup.",
+      "Sett sammen med salat, tomat og burger."
+    ]
+  },
+  {
+    "id": "lammeburger-med-feta-og-mynte",
+    "title": "Lammeburger med feta og mynte",
+    "category": "lunsj",
+    "mainProtein": "lam",
+    "minutes": 25,
+    "servings": 2,
+    "tags": [
+      "stekepanne"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.479",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.188",
+        "qty": 60,
+        "unit": "g",
+        "note": "smuldret"
+      },
+      {
+        "foodId": "06.259",
+        "qty": 1,
+        "unit": "klype"
+      },
+      {
+        "foodId": "06.163",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "05.061",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "01.334",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.010",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "i skiver"
+      }
+    ],
+    "steps": [
+      "Bland lammekjøttdeig, halvparten av fetaen, mynte og oregano og form to burgere.",
+      "Stek burgerne i olje i 4–5 minutter på hver side til de er gjennomstekt.",
+      "Rør resten av fetaen sammen med yoghurt til en saus.",
+      "Rist hamburgerbrødene lett.",
+      "Sett sammen med agurk, burger og fetasaus."
+    ]
+  },
+  {
+    "id": "banh-mi-sandwich-med-svinefilet",
+    "title": "Banh mi-sandwich med svinefilet og sriracha",
+    "category": "lunsj",
+    "mainProtein": "svin",
+    "minutes": 30,
+    "servings": 2,
+    "tags": [
+      "asiatisk",
+      "stekepanne"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.209",
+        "qty": 250,
+        "unit": "g",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "05.064",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "08.022",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "x.006",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.036",
+        "qty": 1,
+        "unit": "stk",
+        "note": "strimlet"
+      },
+      {
+        "foodId": "06.010",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "i staver"
+      },
+      {
+        "foodId": "06.121",
+        "qty": 1,
+        "unit": "ss",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.729",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Salt og pepre svinefileten og stek den i olje i 2–3 minutter på hver side.",
+      "Bland majones og sriracha.",
+      "Bland gulrot med sitronsaft og la den stå i 5 minutter.",
+      "Skjær rundstykkene opp og smør med srirachamajones.",
+      "Fyll med svinekjøtt, gulrot, agurk og koriander."
+    ]
+  },
+  {
+    "id": "cottage-cheese-quesadilla-med-skinke",
+    "title": "Cottage cheese-quesadilla med skinke",
+    "category": "lunsj",
+    "mainProtein": "meieri",
+    "minutes": 15,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "stekepanne"
+    ],
+    "ingredients": [
+      {
+        "foodId": "01.028",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "03.103",
+        "qty": 100,
+        "unit": "g",
+        "note": "i strimler"
+      },
+      {
+        "foodId": "01.219",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "foodId": "x.007",
+        "qty": 4,
+        "unit": "stk"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.034",
+        "qty": 1,
+        "unit": "ss",
+        "note": "hakket"
+      }
+    ],
+    "steps": [
+      "Bland cottage cheese, skinke, ost og gressløk.",
+      "Fordel fyllet på to tortillalefser og dekk med de to andre.",
+      "Stek quesadillaene i olje i 2–3 minutter på hver side til de er gyllene.",
+      "Skjær i trekanter og server."
+    ]
+  },
+  {
+    "id": "philly-cheesesteak-sandwich",
+    "title": "Philly cheesesteak-sandwich",
+    "category": "lunsj",
+    "mainProtein": "storfe",
+    "minutes": 25,
+    "servings": 2,
+    "tags": [
+      "stekepanne"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.056",
+        "qty": 250,
+        "unit": "g",
+        "note": "i tynne skiver"
+      },
+      {
+        "foodId": "06.048",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "i strimler"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "01.066",
+        "qty": 60,
+        "unit": "g",
+        "note": "revet"
+      },
+      {
+        "foodId": "05.061",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "12.008",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Stek paprika og løk i olje i 5 minutter til de er myke, og ta dem ut av pannen.",
+      "Stek biffstrimlene på høy varme i 2–3 minutter.",
+      "Bland grønnsakene tilbake i pannen og krydre med salt, pepper og sennep.",
+      "Fordel mozzarella over og la den smelte.",
+      "Fyll hamburgerbrødene med blandingen."
+    ]
+  },
+  {
+    "id": "svartbonnequesadilla-med-mais",
+    "title": "Svartbønnequesadilla med mais og ost",
+    "category": "lunsj",
+    "mainProtein": "belgvekster",
+    "minutes": 20,
+    "servings": 2,
+    "tags": [
+      "vegetar",
+      "stekepanne"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.132",
+        "qty": 200,
+        "unit": "g",
+        "note": "skylt og avrent"
+      },
+      {
+        "foodId": "06.736",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.219",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "x.007",
+        "qty": 4,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.202",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.266",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Knus halvparten av bønnene lett og bland med resten, mais, salsa og spisskummen.",
+      "Fordel bønneblandingen og osten på to tortillalefser og dekk med de to andre.",
+      "Stek quesadillaene i olje i 2–3 minutter på hver side.",
+      "Del i trekanter og server."
+    ]
+  },
+  {
+    "id": "tempehsandwich-med-avokado",
+    "title": "Tempehsandwich med avokado og ketchup",
+    "category": "lunsj",
+    "mainProtein": "tofu",
+    "minutes": 20,
+    "servings": 2,
+    "tags": [
+      "vegansk",
+      "stekepanne"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.685",
+        "qty": 250,
+        "unit": "g",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.079",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "05.342",
+        "qty": 4,
+        "unit": "skive"
+      },
+      {
+        "foodId": "06.524",
+        "qty": 100,
+        "unit": "g",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.069",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.058",
+        "qty": 20,
+        "unit": "g"
+      },
+      {
+        "foodId": "12.008",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Stek tempehskivene gyllene i olje i 3–4 minutter på hver side.",
+      "Rør ketchup og sennep sammen og pensle på tempehen.",
+      "Rist brødskivene lett.",
+      "Legg salat, tomat, avokado og tempeh på to skiver og dekk med resten.",
+      "Skjær i to og server."
+    ]
+  }
+]

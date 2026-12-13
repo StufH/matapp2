@@ -1,0 +1,1634 @@
+[
+  {
+    "id": "suppe-kylling-nudler",
+    "title": "Klar kyllingsuppe med eggnudler",
+    "category": "lunsj",
+    "mainProtein": "kylling",
+    "minutes": 30,
+    "servings": 2,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.205",
+        "qty": 300,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "05.330",
+        "qty": 80,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.036",
+        "qty": 150,
+        "unit": "g",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "hakket"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 6,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.050",
+        "qty": 2,
+        "unit": "ss",
+        "note": "hakket"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Surr løk og gulrot i en kjele med litt kraft i 3 minutter.",
+      "Hell på resten av kraften og la den koke opp.",
+      "Ha i kyllingen og la den småkoke i 10 minutter til den er gjennomkokt.",
+      "Kok eggnudlene i suppen i 4 minutter.",
+      "Smak til med salt og pepper, og strø over persille før servering."
+    ]
+  },
+  {
+    "id": "suppe-tomat-cottage",
+    "title": "Kremet tomatsuppe med cottage cheese og hvite bønner",
+    "category": "lunsj",
+    "mainProtein": "meieri",
+    "minutes": 25,
+    "servings": 2,
+    "tags": [
+      "vegetar",
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.070",
+        "qty": 1,
+        "unit": "boks"
+      },
+      {
+        "foodId": "06.134",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.028",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.200",
+        "qty": 40,
+        "unit": "g",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.111",
+        "qty": 1,
+        "unit": "ss",
+        "note": "hakket"
+      }
+    ],
+    "steps": [
+      "Fres løk og hvitløk i olivenolje til de er myke.",
+      "Tilsett tomater, bønner og kraft, og la det småkoke i 10 minutter.",
+      "Ha i cottage cheese og kjør suppen glatt med stavmikser.",
+      "Varm opp uten å koke, og smak til med salt og pepper.",
+      "Server med revet parmesan og basilikum."
+    ]
+  },
+  {
+    "id": "suppe-roede-linser-skyr",
+    "title": "Røde linsesuppe med spisskummen og skyr",
+    "category": "lunsj",
+    "mainProtein": "belgvekster",
+    "minutes": 30,
+    "servings": 2,
+    "tags": [
+      "vegetar",
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.184",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.036",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd"
+      },
+      {
+        "foodId": "06.266",
+        "qty": 2,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.158",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 8,
+        "unit": "dl"
+      },
+      {
+        "foodId": "01.335",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.729",
+        "qty": 2,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Fres hakket løk, hvitløk og gulrot i en kjele.",
+      "Rør inn spisskummen og karri, og la krydderet varmes i 1 minutt.",
+      "Tilsett linser og kraft, og kok i 20 minutter til linsene er møre.",
+      "Kjør suppen delvis glatt med stavmikser.",
+      "Rør inn sitronsaft, og server med en klatt gresk yoghurt."
+    ]
+  },
+  {
+    "id": "suppe-thai-reker",
+    "title": "Thaisuppe med reker og lime",
+    "category": "lunsj",
+    "mainProtein": "skalldyr",
+    "minutes": 20,
+    "servings": 2,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.387",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.780",
+        "qty": 4,
+        "unit": "dl"
+      },
+      {
+        "foodId": "05.331",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.108",
+        "qty": 2,
+        "unit": "ss",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.115",
+        "qty": 1,
+        "unit": "stk",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "x.004",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.603",
+        "qty": 1,
+        "unit": "stk",
+        "note": "saft"
+      },
+      {
+        "foodId": "06.113",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.121",
+        "qty": 1,
+        "unit": "ss",
+        "note": "hakket"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 4,
+        "unit": "dl"
+      }
+    ],
+    "steps": [
+      "Kok opp kraft og kokosmelk med ingefær og chili.",
+      "Tilsett risnudlene og kok i 4 minutter.",
+      "Ha i rekene og la dem varmes i 2 minutter.",
+      "Smak til med fiskesaus og limesaft.",
+      "Server med vårløk og koriander."
+    ]
+  },
+  {
+    "id": "suppe-laks-potet",
+    "title": "Laksesuppe med purre og dill",
+    "category": "lunsj",
+    "mainProtein": "laks",
+    "minutes": 30,
+    "servings": 2,
+    "tags": [
+      "fisk"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.220",
+        "qty": 300,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.004",
+        "qty": 300,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.284",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "01.229",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.120",
+        "qty": 2,
+        "unit": "ss",
+        "note": "hakket"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Surr purre i smør i en kjele i 3 minutter.",
+      "Tilsett potet og kraft, og kok i 10 minutter.",
+      "Hell i melken og la suppen komme opp mot kokepunktet.",
+      "Legg i laksen og la den trekke i 4 minutter.",
+      "Smak til med salt og pepper, og strø over dill."
+    ]
+  },
+  {
+    "id": "suppe-torsk-fennikel",
+    "title": "Fiskesuppe med torsk, fennikel og reker",
+    "category": "lunsj",
+    "mainProtein": "hvitfisk",
+    "minutes": 30,
+    "servings": 2,
+    "tags": [
+      "fisk"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.038",
+        "qty": 350,
+        "unit": "g",
+        "note": "i biter"
+      },
+      {
+        "foodId": "04.387",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.112",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 1,
+        "unit": "boks"
+      },
+      {
+        "foodId": "06.004",
+        "qty": 200,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 4,
+        "unit": "dl"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.050",
+        "qty": 1,
+        "unit": "ss",
+        "note": "hakket"
+      }
+    ],
+    "steps": [
+      "Fres fennikel og hvitløk i olivenolje i 4 minutter.",
+      "Tilsett potet, tomat og kraft, og kok i 10 minutter.",
+      "Legg i torsken og la den trekke i 4 minutter.",
+      "Ha i rekene og varm i 1 minutt.",
+      "Smak til og server med persille."
+    ]
+  },
+  {
+    "id": "suppe-kalkun-bygg",
+    "title": "Kalkunsuppe med perlebygg og rotgrønnsaker",
+    "category": "lunsj",
+    "mainProtein": "kalkun",
+    "minutes": 45,
+    "servings": 2,
+    "tags": [
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.204",
+        "qty": 300,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "05.443",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.036",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.068",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 8,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.172",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Brun kalkunen i olivenolje og ta den ut av kjelen.",
+      "Fres løk, gulrot og selleri i samme kjele.",
+      "Tilsett kraft, bygg og timian, og kok i 25 minutter.",
+      "Legg kalkunen tilbake og kok i 5 minutter.",
+      "Smak til med salt og pepper."
+    ]
+  },
+  {
+    "id": "suppe-meksikansk-kylling",
+    "title": "Meksikansk kyllingsuppe med svarte bønner",
+    "category": "lunsj",
+    "mainProtein": "kylling",
+    "minutes": 30,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "krydret"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.205",
+        "qty": 300,
+        "unit": "g",
+        "note": "i strimler"
+      },
+      {
+        "foodId": "06.132",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.736",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 1,
+        "unit": "boks"
+      },
+      {
+        "foodId": "x.009",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 4,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.603",
+        "qty": 1,
+        "unit": "stk",
+        "note": "saft"
+      },
+      {
+        "foodId": "06.121",
+        "qty": 1,
+        "unit": "ss",
+        "note": "hakket"
+      }
+    ],
+    "steps": [
+      "Fres løk og kylling i en kjele til kyllingen har fått farge.",
+      "Rør inn tacokrydder og tilsett tomater og kraft.",
+      "Ha i bønner og mais, og la suppen småkoke i 15 minutter.",
+      "Smak til med limesaft.",
+      "Server med koriander."
+    ]
+  },
+  {
+    "id": "suppe-kikert-feta-egg",
+    "title": "Kikertsuppe med spinat, feta og egg",
+    "category": "lunsj",
+    "mainProtein": "belgvekster",
+    "minutes": 25,
+    "servings": 2,
+    "tags": [
+      "vegetar"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.128",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.188",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.064",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd"
+      },
+      {
+        "foodId": "06.164",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Fres løk og hvitløk med paprikapulver i olivenolje.",
+      "Tilsett kikerter og kraft, og kok i 10 minutter.",
+      "Rør inn spinat og la den falle sammen.",
+      "Knekk eggene ned i suppen og la dem sette seg i 4 minutter.",
+      "Smuldre over fetaost og server."
+    ]
+  },
+  {
+    "id": "suppe-tofu-shiitake",
+    "title": "Asiatisk tofusuppe med shiitake og egg",
+    "category": "lunsj",
+    "mainProtein": "tofu",
+    "minutes": 20,
+    "servings": 2,
+    "tags": [
+      "vegetar",
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.704",
+        "qty": 400,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.127",
+        "qty": 150,
+        "unit": "g",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.175",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "05.379",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.108",
+        "qty": 1,
+        "unit": "ss",
+        "note": "revet"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 6,
+        "unit": "dl"
+      },
+      {
+        "foodId": "08.105",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Kok opp kraft med ingefær og soyasaus.",
+      "Tilsett shiitake og la dem trekke i 4 minutter.",
+      "Ha i tofu, pak choi og glassnudler, og kok i 3 minutter.",
+      "Pisk eggene og hell dem i en tynn stråle i suppen.",
+      "Dryss over sesamolje og server."
+    ]
+  },
+  {
+    "id": "suppe-groenkaal-polse",
+    "title": "Grønnkålsuppe med pølse og hvite bønner",
+    "category": "lunsj",
+    "mainProtein": "blandet",
+    "minutes": 35,
+    "servings": 2,
+    "tags": [
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.356",
+        "qty": 300,
+        "unit": "g",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.134",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.035",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.004",
+        "qty": 200,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 6,
+        "unit": "dl"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Stek pølseskivene i olivenolje til de får farge.",
+      "Tilsett løk og hvitløk, og fres i 2 minutter.",
+      "Ha i potet og kraft, og kok i 12 minutter.",
+      "Tilsett bønner og grønnkål, og kok i 5 minutter.",
+      "Smak til med salt og pepper."
+    ]
+  },
+  {
+    "id": "suppe-gulrot-linse-cottage",
+    "title": "Gulrotsuppe med linser, ingefær og cottage cheese",
+    "category": "lunsj",
+    "mainProtein": "belgvekster",
+    "minutes": 30,
+    "servings": 2,
+    "tags": [
+      "vegetar"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.036",
+        "qty": 400,
+        "unit": "g",
+        "note": "i biter"
+      },
+      {
+        "foodId": "06.184",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.028",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.108",
+        "qty": 2,
+        "unit": "ss",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 7,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.153",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Fres løk og ingefær med gurkemeie i olivenolje.",
+      "Tilsett gulrot, linser og kraft, og kok i 20 minutter.",
+      "Kjør suppen jevn med stavmikser.",
+      "Rør inn cottage cheese og varm gjennom.",
+      "Smak til med salt og pepper."
+    ]
+  },
+  {
+    "id": "suppe-blomkal-bacon-ost",
+    "title": "Blomkålsuppe med bacon og cheddar",
+    "category": "lunsj",
+    "mainProtein": "meieri",
+    "minutes": 30,
+    "servings": 2,
+    "tags": [],
+    "ingredients": [
+      {
+        "foodId": "06.016",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i biter"
+      },
+      {
+        "foodId": "x.008",
+        "qty": 100,
+        "unit": "g",
+        "note": "i strimler"
+      },
+      {
+        "foodId": "01.027",
+        "qty": 100,
+        "unit": "g",
+        "note": "revet"
+      },
+      {
+        "foodId": "01.036",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.004",
+        "qty": 150,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.034",
+        "qty": 2,
+        "unit": "ss",
+        "note": "hakket"
+      }
+    ],
+    "steps": [
+      "Stek bacon sprøtt i en kjele og legg det til side.",
+      "Fres løk i baconfettet i 3 minutter.",
+      "Tilsett blomkål, potet og kraft, og kok i 15 minutter.",
+      "Kjør suppen glatt, og rør inn kvarg og cheddar.",
+      "Server med bacon og gressløk."
+    ]
+  },
+  {
+    "id": "suppe-erter-skinke",
+    "title": "Ertesuppe med kokt skinke",
+    "category": "lunsj",
+    "mainProtein": "svin",
+    "minutes": 25,
+    "servings": 2,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.027",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "foodId": "03.103",
+        "qty": 200,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.004",
+        "qty": 200,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.284",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 6,
+        "unit": "dl"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.159",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Surr purre i smør i en kjele.",
+      "Tilsett potet og kraft, og kok i 10 minutter.",
+      "Ha i erter og kok i 4 minutter.",
+      "Kjør halvparten av suppen glatt og hell tilbake i kjelen.",
+      "Ha i skinken, varm gjennom og krydre med karve."
+    ]
+  },
+  {
+    "id": "suppe-biff-rotgront",
+    "title": "Biffsuppe med rotgrønnsaker",
+    "category": "lunsj",
+    "mainProtein": "storfe",
+    "minutes": 90,
+    "servings": 2,
+    "tags": [
+      "langkok"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.476",
+        "qty": 350,
+        "unit": "g",
+        "note": "i biter"
+      },
+      {
+        "foodId": "06.036",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.041",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.004",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.080",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 8,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.169",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Brun kjøttet i olivenolje i en stor kjele.",
+      "Rør inn tomatpuré, løk og rosmarin.",
+      "Hell på kraft og la det småkoke i 50 minutter.",
+      "Ha i gulrot, kålrot og potet, og kok i 20 minutter til alt er mørt.",
+      "Smak til med salt og pepper."
+    ]
+  },
+  {
+    "id": "suppe-lammesuppe-kalrot",
+    "title": "Lammesuppe med kålrot og gulrot",
+    "category": "lunsj",
+    "mainProtein": "lam",
+    "minutes": 90,
+    "servings": 2,
+    "tags": [
+      "langkok",
+      "norsk"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.218",
+        "qty": 400,
+        "unit": "g",
+        "note": "i biter"
+      },
+      {
+        "foodId": "06.041",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.036",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.004",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.050",
+        "qty": 2,
+        "unit": "ss",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.177",
+        "qty": 1,
+        "unit": "klype"
+      },
+      {
+        "foodId": "12.027",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 8,
+        "unit": "dl"
+      }
+    ],
+    "steps": [
+      "Legg lammekjøttet i en kjele og dekk med kraft.",
+      "Kok opp, skum av og la det småkoke i 50 minutter.",
+      "Tilsett laurbærblad, kålrot og gulrot, og kok i 15 minutter.",
+      "Ha i potet og kok i 15 minutter til alt er mørt.",
+      "Smak til med salt, og server med persille."
+    ]
+  },
+  {
+    "id": "suppe-ramen-svin-egg",
+    "title": "Ramen med svinefilet og egg",
+    "category": "lunsj",
+    "mainProtein": "svin",
+    "minutes": 30,
+    "servings": 2,
+    "tags": [
+      "asiatisk"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.209",
+        "qty": 250,
+        "unit": "g",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "05.222",
+        "qty": 170,
+        "unit": "g"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.175",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.108",
+        "qty": 1,
+        "unit": "ss",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 7,
+        "unit": "dl"
+      },
+      {
+        "foodId": "08.105",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.113",
+        "qty": 2,
+        "unit": "stk"
+      }
+    ],
+    "steps": [
+      "Kok eggene i 7 minutter, avkjøl og skrell dem.",
+      "Stek svinefileten i skiver i 3 minutter og sett til side.",
+      "Kok opp kraft med soyasaus, ingefær og hvitløk.",
+      "Kok nudler og pak choi i kraften i 3 minutter.",
+      "Fordel i boller, topp med svin, halverte egg og vårløk."
+    ]
+  },
+  {
+    "id": "suppe-pho-biff",
+    "title": "Vietnamesisk biffsuppe med risnudler",
+    "category": "lunsj",
+    "mainProtein": "storfe",
+    "minutes": 30,
+    "servings": 2,
+    "tags": [
+      "asiatisk"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.066",
+        "qty": 250,
+        "unit": "g",
+        "note": "i tynne skiver"
+      },
+      {
+        "foodId": "05.331",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.108",
+        "qty": 2,
+        "unit": "ss",
+        "note": "revet"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 8,
+        "unit": "dl"
+      },
+      {
+        "foodId": "x.004",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.145",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.603",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i båter"
+      },
+      {
+        "foodId": "06.121",
+        "qty": 2,
+        "unit": "ss",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.113",
+        "qty": 2,
+        "unit": "stk"
+      }
+    ],
+    "steps": [
+      "Kok opp kraft med ingefær og fiskesaus, og la den trekke i 10 minutter.",
+      "Kok risnudlene separat etter anvisningen på pakken.",
+      "Fordel nudler og rå biffskiver i to boller.",
+      "Hell over den kokende kraften slik at kjøttet gjennomvarmes.",
+      "Topp med bønnespirer, koriander, vårløk og lime."
+    ]
+  },
+  {
+    "id": "suppe-eggedrop-kylling",
+    "title": "Eggedrop-suppe med kylling og mais",
+    "category": "lunsj",
+    "mainProtein": "kylling",
+    "minutes": 20,
+    "servings": 2,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.205",
+        "qty": 250,
+        "unit": "g",
+        "note": "i tynne strimler"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 3,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.736",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.113",
+        "qty": 3,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.108",
+        "qty": 1,
+        "unit": "ss",
+        "note": "revet"
+      },
+      {
+        "foodId": "05.015",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 6,
+        "unit": "dl"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Kok opp kraft med ingefær og soyasaus.",
+      "Ha i kyllingstrimler og mais, og kok i 6 minutter.",
+      "Rør maisenna ut i litt kaldt vann og tilsett suppen.",
+      "Pisk eggene og hell dem i en tynn stråle mens du rører rolig.",
+      "Server med vårløk."
+    ]
+  },
+  {
+    "id": "suppe-brokkoli-pultost",
+    "title": "Kremet brokkolisuppe med pultost",
+    "category": "lunsj",
+    "mainProtein": "meieri",
+    "minutes": 25,
+    "servings": 2,
+    "tags": [
+      "vegetar"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.018",
+        "qty": 500,
+        "unit": "g",
+        "note": "i buketter"
+      },
+      {
+        "foodId": "01.341",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.004",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.161",
+        "qty": 1,
+        "unit": "klype"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Fres løk i olivenolje til den er myk.",
+      "Tilsett brokkoli, potet og kraft, og kok i 12 minutter.",
+      "Kjør suppen glatt med stavmikser.",
+      "Rør inn pultosten og varm forsiktig uten å koke.",
+      "Smak til med muskat, salt og pepper."
+    ]
+  },
+  {
+    "id": "suppe-avgolemono",
+    "title": "Gresk sitronsuppe med kylling",
+    "category": "lunsj",
+    "mainProtein": "kylling",
+    "minutes": 35,
+    "servings": 2,
+    "tags": [
+      "gresk"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.205",
+        "qty": 300,
+        "unit": "g",
+        "note": "i biter"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 3,
+        "unit": "stk"
+      },
+      {
+        "foodId": "05.212",
+        "qty": 0.75,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.550",
+        "qty": 2,
+        "unit": "stk",
+        "note": "saft"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 7,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.120",
+        "qty": 1,
+        "unit": "ss",
+        "note": "hakket"
+      }
+    ],
+    "steps": [
+      "Kok opp kraft med løk og kylling, og kok i 10 minutter.",
+      "Ta ut kyllingen og strimle den.",
+      "Kok risen i kraften i 12 minutter.",
+      "Pisk egg og sitronsaft, og rør inn litt varm kraft i blandingen.",
+      "Hell blandingen tilbake i kjelen med kyllingen, varm uten å koke, og server med dill."
+    ]
+  },
+  {
+    "id": "suppe-minestrone-protein",
+    "title": "Minestrone med proteinpasta og salsiccia",
+    "category": "lunsj",
+    "mainProtein": "blandet",
+    "minutes": 35,
+    "servings": 2,
+    "tags": [
+      "italiensk"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.364",
+        "qty": 150,
+        "unit": "g",
+        "note": "i biter"
+      },
+      {
+        "foodId": "x.003",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.134",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.200",
+        "qty": 40,
+        "unit": "g",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.085",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 1,
+        "unit": "boks"
+      },
+      {
+        "foodId": "06.036",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.163",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Stek salsiccia i en kjele til den har fått farge.",
+      "Tilsett løk, gulrot og squash, og fres i 4 minutter.",
+      "Hell på tomater, kraft og oregano, og kok i 12 minutter.",
+      "Ha i bønner og proteinpasta, og kok i 6 minutter.",
+      "Server med revet parmesan."
+    ]
+  },
+  {
+    "id": "suppe-dal-paneer",
+    "title": "Dalsuppe med paneer og spinat",
+    "category": "lunsj",
+    "mainProtein": "meieri",
+    "minutes": 35,
+    "servings": 2,
+    "tags": [
+      "vegetar",
+      "krydret"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.184",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.301",
+        "qty": 150,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.064",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.780",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.069",
+        "qty": 2,
+        "unit": "stk",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.108",
+        "qty": 1,
+        "unit": "ss",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.158",
+        "qty": 2,
+        "unit": "ts"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 6,
+        "unit": "dl"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Stek paneer gyllen i olivenolje og sett til side.",
+      "Fres løk og ingefær med karri i samme kjele.",
+      "Tilsett linser, tomat og kraft, og kok i 20 minutter.",
+      "Rør inn kokosmelk og spinat, og la den falle sammen.",
+      "Server med paneer på toppen."
+    ]
+  },
+  {
+    "id": "suppe-orret-potet",
+    "title": "Potetsuppe med røkt ørret og dill",
+    "category": "lunsj",
+    "mainProtein": "laks",
+    "minutes": 30,
+    "servings": 2,
+    "tags": [
+      "fisk"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.260",
+        "qty": 250,
+        "unit": "g",
+        "note": "i biter"
+      },
+      {
+        "foodId": "06.004",
+        "qty": 300,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.284",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "01.229",
+        "qty": 4,
+        "unit": "dl"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.120",
+        "qty": 2,
+        "unit": "ss",
+        "note": "hakket"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Surr purre i smør i en kjele.",
+      "Tilsett potet, kraft og melk, og kok i 15 minutter.",
+      "Mos noe av potetene grovt direkte i suppen.",
+      "Ha i ørreten og varm i 2 minutter.",
+      "Smak til med pepper og server med dill."
+    ]
+  },
+  {
+    "id": "suppe-kald-agurk-skyr",
+    "title": "Kald agurksuppe med skyr, reker og valnøtter",
+    "category": "lunsj",
+    "mainProtein": "skalldyr",
+    "minutes": 15,
+    "servings": 2,
+    "tags": [
+      "uten koking",
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "x.001",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.010",
+        "qty": 400,
+        "unit": "g",
+        "note": "grovhakket"
+      },
+      {
+        "foodId": "04.387",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.560",
+        "qty": 30,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 1,
+        "unit": "fedd"
+      },
+      {
+        "foodId": "06.120",
+        "qty": 2,
+        "unit": "ss",
+        "note": "hakket"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.729",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Kjør skyr, agurk, hvitløk og sitronsaft glatt i en blender.",
+      "Smak til med salt og tynn ut med litt kaldt vann om ønskelig.",
+      "Sett suppen kaldt i 30 minutter.",
+      "Fordel i boller og topp med reker, hakkede valnøtter og dill.",
+      "Drypp over olivenolje før servering."
+    ]
+  }
+]
