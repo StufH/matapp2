@@ -76,3 +76,28 @@ test('ukenavigasjon går fram og tilbake', async ({ page }) => {
   await page.getByRole('button', { name: 'I dag' }).click()
   await expect(title).toHaveText(now!)
 })
+
+test('måltidsnavnet får plass i bredden på ukekortet', async ({ page }) => {
+  await page.goto('./#/uke')
+  const day = page.getByRole('region', { name: mondayLabel })
+  await day.getByRole('link', { name: `Legg til middag ${mondayLabel}` }).click()
+  await page.getByRole('list', { name: 'Forslag' }).getByRole('button').first().click()
+  const title = day.locator('.meal-title').first()
+  await expect(title).toBeVisible()
+  const box = (await title.boundingBox())!
+  // iPhone 13 er 390 px bred; navnet skal ha mer enn halve bredden.
+  expect(box.width).toBeGreaterThan(195)
+})
+
+test('porsjonsvelgeren ved ingrediensene har synlig navn', async ({ page }) => {
+  await page.goto('./#/uke')
+  const day = page.getByRole('region', { name: mondayLabel })
+  await day.getByRole('link', { name: `Legg til middag ${mondayLabel}` }).click()
+  await page.getByRole('list', { name: 'Forslag' }).getByRole('button').first().click()
+  await day.locator('.meal-row').first().click()
+  await expect(page.getByText('Lages til', { exact: true })).toBeVisible()
+
+  await page.goto('./#/bibliotek')
+  await page.getByRole('list', { name: 'Oppskrifter' }).getByRole('link').first().click()
+  await expect(page.getByText('Porsjoner', { exact: true })).toBeVisible()
+})

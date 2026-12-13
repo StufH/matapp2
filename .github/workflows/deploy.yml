@@ -32,6 +32,8 @@ jobs:
 
   deploy:
     needs: build
+    # Publiser bare når repoet er offentlig. Mens det er privat, kjøres bare tester og bygg.
+    if: ${{ !github.event.repository.private }}
     runs-on: ubuntu-latest
     environment:
       name: github-pages

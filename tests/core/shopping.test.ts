@@ -49,6 +49,16 @@ describe('buildShoppingList', () => {
     expect(kyl.display).toBe('800 g')
   })
 
+  it('hele stykker rundes opp i handlelisten – man kjøper ikke en halv løk', () => {
+    const half = recipe('h', [{ foodId: 'lok', qty: 1, unit: 'stk' }])
+    expect(buildShoppingList([meal('1', 'h', 1)], new Map([[half.id, half]]), foods, []).sections[0].items[0].display).toBe('1 stk')
+    // 0,5·2/5 + 3·8/5 blir 5,000000000000001 i flyttall – det er fortsatt 5 løk.
+    const c = recipe('c', [{ foodId: 'lok', qty: 0.5, unit: 'stk' }], 5)
+    const d = recipe('d', [{ foodId: 'lok', qty: 3, unit: 'stk' }], 5)
+    const list = buildShoppingList([meal('1', 'c', 2), meal('2', 'd', 8)], new Map([c, d].map((r) => [r.id, r])), foods, [])
+    expect(list.sections[0].items[0].display).toBe('5 stk')
+  })
+
   it('blandede enheter vises i gram', () => {
     const r = recipe('m', [{ foodId: 'melk', qty: 1, unit: 'dl' }, { foodId: 'lok', qty: 1, unit: 'stk' }], 1)
     const r2 = recipe('n', [{ foodId: 'melk', qty: 200, unit: 'g' }, { foodId: 'lok', qty: 1, unit: 'stk' }], 1)

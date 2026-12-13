@@ -89,8 +89,9 @@ export function RecipeView({
       </section>
 
       <section>
-        <div className="row-between section-title-row">
-          <h2 className="section-title">Ingredienser</h2>
+        <h2 className="section-title">Ingredienser</h2>
+        <div className="row-between portions-row">
+          <span>{portions.label}</span>
           <Stepper
             label={portions.label}
             value={portions.value}

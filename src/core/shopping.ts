@@ -1,4 +1,4 @@
-import { formatAmount } from './format'
+import { PIECES, formatAmount } from './format'
 import { SECTIONS, sectionFor, type StoreSection } from './store-sections'
 import type { FoodIndex, PlannedMeal, Recipe, Unit } from './types'
 import { gramsFor } from './units'
@@ -17,6 +17,9 @@ export interface ShoppingList {
 }
 
 const collator = new Intl.Collator('nb')
+
+/** I butikken kjøper man hele stykker. Toleransen fjerner flyttallsstøy (5,000000000000001 er 5). */
+const wholeUp = (qty: number) => Math.ceil(qty - 1e-9)
 
 export function buildShoppingList(
   meals: PlannedMeal[],
@@ -51,7 +54,9 @@ export function buildShoppingList(
   for (const [foodId, t] of totals) {
     const food = foods.get(foodId)!
     const [only] = t.units.size === 1 ? [...t.units] : []
-    const display = only ? formatAmount(only[1], only[0]) : formatAmount(t.grams, 'g')
+    const display = only
+      ? formatAmount(PIECES.has(only[0]) ? wholeUp(only[1]) : only[1], only[0])
+      : formatAmount(t.grams, 'g')
     const item: ShoppingItem = { foodId, name: food.name, grams: t.grams, display }
     if (pantrySet.has(foodId)) {
       pantryItems.push(item)

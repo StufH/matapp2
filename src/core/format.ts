@@ -3,7 +3,7 @@ import type { Ingredient, Unit } from './types'
 
 const roundTo = (n: number, step: number) => Math.round(n / step) * step
 
-const PIECES: ReadonlySet<Unit> = new Set(['stk', 'fedd', 'skive', 'neve', 'boks', 'beger', 'pakke'])
+export const PIECES: ReadonlySet<Unit> = new Set(['stk', 'fedd', 'skive', 'neve', 'boks', 'beger', 'pakke'])
 
 /** Viser en mengde slik man vil lese den på kjøkkenet. Avrundingen er bare for visning. */
 export function formatAmount(qty: number, unit: Unit): string {

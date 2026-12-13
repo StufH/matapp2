@@ -705,12 +705,8 @@ textarea {
   line-height: 1.1;
 }
 
-.section-title-row {
-  margin: var(--space-5) 0 var(--space-3);
-}
-
-.section-title-row .section-title {
-  margin: 0;
+.portions-row {
+  margin-bottom: var(--space-2);
 }
 
 .ingredients li {
@@ -839,10 +835,8 @@ textarea {
 
 .slot {
   display: grid;
-  grid-template-columns: 5.5rem minmax(0, 1fr);
-  align-items: center;
-  gap: var(--space-3);
-  min-height: 52px;
+  grid-template-columns: minmax(0, 1fr);
+  padding-top: var(--space-2);
   border-top: 1px solid var(--line);
 }
 
