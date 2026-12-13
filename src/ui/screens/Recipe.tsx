@@ -1,15 +1,19 @@
-import { useEffect, useState } from 'react'
+import { useLiveQuery } from 'dexie-react-hooks'
+import { useEffect, useState, type ReactNode } from 'react'
+import { formatDayLabel, weekStart } from '../../core/dates'
 import { formatAmount, scaleIngredient } from '../../core/format'
 import { scaleNutrients } from '../../core/nutrition'
 import { formatNumber } from '../../core/numbers'
 import { CATEGORY_LABEL } from '../../core/recipe-rules'
-import type { Recipe } from '../../core/types'
+import type { PlannedMeal, Recipe } from '../../core/types'
+import { db } from '../../db/db'
+import { removeMeal, updateMeal } from '../../db/plan-repo'
 import { foods } from '../../data/foods'
 import { NutritionRow } from '../components/NutritionRow'
 import { Stepper } from '../components/Stepper'
 import { Swatch } from '../components/Swatch'
 import { perServing, useRecipe } from '../hooks'
-import { toHash, useRoute } from '../router'
+import { navigate, toHash, useRoute } from '../router'
 
 function BackLink() {
   return (
@@ -28,10 +32,30 @@ function BackLink() {
   )
 }
 
-export function RecipeView({ recipe, myPortion = 1, initialPortions }: { recipe: Recipe; myPortion?: number; initialPortions?: number }) {
-  const [portions, setPortions] = useState(initialPortions ?? recipe.servings)
-  useEffect(() => setPortions(initialPortions ?? recipe.servings), [recipe.id, recipe.servings, initialPortions])
-  const factor = portions / recipe.servings
+export interface PortionControl {
+  value: number
+  onChange(v: number): void
+  label: string
+  step: number
+  min: number
+  max: number
+}
+
+export function RecipeView({
+  recipe,
+  myPortion = 1,
+  portions: controlled,
+  extra,
+}: {
+  recipe: Recipe
+  myPortion?: number
+  portions?: PortionControl
+  extra?: ReactNode
+}) {
+  const [local, setLocal] = useState(recipe.servings)
+  useEffect(() => setLocal(recipe.servings), [recipe.id, recipe.servings])
+  const portions: PortionControl = controlled ?? { value: local, onChange: setLocal, label: 'Porsjoner', step: 0.5, min: 0.5, max: 24 }
+  const factor = portions.value / recipe.servings
   const per = perServing(recipe)
 
   return (
@@ -48,6 +72,8 @@ export function RecipeView({ recipe, myPortion = 1, initialPortions }: { recipe:
         </div>
       </div>
 
+      {extra}
+
       <section className="panel nutrition" aria-label="Næringsverdier">
         <NutritionRow label="Per porsjon" n={per} />
         {myPortion !== 1 ? <NutritionRow label={`Din porsjon (${formatNumber(myPortion, 2)})`} n={scaleNutrients(per, myPortion)} /> : null}
@@ -56,7 +82,14 @@ export function RecipeView({ recipe, myPortion = 1, initialPortions }: { recipe:
       <section>
         <div className="row-between section-title-row">
           <h2 className="section-title">Ingredienser</h2>
-          <Stepper label="Porsjoner" value={portions} step={0.5} min={0.5} max={24} onChange={setPortions} />
+          <Stepper
+            label={portions.label}
+            value={portions.value}
+            step={portions.step}
+            min={portions.min}
+            max={portions.max}
+            onChange={portions.onChange}
+          />
         </div>
         <ul className="list ingredients">
           {recipe.ingredients.map((ing, i) => {
@@ -97,9 +130,45 @@ export function RecipeView({ recipe, myPortion = 1, initialPortions }: { recipe:
   )
 }
 
+function MealPanel({ meal }: { meal: PlannedMeal }) {
+  return (
+    <section className="panel meal-panel" aria-label="I planen">
+      <p className="meal-when">
+        I planen {formatDayLabel(meal.date).toLowerCase()}
+      </p>
+      <div className="row-between">
+        <span>Min porsjon</span>
+        <Stepper
+          label="Min porsjon"
+          value={meal.myPortion}
+          step={0.25}
+          min={0.25}
+          max={4}
+          onChange={(myPortion) =>
+            // Andres porsjoner står fast: lages-til følger endringen i min porsjon.
+            updateMeal(meal.id, { myPortion, cookPortions: Math.max(myPortion, meal.cookPortions + (myPortion - meal.myPortion)) })
+          }
+        />
+      </div>
+      <button
+        type="button"
+        className="btn btn-danger"
+        onClick={async () => {
+          await removeMeal(meal.id)
+          navigate({ name: 'uke', query: { uke: weekStart(meal.date) } })
+        }}
+      >
+        Fjern fra planen
+      </button>
+    </section>
+  )
+}
+
 export function RecipeScreen() {
   const route = useRoute()
   const recipe = useRecipe(route.params.id)
+  const mealId = route.query.meal
+  const meal = useLiveQuery(async () => (mealId ? ((await db.plannedMeals.get(mealId)) ?? null) : null), [mealId])
 
   return (
     <main className="screen">
@@ -114,6 +183,20 @@ export function RecipeScreen() {
             Gå til biblioteket
           </a>
         </div>
+      ) : meal === undefined ? null : meal ? (
+        <RecipeView
+          recipe={recipe}
+          myPortion={meal.myPortion}
+          extra={<MealPanel meal={meal} />}
+          portions={{
+            value: meal.cookPortions,
+            onChange: (cookPortions) => updateMeal(meal.id, { cookPortions }),
+            label: 'Lages til',
+            step: 1,
+            min: 1,
+            max: 20,
+          }}
+        />
       ) : (
         <RecipeView recipe={recipe} />
       )}

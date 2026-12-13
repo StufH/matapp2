@@ -34,3 +34,19 @@ export function formatDayLabel(key: string): string {
   const d = fromDateKey(key)
   return `${DAY_NAMES[d.getDay()]} ${d.getDate()}. ${MONTH_NAMES[d.getMonth()]}`
 }
+
+/** ISO-ukenummer (uka starter mandag, uke 1 inneholder årets første torsdag). */
+export function isoWeek(key: string): number {
+  const thursday = fromDateKey(addDays(weekStart(key), 3))
+  const jan1 = new Date(thursday.getFullYear(), 0, 1)
+  const dayOfYear = Math.round((thursday.getTime() - jan1.getTime()) / 86_400_000)
+  return Math.floor(dayOfYear / 7) + 1
+}
+
+/** «14.–20. des», eller «28. des – 3. jan» når uka går over to måneder. */
+export function formatWeekRange(weekStartKey: string): string {
+  const a = fromDateKey(weekStartKey)
+  const b = fromDateKey(addDays(weekStartKey, 6))
+  if (a.getMonth() === b.getMonth()) return `${a.getDate()}.–${b.getDate()}. ${MONTH_NAMES[b.getMonth()]}`
+  return `${a.getDate()}. ${MONTH_NAMES[a.getMonth()]} – ${b.getDate()}. ${MONTH_NAMES[b.getMonth()]}`
+}

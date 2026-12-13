@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { addDays, formatDayLabel, fromDateKey, toDateKey, weekDays, weekStart } from '../../src/core/dates'
+import { addDays, formatDayLabel, formatWeekRange, fromDateKey, isoWeek, toDateKey, weekDays, weekStart } from '../../src/core/dates'
 
 describe('dates', () => {
   it('bruker lokal dato også sent på kvelden', () => {
@@ -36,5 +36,17 @@ describe('dates', () => {
     expect(formatDayLabel('2026-12-14')).toBe('Man 14. des')
     expect(formatDayLabel('2026-12-13')).toBe('Søn 13. des')
     expect(formatDayLabel('2026-05-02')).toBe('Lør 2. mai')
+  })
+
+  it('gir ISO-ukenummer', () => {
+    expect(isoWeek('2026-12-14')).toBe(51)
+    expect(isoWeek('2026-01-01')).toBe(1)
+    expect(isoWeek('2027-01-01')).toBe(53)
+    expect(isoWeek('2027-01-04')).toBe(1)
+  })
+
+  it('viser uka som et datointervall', () => {
+    expect(formatWeekRange('2026-12-14')).toBe('14.–20. des')
+    expect(formatWeekRange('2026-12-28')).toBe('28. des – 3. jan')
   })
 })
