@@ -10,6 +10,8 @@ Appen ligger på **https://stufh.github.io/matapp/**
 2. Trykk på **Del**-knappen og velg **Legg til på Hjem-skjerm**.
 3. Åpne appen fra Hjem-skjermen. Etter første åpning virker den også uten nett.
 
+Bruk alltid appen fra Hjem-skjermen. Safari og appen på Hjem-skjermen har hver sin lagring, så det du planlegger i en Safari-fane, vises ikke i appen.
+
 ## Ta sikkerhetskopi
 
 Dataene ligger bare på telefonen. Hvis du sletter appen eller nettstedsdataene i Safari, forsvinner de.
