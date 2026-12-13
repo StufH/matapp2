@@ -8,10 +8,12 @@ import { CATEGORY_LABEL } from '../../core/recipe-rules'
 import type { PlannedMeal, Recipe } from '../../core/types'
 import { db } from '../../db/db'
 import { removeMeal, updateMeal } from '../../db/plan-repo'
+import { deleteOwnRecipe } from '../../db/recipes-repo'
 import { foods } from '../../data/foods'
 import { NutritionRow } from '../components/NutritionRow'
 import { Stepper } from '../components/Stepper'
 import { Swatch } from '../components/Swatch'
+import { SwapSheet } from '../components/SwapSheet'
 import { perServing, useRecipe } from '../hooks'
 import { navigate, toHash, useRoute } from '../router'
 
@@ -46,12 +48,15 @@ export function RecipeView({
   myPortion = 1,
   portions: controlled,
   extra,
+  mealId,
 }: {
   recipe: Recipe
   myPortion?: number
   portions?: PortionControl
   extra?: ReactNode
+  mealId?: string
 }) {
+  const [swapIndex, setSwapIndex] = useState<number | null>(null)
   const [local, setLocal] = useState(recipe.servings)
   useEffect(() => setLocal(recipe.servings), [recipe.id, recipe.servings])
   const portions: PortionControl = controlled ?? { value: local, onChange: setLocal, label: 'Porsjoner', step: 0.5, min: 0.5, max: 24 }
@@ -97,11 +102,16 @@ export function RecipeView({
             const food = foods.get(ing.foodId)
             return (
               <li key={`${ing.foodId}-${i}`} data-qty={scaled.qty} data-unit={scaled.unit}>
-                <span className="ing-amount num">{formatAmount(scaled.qty, scaled.unit)}</span>
-                <span className="ing-name">
-                  {food?.name ?? 'Ukjent matvare'}
-                  {ing.note ? <span className="muted">, {ing.note}</span> : null}
-                </span>
+                <button type="button" className="ing-btn" aria-label={`Bytt ${food?.name ?? 'ingrediens'}`} onClick={() => setSwapIndex(i)}>
+                  <span className="ing-amount num">{formatAmount(scaled.qty, scaled.unit)}</span>
+                  <span className="ing-name">
+                    {food?.name ?? 'Ukjent matvare'}
+                    {ing.note ? <span className="muted">, {ing.note}</span> : null}
+                  </span>
+                  <span className="ing-swap" aria-hidden="true">
+                    Bytt
+                  </span>
+                </button>
               </li>
             )
           })}
@@ -117,6 +127,23 @@ export function RecipeView({
         </ol>
       </section>
 
+      {recipe.source === 'egen' ? <OwnActions recipe={recipe} mealId={mealId} /> : null}
+
+      {swapIndex != null ? (
+        <SwapSheet
+          recipe={recipe}
+          index={swapIndex}
+          factor={factor}
+          myPortion={myPortion}
+          mealId={mealId}
+          onClose={() => setSwapIndex(null)}
+          onDone={(next) => {
+            setSwapIndex(null)
+            if (next.id !== recipe.id) navigate({ name: 'oppskrift', params: { id: next.id }, query: mealId ? { meal: mealId } : {} })
+          }}
+        />
+      ) : null}
+
       {recipe.tags.length ? (
         <p className="tags">
           {recipe.tags.map((t) => (
@@ -127,6 +154,31 @@ export function RecipeView({
         </p>
       ) : null}
     </article>
+  )
+}
+
+function OwnActions({ recipe, mealId }: { recipe: Recipe; mealId?: string }) {
+  async function remove() {
+    const used = await db.plannedMeals.filter((m) => m.recipeId === recipe.id).count()
+    const question = used
+      ? `Brukes i ${used} ${used === 1 ? 'måltid' : 'måltider'} i planen – de fjernes også. Slette din versjon?`
+      : 'Slette din versjon? Originalen i biblioteket blir liggende.'
+    if (!window.confirm(question)) return
+    await deleteOwnRecipe(recipe.id)
+    if (mealId || !recipe.baseRecipeId) navigate({ name: mealId ? 'uke' : 'bibliotek' })
+    else navigate({ name: 'oppskrift', params: { id: recipe.baseRecipeId } })
+  }
+  return (
+    <div className="own-actions">
+      {recipe.baseRecipeId ? (
+        <a className="btn" href={toHash({ name: 'oppskrift', params: { id: recipe.baseRecipeId } })}>
+          Se originalen
+        </a>
+      ) : null}
+      <button type="button" className="btn btn-danger" onClick={remove}>
+        Slett min versjon
+      </button>
+    </div>
   )
 }
 
@@ -187,6 +239,7 @@ export function RecipeScreen() {
         <RecipeView
           recipe={recipe}
           myPortion={meal.myPortion}
+          mealId={meal.id}
           extra={<MealPanel meal={meal} />}
           portions={{
             value: meal.cookPortions,

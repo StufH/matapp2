@@ -941,3 +941,131 @@ textarea {
 .day {
   scroll-margin-top: var(--space-4);
 }
+
+/* ---------- Bytteark ---------- */
+
+.sheet-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  background: rgb(27 42 71 / 0.45);
+}
+
+.sheet {
+  width: 100%;
+  max-width: 640px;
+  max-height: 88dvh;
+  overflow-y: auto;
+  display: grid;
+  gap: var(--space-3);
+  padding: var(--space-4) var(--space-4) calc(var(--space-5) + var(--safe-bottom));
+  background: var(--paper);
+  border-top: 2px solid var(--ink);
+  border-radius: var(--radius-l) var(--radius-l) 0 0;
+  outline: none;
+  animation: sheet-in 0.2s ease-out;
+}
+
+@keyframes sheet-in {
+  from {
+    transform: translateY(24px);
+    opacity: 0;
+  }
+}
+
+.sheet-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sheet-head h2 {
+  font-size: var(--step-1);
+  font-weight: 750;
+}
+
+.sheet-sub {
+  margin: var(--space-2) 0 0;
+  font-size: var(--step-0);
+  font-weight: 750;
+}
+
+.swap-list {
+  display: grid;
+  gap: var(--space-1);
+}
+
+.swap-option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  width: 100%;
+  min-height: 52px;
+  padding: var(--space-2) var(--space-3);
+  border: none;
+  border-radius: var(--radius-s);
+  background: var(--surface);
+  text-align: left;
+  cursor: pointer;
+}
+
+.swap-name {
+  font-weight: 600;
+}
+
+.swap-delta {
+  display: grid;
+  justify-items: end;
+  flex: none;
+  font-size: var(--step--1);
+  color: var(--muted);
+}
+
+.swap-delta .up {
+  color: var(--ok);
+  font-weight: 700;
+}
+
+.swap-delta .down {
+  color: var(--danger);
+  font-weight: 700;
+}
+
+.swap-amount {
+  justify-self: start;
+}
+
+.ing-btn {
+  display: grid;
+  grid-template-columns: 6.5rem 1fr auto;
+  gap: var(--space-3);
+  align-items: baseline;
+  width: 100%;
+  padding: var(--space-2) 0;
+  border: none;
+  background: none;
+  text-align: left;
+  cursor: pointer;
+}
+
+.ingredients li {
+  display: block;
+  padding: 0;
+}
+
+.ing-swap {
+  font-size: var(--step--1);
+  color: var(--cobalt);
+  font-weight: 650;
+}
+
+.own-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-top: var(--space-5);
+}
