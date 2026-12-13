@@ -1,0 +1,418 @@
+# Matvarer oppskriftene kan bruke. Format: id | navn | protein per 100 g | enheter (gram per enhet)
+09.179 | Agavesirup | 0 g protein/100 g | g, kg, dl (140 g), ml, l, ss (16 g), ts (5 g)
+06.010 | Agurk | 1 g protein/100 g | g, kg, dl (55 g), ml, l, ss (8 g), ts (3 g), stk (315 g), skive (6 g)
+08.254 | Aioli | 3 g protein/100 g | g, kg, dl (120 g), ml, l, ss (18 g), ts (6 g)
+04.341 | Alaska pollock | 16 g protein/100 g | g, kg
+06.517 | Ananas | 0 g protein/100 g | g, kg, stk (339 g)
+06.842 | Ananas, fryst | 0 g protein/100 g | g, kg
+04.075 | Ansjos | 13 g protein/100 g | g, kg, stk (20 g)
+06.520 | Appelsin | 1 g protein/100 g | g, kg, stk (152 g)
+06.568 | Appelsinjuice | 1 g protein/100 g | g, kg, dl (100 g), ml, l, ss (15 g), ts (5 g)
+06.521 | Aprikos | 1 g protein/100 g | g, kg, stk (33 g)
+06.270 | Artisjokkhjerter | 2 g protein/100 g | g, kg
+06.012 | Asparges | 2 g protein/100 g | g, kg, stk (8 g)
+06.098 | Aspargesbønner | 2 g protein/100 g | g, kg, stk (3 g)
+06.015 | Aubergine | 1 g protein/100 g | g, kg, stk (231 g), skive (25 g)
+06.524 | Avokado | 2 g protein/100 g | g, kg
+06.148 | Babymais | 3 g protein/100 g | g, kg, stk (15 g)
+06.211 | Babyspinat | 3 g protein/100 g | g, kg, dl (12 g), ml, l, ss (2 g), ts (1 g)
+x.008 | Bacon | 15 g protein/100 g | g, kg, skive (15 g), pakke (140 g)
+12.018 | Bakepulver | 5 g protein/100 g | g, kg, ts (6 g), klype
+06.119 | Bambusskudd | 2 g protein/100 g | g, kg, dl (60 g), ml, l, ss (9 g), ts (3 g), stk (3 g)
+06.525 | Banan | 1 g protein/100 g | g, kg, stk (79 g)
+03.051 | Bankekjøtt av storfe | 22 g protein/100 g | g, kg
+06.111 | Basilikum, fersk | 3 g protein/100 g | g, kg, dl (5 g), ml, l, ss (1 g), ts (0 g), klype
+06.151 | Basilikum, tørket | 23 g protein/100 g | g, kg, ts (1 g), klype
+05.305 | Basmatiris | 9 g protein/100 g | g, kg, dl (80 g), ml, l, ss (12 g), ts (4 g)
+04.262 | Blekksprut (akkar) | 15 g protein/100 g | g, kg
+06.016 | Blomkål | 2 g protein/100 g | g, kg, stk (355 g)
+06.746 | Blomkål, fryst | 1 g protein/100 g | g, kg, stk (480 g)
+06.502 | Blåbær | 1 g protein/100 g | g, kg, dl (55 g), ml, l, ss (8 g), ts (3 g)
+06.847 | Blåbær, fryst | 0 g protein/100 g | g, kg, dl (55 g), ml, l, ss (8 g), ts (3 g)
+06.797 | Blåbærsyltetøy | 0 g protein/100 g | g, kg, dl (115 g), ml, l, ss (16 g), ts (5 g)
+04.053 | Blåskjell | 14 g protein/100 g | g, kg, dl (70 g), ml, l, ss (11 g), ts (4 g), stk (4 g)
+03.221 | Bogstek av storfe | 21 g protein/100 g | g, kg
+05.231 | Bokhvete | 13 g protein/100 g | g, kg, dl (75 g), ml, l, ss (10 g), ts (3 g)
+06.503 | Bringebær | 1 g protein/100 g | g, kg, dl (50 g), ml, l, ss (8 g), ts (3 g), stk (5 g)
+06.841 | Bringebær, fryst | 1 g protein/100 g | g, kg
+04.322 | Brisling i olje | 18 g protein/100 g | g, kg
+06.018 | Brokkoli | 3 g protein/100 g | g, kg, stk (340 g)
+06.740 | Brokkoli, fryst | 2 g protein/100 g | g, kg, stk (395 g)
+01.186 | Brunost | 11 g protein/100 g | g, kg, skive (8 g)
+09.001 | Brunt sukker | 0 g protein/100 g | g, kg, dl (70 g), ml, l, ss (10 g), ts (3 g)
+05.233 | Bulgur | 12 g protein/100 g | g, kg, dl (80 g), ml, l, ss (13 g), ts (4 g)
+10.100 | Buljong, pulver | 17 g protein/100 g | g, kg, dl (70 g), ml, l, ss (11 g), ts (4 g)
+01.345 | Burrata | 12 g protein/100 g | g, kg
+10.130 | Butterdeig | 5 g protein/100 g | g, kg, stk (85 g), klype
+06.210 | Butternut-gresskar | 1 g protein/100 g | g, kg
+06.844 | Bærmiks, fryst | 1 g protein/100 g | g, kg
+06.846 | Bønner i chilisaus | 5 g protein/100 g | g, kg, boks (410 g)
+06.024 | Bønner i tomatsaus | 4 g protein/100 g | g, kg, dl (110 g), ml, l, ss (19 g), ts (6 g)
+06.145 | Bønnespirer | 6 g protein/100 g | g, kg, dl (45 g), ml, l, ss (7 g), ts (2 g)
+06.582 | Cashewnøtter | 18 g protein/100 g | g, kg, dl (60 g), ml, l, ss (9 g), ts (3 g), stk (1 g), neve (20 g)
+06.165 | Cayennepepper | 12 g protein/100 g | g, kg, ts (3 g), klype
+01.027 | Cheddar | 25 g protein/100 g | g, kg, dl (40 g), ml, l, ss (6 g), ts (2 g)
+06.752 | Cherrytomater | 1 g protein/100 g | g, kg, stk (15 g)
+01.251 | Chèvre | 15 g protein/100 g | g, kg
+05.380 | Chiafrø | 21 g protein/100 g | g, kg, dl (70 g), ml, l, ss (10 g), ts (3 g)
+06.152 | Chilipulver | 14 g protein/100 g | g, kg, ts (3 g), klype
+03.363 | Chorizo | 21 g protein/100 g | g, kg, skive (3 g)
+01.028 | Cottage cheese | 13 g protein/100 g | g, kg, dl (100 g), ml, l, ss (16 g), ts (5 g)
+x.011 | Cottage cheese mager | 13 g protein/100 g | g, kg, dl (100 g), ml, l, ss (15 g), ts (5 g), beger (250 g)
+05.225 | Couscous | 12 g protein/100 g | g, kg, dl (75 g), ml, l, ss (11 g), ts (4 g)
+01.089 | Crème fraîche | 2 g protein/100 g | g, kg, dl (100 g), ml, l, ss (18 g), ts (6 g), beger (300 g)
+08.257 | Cæsardressing | 8 g protein/100 g | g, kg, dl (120 g), ml, l, ss (18 g), ts (6 g)
+06.120 | Dill, fersk | 4 g protein/100 g | g, kg, dl (12 g), ml, l, ss (2 g), ts (1 g), klype
+06.206 | Dill, tørket | 20 g protein/100 g | g, kg, klype
+06.528 | Druer | 1 g protein/100 g | g, kg, dl (70 g), ml, l, ss (11 g), ts (4 g), stk (5 g)
+06.197 | Edamamebønner | 11 g protein/100 g | g, kg
+01.030 | Edamer | 28 g protein/100 g | g, kg, dl (40 g), ml, l, ss (6 g), ts (2 g), skive (10 g)
+12.027 | Eddik | 0 g protein/100 g | g, kg, dl (100 g), ml, l, ss (11 g), ts (5 g), klype
+02.001 | Egg | 13 g protein/100 g | g, kg, dl (100 g), ml, l, ss (15 g), ts (5 g), stk (48 g)
+02.002 | Eggehvite | 10 g protein/100 g | g, kg, dl (100 g), ml, l, ss (15 g), ts (5 g), stk (37 g)
+02.003 | Eggeplomme | 16 g protein/100 g | g, kg, dl (100 g), ml, l, ss (15 g), ts (5 g), stk (18 g)
+05.330 | Eggnudler | 12 g protein/100 g | g, kg
+03.054 | Entrecôte | 21 g protein/100 g | g, kg
+06.758 | Eple | 0 g protein/100 g | g, kg, stk (113 g)
+10.178 | Eplecidereddik | 0 g protein/100 g | g, kg, dl (100 g), ml, l, ss (11 g), ts (5 g), klype
+06.803 | Eplemos uten tilsatt sukker | 0 g protein/100 g | g, kg, dl (115 g), ml, l, ss (16 g), ts (5 g)
+06.183 | Estragon | 23 g protein/100 g | g, kg, klype
+06.137 | Feltsalat | 3 g protein/100 g | g, kg, dl (10 g), ml, l, ss (2 g), ts (1 g)
+03.029 | Fenalår | 28 g protein/100 g | g, kg, skive (15 g)
+06.112 | Fennikel | 1 g protein/100 g | g, kg, dl (45 g), ml, l, ss (7 g), ts (2 g), stk (130 g)
+05.226 | Fersk pasta | 10 g protein/100 g | g, kg
+06.532 | Fersken | 1 g protein/100 g | g, kg, stk (144 g)
+01.188 | Fetaost | 18 g protein/100 g | g, kg, dl (60 g), ml, l, ss (9 g), ts (3 g), stk (200 g)
+06.212 | Fiken | 1 g protein/100 g | g, kg
+10.132 | Filodeig | 8 g protein/100 g | g, kg, stk (25 g), klype
+04.079 | Fiskeboller, hermetisk | 10 g protein/100 g | g, kg, stk (25 g)
+04.270 | Fiskefarse | 10 g protein/100 g | g, kg
+x.004 | Fiskesaus | 5 g protein/100 g | g, kg, dl (120 g), ml, l, ss (18 g), ts (6 g)
+03.056 | Flatbiff av storfe | 23 g protein/100 g | g, kg
+08.201 | Fransk dressing | 0 g protein/100 g | g, kg, dl (90 g), ml, l, ss (10 g), ts (3 g)
+05.332 | Fullkornspasta | 13 g protein/100 g | g, kg, dl (35 g), ml, l, ss (5 g), ts (2 g)
+05.021 | Fullkornsris | 9 g protein/100 g | g, kg, dl (80 g), ml, l, ss (12 g), ts (4 g)
+x.007 | Fullkornstortilla | 9 g protein/100 g | g, kg, stk (60 g)
+03.218 | Fårikålkjøtt | 18 g protein/100 g | g, kg
+01.032 | Gamalost | 54 g protein/100 g | g, kg
+01.052 | Geitost | 13 g protein/100 g | g, kg, skive (8 g)
+05.379 | Glassnudler | 0 g protein/100 g | g, kg
+x.005 | Gochujang | 4 g protein/100 g | g, kg, dl (127 g), ml, l, ss (19 g), ts (6 g)
+01.261 | Gorgonzola | 19 g protein/100 g | g, kg
+01.336 | Grana padano | 32 g protein/100 g | g, kg, dl (40 g), ml, l, ss (6 g), ts (2 g)
+06.596 | Granateple | 2 g protein/100 g | g, kg, stk (125 g)
+04.255 | Gravlaks | 21 g protein/100 g | g, kg, skive (25 g)
+01.335 | Gresk yoghurt 10 % | 5 g protein/100 g | g, kg, dl (100 g), ml, l, ss (15 g), ts (5 g)
+01.334 | Gresk yoghurt 2 % | 9 g protein/100 g | g, kg, dl (100 g), ml, l, ss (15 g), ts (5 g)
+05.170 | Gresskarkjerner | 36 g protein/100 g | g, kg, dl (60 g), ml, l, ss (9 g), ts (3 g)
+06.034 | Gressløk | 3 g protein/100 g | g, kg, dl (18 g), ml, l, ss (3 g), ts (1 g), klype
+03.199 | Grillpølse, mager | 13 g protein/100 g | g, kg, stk (60 g)
+05.342 | Grovbrød | 9 g protein/100 g | g, kg, skive (40 g)
+01.262 | Gruyère | 30 g protein/100 g | g, kg
+06.146 | Grønn chili | 2 g protein/100 g | g, kg, stk (5 g), klype
+06.047 | Grønn paprika | 1 g protein/100 g | g, kg, stk (123 g), skive (10 g)
+06.027 | Grønne erter, fryst | 5 g protein/100 g | g, kg, dl (60 g), ml, l, ss (12 g), ts (4 g)
+06.104 | Grønne linser | 21 g protein/100 g | g, kg, dl (85 g), ml, l, ss (13 g), ts (4 g)
+06.130 | Grønne linser, hermetisk | 6 g protein/100 g | g, kg, dl (100 g), ml, l, ss (18 g), ts (6 g)
+06.556 | Grønne oliven | 1 g protein/100 g | g, kg, dl (50 g), ml, l, ss (8 g), ts (3 g)
+06.035 | Grønnkål | 3 g protein/100 g | g, kg, dl (55 g), ml, l, ss (8 g), ts (3 g)
+06.215 | Grønnsaksblanding, fryst | 2 g protein/100 g | g, kg
+06.672 | Guacamole | 2 g protein/100 g | g, kg
+06.088 | Gul paprika | 1 g protein/100 g | g, kg, stk (123 g), skive (10 g)
+01.185 | Gulost | 27 g protein/100 g | g, kg, dl (40 g), ml, l, ss (6 g), ts (2 g), skive (10 g)
+06.036 | Gulrot | 0 g protein/100 g | g, kg, stk (71 g)
+06.153 | Gurkemeie | 10 g protein/100 g | g, kg, ts (3 g), klype
+06.070 | Hakkede tomater, hermetisk | 1 g protein/100 g | g, kg, dl (100 g), ml, l, ss (15 g), ts (5 g), boks (400 g)
+01.270 | Halloumi | 22 g protein/100 g | g, kg
+05.061 | Hamburgerbrød | 8 g protein/100 g | g, kg, stk (80 g)
+03.132 | Hamburgere, rå | 20 g protein/100 g | g, kg, stk (100 g)
+06.553 | Hasselnøtter | 13 g protein/100 g | g, kg, dl (60 g), ml, l, ss (9 g), ts (3 g), stk (0 g), neve (20 g)
+05.003 | Havregryn | 14 g protein/100 g | g, kg, dl (40 g), ml, l, ss (6 g), ts (2 g)
+05.122 | Havrekli | 12 g protein/100 g | g, kg, dl (50 g), ml, l, ss (7 g), ts (2 g)
+05.004 | Havremel | 14 g protein/100 g | g, kg, dl (55 g), ml, l, ss (7 g), ts (2 g)
+01.236 | Helmelk | 3 g protein/100 g | g, kg, dl (100 g), ml, l, ss (15 g), ts (5 g)
+06.207 | Hjertesalat | 2 g protein/100 g | g, kg, dl (25 g), ml, l, ss (4 g), ts (1 g)
+06.037 | Hodekål | 1 g protein/100 g | g, kg, dl (35 g), ml, l, ss (5 g), ts (2 g), stk (1058 g)
+10.197 | Hoisinsaus | 3 g protein/100 g | g, kg, dl (100 g), ml, l, ss (11 g), ts (5 g)
+06.209 | Hokkaido-gresskar | 1 g protein/100 g | g, kg
+09.003 | Honning | 0 g protein/100 g | g, kg, dl (147 g), ml, l, ss (22 g), ts (11 g), beger (15 g)
+06.610 | Honningmelon | 0 g protein/100 g | g, kg, stk (170 g), skive (55 g)
+06.679 | Hummus | 6 g protein/100 g | g, kg
+05.548 | Hvetekli | 16 g protein/100 g | g, kg, dl (25 g), ml, l, ss (4 g), ts (1 g)
+05.010 | Hvetemel | 12 g protein/100 g | g, kg, dl (55 g), ml, l, ss (9 g), ts (3 g)
+05.222 | Hvetenudler | 11 g protein/100 g | g, kg, pakke (85 g)
+06.166 | Hvit pepper | 10 g protein/100 g | g, kg, ts (4 g), klype
+06.134 | Hvite bønner, hermetisk | 7 g protein/100 g | g, kg, dl (85 g), ml, l, ss (19 g), ts (6 g)
+06.038 | Hvitløk | 8 g protein/100 g | g, kg, stk (36 g), fedd (3 g)
+06.154 | Hvitløkspulver | 17 g protein/100 g | g, kg, ts (4 g), klype
+04.110 | Hysefilet | 19 g protein/100 g | g, kg
+03.058 | Indrefilet av storfe | 22 g protein/100 g | g, kg
+06.108 | Ingefær | 2 g protein/100 g | g, kg, dl (60 g), ml, l, ss (9 g), ts (3 g)
+06.155 | Ingefær, malt | 9 g protein/100 g | g, kg, ts (2 g), klype
+06.059 | Isbergsalat | 1 g protein/100 g | g, kg, dl (25 g), ml, l, ss (4 g), ts (1 g), stk (432 g)
+06.125 | Jalapeño | 1 g protein/100 g | g, kg, stk (13 g)
+05.306 | Jasminris | 8 g protein/100 g | g, kg, dl (80 g), ml, l, ss (12 g), ts (4 g)
+06.504 | Jordbær | 1 g protein/100 g | g, kg, dl (60 g), ml, l, ss (9 g), ts (3 g)
+06.840 | Jordbær, fryst | 0 g protein/100 g | g, kg
+06.109 | Jordskokk | 2 g protein/100 g | g, kg, dl (55 g), ml, l, ss (8 g), ts (3 g), stk (12 g)
+09.011 | Kakaopulver | 23 g protein/100 g | g, kg, dl (50 g), ml, l, ss (7 g), ts (2 g), klype
+03.204 | Kalkunfilet | 25 g protein/100 g | g, kg
+03.239 | Kalkunkjøtt | 23 g protein/100 g | g, kg
+03.323 | Kalkunpålegg | 21 g protein/100 g | g, kg, skive (11 g)
+03.037 | Kalvestek | 21 g protein/100 g | g, kg
+04.114 | Kamskjell | 8 g protein/100 g | g, kg, stk (8 g)
+06.156 | Kanel | 4 g protein/100 g | g, kg, ts (4 g), klype
+06.116 | Kantarell | 2 g protein/100 g | g, kg, dl (30 g), ml, l, ss (5 g), ts (2 g), stk (4 g)
+06.129 | Kapers | 2 g protein/100 g | g, kg, dl (60 g), ml, l, ss (9 g), ts (3 g), stk (3 g)
+03.126 | Karbonadedeig | 21 g protein/100 g | g, kg, pakke (400 g)
+06.157 | Kardemomme | 11 g protein/100 g | g, kg, ts (3 g), klype
+06.158 | Karri | 14 g protein/100 g | g, kg, ts (3 g), klype
+10.131 | Karripasta | 5 g protein/100 g | g, kg, dl (100 g), ml, l, ss (18 g), ts (6 g), klype
+06.159 | Karve | 20 g protein/100 g | g, kg, ts (3 g), klype
+04.089 | Kaviar (tube) | 8 g protein/100 g | g, kg
+06.079 | Ketchup | 1 g protein/100 g | g, kg, dl (110 g), ml, l, ss (20 g), ts (7 g)
+06.133 | Kidneybønner, hermetisk | 6 g protein/100 g | g, kg, dl (90 g), ml, l, ss (18 g), ts (6 g)
+06.128 | Kikerter, hermetisk | 6 g protein/100 g | g, kg, dl (75 g), ml, l, ss (19 g), ts (6 g)
+05.383 | Kikertmel | 23 g protein/100 g | g, kg
+06.040 | Kinakål | 1 g protein/100 g | g, kg, dl (30 g), ml, l, ss (5 g), ts (2 g), stk (676 g)
+06.506 | Kirsebær | 1 g protein/100 g | g, kg, dl (60 g), ml, l, ss (9 g), ts (3 g), stk (6 g)
+06.539 | Kiwi | 1 g protein/100 g | g, kg, stk (56 g), skive (15 g)
+03.397 | Kjøttdeig av storfe | 19 g protein/100 g | g, kg, pakke (400 g)
+03.348 | Kjøttdeig av svin | 20 g protein/100 g | g, kg, pakke (100 g)
+06.526 | Klementin | 1 g protein/100 g | g, kg, stk (54 g)
+05.397 | Knekkebrød med frø (proteinrikt) | 17 g protein/100 g | g, kg, stk (21 g)
+05.148 | Knekkebrød, grovt | 9 g protein/100 g | g, kg, stk (12 g)
+06.701 | Kokosmelk | 2 g protein/100 g | g, kg, dl (95 g), ml, l, ss (10 g), ts (3 g), klype
+06.780 | Kokosmelk, lett | 1 g protein/100 g | g, kg, dl (95 g), ml, l, ss (10 g), ts (3 g), klype
+08.249 | Kokosolje | 0 g protein/100 g | g, kg, dl (90 g), ml, l, ss (10 g), ts (5 g)
+03.103 | Kokt skinke (pålegg) | 20 g protein/100 g | g, kg, skive (15 g)
+04.340 | Kongereker/scampi | 18 g protein/100 g | g, kg, stk (17 g)
+06.121 | Koriander, fersk | 2 g protein/100 g | g, kg, dl (5 g), ml, l, ss (1 g), ts (0 g), klype
+06.194 | Korianderfrø | 12 g protein/100 g | g, kg, ts (2 g), klype
+04.091 | Krabbekjøtt, hermetisk | 23 g protein/100 g | g, kg, boks (95 g)
+12.004 | Kraft/buljong, ferdig | 0 g protein/100 g | g, kg, dl (100 g), ml, l, ss (15 g), ts (5 g)
+01.015 | Kremfløte | 2 g protein/100 g | g, kg, dl (100 g), ml, l, ss (11 g), ts (4 g)
+01.271 | Kremost lett | 8 g protein/100 g | g, kg
+01.212 | Kremost med urter | 6 g protein/100 g | g, kg
+01.150 | Kremost naturell | 6 g protein/100 g | g, kg
+01.083 | Kulturmelk | 3 g protein/100 g | g, kg, dl (100 g), ml, l, ss (15 g), ts (5 g)
+01.036 | Kvarg 1 % (Kesam) | 10 g protein/100 g | g, kg, dl (100 g), ml, l, ss (18 g), ts (6 g), beger (300 g)
+01.226 | Kvarg 7 % (Kesam) | 7 g protein/100 g | g, kg, dl (100 g), ml, l, ss (18 g), ts (6 g), beger (300 g)
+04.325 | Kveitefilet | 19 g protein/100 g | g, kg
+03.356 | Kylling- og kalkunpølse | 16 g protein/100 g | g, kg, stk (60 g)
+03.006 | Kylling, hel | 18 g protein/100 g | g, kg, stk (703 g)
+03.205 | Kyllingfilet | 23 g protein/100 g | g, kg
+03.366 | Kyllingkjøttdeig | 18 g protein/100 g | g, kg, pakke (400 g)
+03.225 | Kyllinglår med skinn | 17 g protein/100 g | g, kg, stk (133 g)
+03.332 | Kyllinglår uten skinn | 18 g protein/100 g | g, kg, stk (104 g)
+03.333 | Kyllinglårfilet | 18 g protein/100 g | g, kg, stk (66 g)
+03.331 | Kyllinglårklubber | 17 g protein/100 g | g, kg, stk (48 g)
+03.334 | Kyllinglårklubber uten skinn | 18 g protein/100 g | g, kg, stk (40 g)
+06.041 | Kålrot | 1 g protein/100 g | g, kg, stk (689 g)
+04.220 | Laksefilet | 20 g protein/100 g | g, kg
+03.215 | Lammebog | 19 g protein/100 g | g, kg
+03.212 | Lammefilet | 22 g protein/100 g | g, kg
+03.211 | Lammeflatbiff | 21 g protein/100 g | g, kg
+03.479 | Lammekjøttdeig | 19 g protein/100 g | g, kg, pakke (400 g)
+03.266 | Lammekoteletter | 20 g protein/100 g | g, kg, stk (77 g)
+03.014 | Lammelår | 20 g protein/100 g | g, kg
+04.019 | Lange | 18 g protein/100 g | g, kg
+06.177 | Laurbærblad | 8 g protein/100 g | g, kg, klype
+08.022 | Lettmajones | 1 g protein/100 g | g, kg, dl (95 g), ml, l, ss (14 g), ts (5 g)
+01.229 | Lettmelk | 4 g protein/100 g | g, kg, dl (100 g), ml, l, ss (15 g), ts (5 g)
+01.088 | Lettrømme 10 % | 3 g protein/100 g | g, kg, dl (100 g), ml, l, ss (18 g), ts (6 g), beger (300 g)
+01.087 | Lettrømme 18 % | 3 g protein/100 g | g, kg, dl (100 g), ml, l, ss (18 g), ts (6 g), beger (300 g)
+04.042 | Lettsaltet torsk | 17 g protein/100 g | g, kg
+06.603 | Lime | 1 g protein/100 g | g, kg, stk (13 g), skive (10 g)
+05.012 | Linfrø | 18 g protein/100 g | g, kg, dl (60 g), ml, l, ss (8 g), ts (3 g)
+05.084 | Lompe | 5 g protein/100 g | g, kg
+06.042 | Løk | 1 g protein/100 g | g, kg, dl (55 g), ml, l, ss (8 g), ts (3 g), stk (149 g)
+01.064 | Magerost, smørbar | 18 g protein/100 g | g, kg
+06.745 | Mais, fryst | 3 g protein/100 g | g, kg, dl (70 g), ml, l, ss (11 g), ts (4 g)
+06.736 | Mais, hermetisk | 3 g protein/100 g | g, kg, dl (70 g), ml, l, ss (13 g), ts (4 g)
+05.015 | Maisenna | 0 g protein/100 g | g, kg, dl (60 g), ml, l, ss (9 g), ts (3 g)
+06.044 | Maiskolbe | 3 g protein/100 g | g, kg, dl (70 g), ml, l, ss (11 g), ts (4 g), stk (78 g)
+05.248 | Maistortilla | 5 g protein/100 g | g, kg, stk (42 g)
+08.009 | Majones | 1 g protein/100 g | g, kg, dl (95 g), ml, l, ss (14 g), ts (5 g)
+04.022 | Makrell | 19 g protein/100 g | g, kg
+04.378 | Makrell i tomat | 12 g protein/100 g | g, kg
+05.420 | Mandelmel | 22 g protein/100 g | g, kg, dl (50 g), ml, l, ss (5 g), ts (2 g)
+06.107 | Mandler | 21 g protein/100 g | g, kg, dl (60 g), ml, l, ss (9 g), ts (3 g), stk (1 g), neve (20 g)
+06.542 | Mango | 0 g protein/100 g | g, kg, stk (238 g)
+06.839 | Mango, fryst | 0 g protein/100 g | g, kg
+01.263 | Mascarpone | 5 g protein/100 g | g, kg
+01.175 | Matfløte 18 % | 3 g protein/100 g | g, kg, dl (100 g), ml, l, ss (11 g), ts (4 g)
+03.128 | Medisterdeig | 18 g protein/100 g | g, kg, pakke (400 g)
+09.004 | Melis | 0 g protein/100 g | g, kg, dl (55 g), ml, l, ss (8 g), ts (3 g)
+01.066 | Mozzarella | 27 g protein/100 g | g, kg, dl (40 g), ml, l, ss (6 g), ts (2 g), stk (125 g)
+01.138 | Mozzarella lett | 30 g protein/100 g | g, kg, dl (40 g), ml, l, ss (6 g), ts (2 g), stk (125 g)
+01.297 | Mozzarella, fersk (i lake) | 16 g protein/100 g | g, kg
+06.508 | Multer | 2 g protein/100 g | g, kg, dl (50 g), ml, l, ss (8 g), ts (3 g), stk (3 g)
+06.161 | Muskat | 6 g protein/100 g | g, kg, ts (4 g), klype
+06.259 | Mynte, fersk | 4 g protein/100 g | g, kg, klype
+05.235 | Müsli | 11 g protein/100 g | g, kg, dl (50 g), ml, l, ss (8 g), ts (3 g)
+03.064 | Mørbrad av storfe | 22 g protein/100 g | g, kg
+09.133 | Mørk sjokolade 70 % | 8 g protein/100 g | g, kg
+03.083 | Nakkekoteletter | 18 g protein/100 g | g, kg, stk (149 g)
+10.133 | Natron | 0 g protein/100 g | g, kg, ts (6 g), klype
+06.605 | Nektarin | 1 g protein/100 g | g, kg, stk (105 g)
+06.162 | Nellik | 6 g protein/100 g | g, kg, ts (3 g), klype
+06.139 | Nori | 8 g protein/100 g | g, kg, stk (3 g)
+06.001 | Nypotet | 2 g protein/100 g | g, kg, stk (46 g)
+01.043 | Nøkkelost | 27 g protein/100 g | g, kg, skive (10 g)
+08.019 | Olivenolje | 0 g protein/100 g | g, kg, dl (90 g), ml, l, ss (10 g), ts (3 g)
+06.163 | Oregano | 9 g protein/100 g | g, kg, ts (1 g), klype
+06.175 | Pak choi | 2 g protein/100 g | g, kg, dl (30 g), ml, l, ss (5 g), ts (2 g)
+01.301 | Paneer | 26 g protein/100 g | g, kg
+06.164 | Paprikapulver | 14 g protein/100 g | g, kg, ts (3 g), klype
+01.200 | Parmesan | 31 g protein/100 g | g, kg, dl (40 g), ml, l, ss (6 g), ts (2 g)
+06.581 | Pasjonsfrukt | 3 g protein/100 g | g, kg, stk (11 g)
+05.016 | Pasta | 12 g protein/100 g | g, kg, dl (35 g), ml, l, ss (5 g), ts (2 g)
+06.049 | Pastinakk | 1 g protein/100 g | g, kg, dl (55 g), ml, l, ss (8 g), ts (3 g), stk (80 g)
+06.557 | Peanøtter | 26 g protein/100 g | g, kg, dl (60 g), ml, l, ss (9 g), ts (3 g), stk (1 g), neve (20 g)
+06.559 | Peanøttsmør | 23 g protein/100 g | g, kg, dl (113 g), ml, l, ss (17 g), ts (6 g)
+03.475 | Pepperoni | 24 g protein/100 g | g, kg
+05.443 | Perlebygg | 9 g protein/100 g | g, kg, dl (80 g), ml, l, ss (12 g), ts (4 g)
+05.442 | Perlespelt | 12 g protein/100 g | g, kg
+06.050 | Persille, fersk | 3 g protein/100 g | g, kg, dl (12 g), ml, l, ss (2 g), ts (1 g), klype
+06.167 | Persille, tørket | 27 g protein/100 g | g, kg, ts (1 g), klype
+06.144 | Pesto, grønn | 5 g protein/100 g | g, kg, dl (100 g), ml, l, ss (18 g), ts (6 g)
+06.269 | Pesto, rød | 4 g protein/100 g | g, kg, dl (100 g), ml, l, ss (18 g), ts (6 g)
+06.614 | Pinjekjerner | 14 g protein/100 g | g, kg, dl (60 g), ml, l, ss (10 g), ts (3 g)
+06.668 | Pistasjnøtter | 22 g protein/100 g | g, kg, dl (50 g), ml, l, ss (8 g), ts (3 g), stk (1 g)
+05.188 | Pitabrød | 8 g protein/100 g | g, kg, stk (75 g)
+06.544 | Plomme | 1 g protein/100 g | g, kg, stk (47 g)
+05.385 | Polarbrød | 10 g protein/100 g | g, kg, stk (38 g)
+06.004 | Potet | 2 g protein/100 g | g, kg, stk (45 g)
+05.020 | Potetmel | 0 g protein/100 g | g, kg, dl (70 g), ml, l, ss (11 g), ts (4 g)
+x.003 | Proteinpasta | 20 g protein/100 g | g, kg, dl (40 g), ml, l, ss (6 g), ts (2 g)
+x.002 | Proteinpulver (myse) | 75 g protein/100 g | g, kg, dl (40 g), ml, l, ss (10 g), ts (3 g)
+01.341 | Pultost | 35 g protein/100 g | g, kg
+06.284 | Purre | 2 g protein/100 g | g, kg, dl (45 g), ml, l, ss (7 g), ts (2 g), stk (174 g), skive (2 g)
+06.760 | Pære | 0 g protein/100 g | g, kg
+06.663 | Quinoa | 13 g protein/100 g | g, kg, dl (70 g), ml, l, ss (11 g), ts (4 g)
+01.267 | Raclette | 26 g protein/100 g | g, kg, skive (35 g)
+08.235 | Rapsolje | 0 g protein/100 g | g, kg, dl (90 g), ml, l, ss (10 g), ts (3 g)
+06.054 | Reddik | 1 g protein/100 g | g, kg, stk (4 g)
+04.387 | Reker, pillede | 21 g protein/100 g | g, kg
+08.013 | Remulade | 1 g protein/100 g | g, kg, dl (95 g), ml, l, ss (14 g), ts (5 g)
+01.219 | Revet ost | 30 g protein/100 g | g, kg, dl (40 g), ml, l, ss (6 g), ts (2 g)
+03.090 | Ribbe | 17 g protein/100 g | g, kg
+01.266 | Ricotta | 8 g protein/100 g | g, kg
+05.212 | Ris | 8 g protein/100 g | g, kg, dl (80 g), ml, l, ss (12 g), ts (4 g)
+05.254 | Ris, kokt | 3 g protein/100 g | g, kg
+05.194 | Riskaker | 8 g protein/100 g | g, kg, stk (6 g)
+05.331 | Risnudler | 6 g protein/100 g | g, kg
+05.384 | Risottoris | 6 g protein/100 g | g, kg, dl (90 g), ml, l, ss (14 g), ts (5 g)
+05.550 | Rispapir | 5 g protein/100 g | g, kg, klype
+03.354 | Roastbiff (pålegg) | 25 g protein/100 g | g, kg, skive (13 g)
+06.138 | Romanosalat | 1 g protein/100 g | g, kg, dl (30 g), ml, l, ss (5 g), ts (2 g)
+06.055 | Rosenkål | 5 g protein/100 g | g, kg, stk (10 g)
+06.549 | Rosiner | 3 g protein/100 g | g, kg, dl (60 g), ml, l, ss (9 g), ts (3 g)
+06.168 | Rosmarin, fersk | 3 g protein/100 g | g, kg, ts (1 g), klype
+06.169 | Rosmarin, tørket | 5 g protein/100 g | g, kg, ts (1 g), klype
+06.100 | Ruccola | 3 g protein/100 g | g, kg, dl (11 g), ml, l, ss (2 g), ts (1 g)
+05.026 | Rugmel | 9 g protein/100 g | g, kg, dl (55 g), ml, l, ss (9 g), ts (3 g)
+03.219 | Rundstek av storfe | 22 g protein/100 g | g, kg
+05.064 | Rundstykke | 9 g protein/100 g | g, kg, stk (85 g)
+06.115 | Rød chili | 2 g protein/100 g | g, kg, stk (5 g), klype
+06.048 | Rød paprika | 1 g protein/100 g | g, kg, stk (123 g), skive (10 g)
+06.057 | Rødbete | 2 g protein/100 g | g, kg, dl (55 g), ml, l, ss (8 g), ts (3 g), stk (103 g)
+06.184 | Røde linser | 23 g protein/100 g | g, kg, dl (85 g), ml, l, ss (13 g), ts (4 g)
+06.093 | Rødkål | 1 g protein/100 g | g, kg, dl (35 g), ml, l, ss (5 g), ts (2 g), stk (960 g)
+04.005 | Rødspette | 17 g protein/100 g | g, kg
+12.119 | Rødvinseddik | 0 g protein/100 g | g, kg, dl (100 g), ml, l, ss (11 g), ts (5 g), klype
+04.018 | Røkt laks | 23 g protein/100 g | g, kg, skive (25 g)
+03.105 | Røkt svinekam | 14 g protein/100 g | g, kg, skive (15 g)
+06.866 | Røkt tofu | 15 g protein/100 g | g, kg
+04.260 | Røkt ørret | 20 g protein/100 g | g, kg, skive (20 g)
+01.180 | Rømmedressing | 3 g protein/100 g | g, kg, dl (100 g), ml, l, ss (18 g), ts (6 g)
+04.117 | Røye | 16 g protein/100 g | g, kg
+03.426 | Salami | 25 g protein/100 g | g, kg, skive (7 g)
+06.058 | Salatblanding | 1 g protein/100 g | g, kg, dl (25 g), ml, l, ss (4 g), ts (1 g)
+06.202 | Salsa | 1 g protein/100 g | g, kg
+03.364 | Salsiccia | 22 g protein/100 g | g, kg, skive (3 g)
+12.022 | Salt | 0 g protein/100 g | g, kg, dl (130 g), ml, l, ss (20 g), ts (7 g), klype
+06.558 | Saltede peanøtter | 27 g protein/100 g | g, kg, dl (60 g), ml, l, ss (9 g), ts (3 g), stk (1 g)
+x.010 | Sambal oelek | 2 g protein/100 g | g, kg, dl (100 g), ml, l, ss (15 g), ts (5 g)
+05.006 | Sammalt hvetemel | 13 g protein/100 g | g, kg, dl (60 g), ml, l, ss (9 g), ts (3 g)
+04.029 | Seifilet | 18 g protein/100 g | g, kg
+06.060 | Sellerirot | 1 g protein/100 g | g, kg, dl (50 g), ml, l, ss (8 g), ts (3 g), stk (382 g)
+05.029 | Semulegryn | 10 g protein/100 g | g, kg, dl (70 g), ml, l, ss (10 g), ts (3 g)
+12.008 | Sennep | 6 g protein/100 g | g, kg, dl (100 g), ml, l, ss (16 g), ts (5 g), klype
+03.512 | Serranoskinke | 31 g protein/100 g | g, kg
+05.147 | Sesamfrø | 23 g protein/100 g | g, kg, dl (60 g), ml, l, ss (9 g), ts (3 g)
+08.105 | Sesamolje | 0 g protein/100 g | g, kg, dl (90 g), ml, l, ss (10 g), ts (3 g)
+01.086 | Seterrømme | 2 g protein/100 g | g, kg, dl (100 g), ml, l, ss (18 g), ts (6 g), beger (300 g)
+06.127 | Shiitake | 2 g protein/100 g | g, kg, dl (30 g), ml, l, ss (5 g), ts (2 g), stk (8 g)
+06.865 | Silketofu | 5 g protein/100 g | g, kg
+06.550 | Sitron | 1 g protein/100 g | g, kg, stk (42 g), skive (15 g)
+06.729 | Sitronsaft | 0 g protein/100 g | g, kg, dl (100 g), ml, l, ss (11 g), ts (4 g), stk (33 g)
+06.124 | Sjalottløk | 2 g protein/100 g | g, kg, dl (55 g), ml, l, ss (8 g), ts (3 g)
+06.062 | Sjampinjong | 2 g protein/100 g | g, kg, dl (35 g), ml, l, ss (5 g), ts (2 g), stk (16 g)
+06.063 | Sjampinjong, hermetisk | 3 g protein/100 g | g, kg, dl (75 g), ml, l, ss (11 g), ts (4 g)
+01.289 | Skummet melk | 5 g protein/100 g | g, kg, dl (100 g), ml, l, ss (15 g), ts (5 g)
+01.233 | Skyr med smak | 10 g protein/100 g | g, kg, dl (100 g), ml, l, ss (15 g), ts (5 g), beger (160 g)
+x.001 | Skyr naturell | 11 g protein/100 g | g, kg, dl (105 g), ml, l, ss (16 g), ts (5 g), beger (170 g)
+08.005 | Smør | 1 g protein/100 g | g, kg, dl (90 g), ml, l, ss (14 g), ts (5 g), beger (10 g)
+06.513 | Solbær | 1 g protein/100 g | g, kg, dl (50 g), ml, l, ss (8 g), ts (3 g)
+05.126 | Solsikkefrø | 24 g protein/100 g | g, kg, dl (55 g), ml, l, ss (8 g), ts (3 g)
+06.103 | Soltørkede tomater | 9 g protein/100 g | g, kg, stk (7 g)
+12.111 | Sort pepper | 10 g protein/100 g | g, kg, ts (3 g), klype
+06.611 | Sorte oliven | 2 g protein/100 g | g, kg, dl (50 g), ml, l, ss (8 g), ts (3 g)
+06.737 | Soyaprotein, tørr | 43 g protein/100 g | g, kg
+10.126 | Soyasaus | 3 g protein/100 g | g, kg, dl (115 g), ml, l, ss (13 g), ts (4 g)
+03.111 | Spekeskinke | 30 g protein/100 g | g, kg, skive (8 g)
+05.495 | Speltmel | 14 g protein/100 g | g, kg, dl (55 g), ml, l, ss (9 g), ts (3 g)
+06.064 | Spinat | 3 g protein/100 g | g, kg, dl (12 g), ml, l, ss (2 g), ts (1 g)
+06.065 | Spinat, fryst | 2 g protein/100 g | g, kg
+06.266 | Spisskummen | 18 g protein/100 g | g, kg, ts (3 g), klype
+06.067 | Spisskål | 2 g protein/100 g | g, kg, dl (35 g), ml, l, ss (5 g), ts (2 g), stk (640 g)
+06.085 | Squash | 1 g protein/100 g | g, kg, stk (251 g), skive (15 g)
+x.006 | Sriracha | 2 g protein/100 g | g, kg, dl (113 g), ml, l, ss (17 g), ts (6 g)
+06.068 | Stangselleri | 1 g protein/100 g | g, kg, dl (50 g), ml, l, ss (8 g), ts (3 g), stk (289 g)
+04.037 | Steinbitfilet | 19 g protein/100 g | g, kg
+03.476 | Storfekjøtt (strimler/gryte) | 22 g protein/100 g | g, kg
+09.002 | Sukker | 0 g protein/100 g | g, kg, dl (90 g), ml, l, ss (13 g), ts (5 g), stk (2 g)
+06.031 | Sukkererter | 4 g protein/100 g | g, kg, stk (4 g)
+06.132 | Svarte bønner, hermetisk | 7 g protein/100 g | g, kg, dl (90 g), ml, l, ss (15 g), ts (5 g)
+03.209 | Svinefilet (indrefilet) | 23 g protein/100 g | g, kg
+03.086 | Svinemørbrad | 23 g protein/100 g | g, kg
+03.208 | Svineschnitzel | 22 g protein/100 g | g, kg
+10.177 | Sweet chili-saus | 1 g protein/100 g | g, kg, dl (113 g), ml, l, ss (17 g), ts (6 g)
+06.076 | Sylteagurk | 1 g protein/100 g | g, kg, skive (5 g)
+06.077 | Syltede rødbeter | 1 g protein/100 g | g, kg, dl (70 g), ml, l, ss (11 g), ts (4 g), skive (12 g)
+06.140 | Syltet ingefær | 1 g protein/100 g | g, kg
+06.136 | Søtpotet | 2 g protein/100 g | g, kg, stk (94 g)
+x.009 | Tacokrydder | 7 g protein/100 g | g, kg, dl (53 g), ml, l, ss (8 g), ts (3 g), pakke (28 g), klype
+05.382 | Tacoskjell | 6 g protein/100 g | g, kg
+06.702 | Tahini | 19 g protein/100 g | g, kg, dl (107 g), ml, l, ss (16 g), ts (5 g)
+06.685 | Tempeh | 20 g protein/100 g | g, kg
+06.171 | Timian, fersk | 6 g protein/100 g | g, kg, ts (1 g), klype
+06.172 | Timian, tørket | 9 g protein/100 g | g, kg, ts (1 g), klype
+06.704 | Tofu | 13 g protein/100 g | g, kg, dl (100 g), ml, l, ss (15 g), ts (5 g)
+06.069 | Tomat | 0 g protein/100 g | g, kg, stk (95 g), skive (13 g)
+06.080 | Tomatpuré | 5 g protein/100 g | g, kg, dl (100 g), ml, l, ss (18 g), ts (6 g)
+04.038 | Torskefilet | 17 g protein/100 g | g, kg
+05.381 | Tortillalefse | 9 g protein/100 g | g, kg
+04.107 | Tunfisk i olje, hermetisk | 25 g protein/100 g | g, kg, dl (95 g), ml, l, ss (14 g), ts (5 g), boks (185 g)
+04.108 | Tunfisk i vann, hermetisk | 24 g protein/100 g | g, kg, dl (95 g), ml, l, ss (14 g), ts (5 g)
+04.043 | Tunfisk, fersk | 24 g protein/100 g | g, kg
+06.515 | Tyttebær | 1 g protein/100 g | g, kg, dl (55 g), ml, l, ss (8 g), ts (3 g)
+06.673 | Tzatziki | 2 g protein/100 g | g, kg
+06.228 | Tørkede tranebær | 0 g protein/100 g | g, kg
+12.009 | Tørrgjær | 40 g protein/100 g | g, kg, klype
+06.560 | Valnøtter | 14 g protein/100 g | g, kg, dl (45 g), ml, l, ss (7 g), ts (2 g), stk (1 g), neve (20 g)
+09.108 | Vaniljesukker | 0 g protein/100 g | g, kg, ts (5 g)
+06.543 | Vannmelon | 1 g protein/100 g | g, kg, skive (80 g)
+04.024 | Varmrøkt makrell | 20 g protein/100 g | g, kg
+06.837 | Vegetarisk kjøttdeig | 17 g protein/100 g | g, kg
+06.113 | Vårløk | 2 g protein/100 g | g, kg, dl (40 g), ml, l, ss (6 g), ts (2 g), stk (18 g)
+06.106 | Wokgrønnsaker, fryst | 2 g protein/100 g | g, kg
+10.139 | Wonton-ark | 10 g protein/100 g | g, kg, klype
+10.218 | Worcestersaus | 1 g protein/100 g | g, kg
+01.011 | Yoghurt naturell | 4 g protein/100 g | g, kg, dl (100 g), ml, l, ss (18 g), ts (6 g)
+03.066 | Ytrefilet av storfe | 23 g protein/100 g | g, kg
+03.210 | Ytrefilet av svin | 23 g protein/100 g | g, kg
+04.256 | Ørretfilet | 19 g protein/100 g | g, kg
+06.126 | Østerssopp | 2 g protein/100 g | g, kg, dl (30 g), ml, l, ss (5 g), ts (2 g), stk (6 g)

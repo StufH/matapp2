@@ -1,0 +1,1715 @@
+[
+ {
+  "id": "01.229",
+  "name": "Lettmelk"
+ },
+ {
+  "id": "01.289",
+  "name": "Skummet melk"
+ },
+ {
+  "id": "01.236",
+  "name": "Helmelk"
+ },
+ {
+  "id": "01.083",
+  "name": "Kulturmelk"
+ },
+ {
+  "id": "01.011",
+  "name": "Yoghurt naturell"
+ },
+ {
+  "id": "01.334",
+  "name": "Gresk yoghurt 2 %"
+ },
+ {
+  "id": "01.335",
+  "name": "Gresk yoghurt 10 %"
+ },
+ {
+  "id": "01.233",
+  "name": "Skyr med smak"
+ },
+ {
+  "id": "01.015",
+  "name": "Kremfløte"
+ },
+ {
+  "id": "01.175",
+  "name": "Matfløte 18 %"
+ },
+ {
+  "id": "01.087",
+  "name": "Lettrømme 18 %"
+ },
+ {
+  "id": "01.088",
+  "name": "Lettrømme 10 %"
+ },
+ {
+  "id": "01.089",
+  "name": "Crème fraîche"
+ },
+ {
+  "id": "01.028",
+  "name": "Cottage cheese"
+ },
+ {
+  "id": "01.036",
+  "name": "Kvarg 1 % (Kesam)"
+ },
+ {
+  "id": "01.226",
+  "name": "Kvarg 7 % (Kesam)"
+ },
+ {
+  "id": "01.150",
+  "name": "Kremost naturell"
+ },
+ {
+  "id": "01.271",
+  "name": "Kremost lett"
+ },
+ {
+  "id": "01.212",
+  "name": "Kremost med urter"
+ },
+ {
+  "id": "01.263",
+  "name": "Mascarpone"
+ },
+ {
+  "id": "01.266",
+  "name": "Ricotta"
+ },
+ {
+  "id": "01.066",
+  "name": "Mozzarella"
+ },
+ {
+  "id": "01.138",
+  "name": "Mozzarella lett"
+ },
+ {
+  "id": "01.297",
+  "name": "Mozzarella, fersk (i lake)"
+ },
+ {
+  "id": "01.345",
+  "name": "Burrata"
+ },
+ {
+  "id": "01.188",
+  "name": "Fetaost"
+ },
+ {
+  "id": "01.200",
+  "name": "Parmesan"
+ },
+ {
+  "id": "01.270",
+  "name": "Halloumi"
+ },
+ {
+  "id": "01.301",
+  "name": "Paneer"
+ },
+ {
+  "id": "01.251",
+  "name": "Chèvre"
+ },
+ {
+  "id": "01.027",
+  "name": "Cheddar"
+ },
+ {
+  "id": "01.185",
+  "name": "Gulost"
+ },
+ {
+  "id": "01.043",
+  "name": "Nøkkelost"
+ },
+ {
+  "id": "01.262",
+  "name": "Gruyère"
+ },
+ {
+  "id": "01.219",
+  "name": "Revet ost"
+ },
+ {
+  "id": "01.186",
+  "name": "Brunost"
+ },
+ {
+  "id": "01.052",
+  "name": "Geitost"
+ },
+ {
+  "id": "01.032",
+  "name": "Gamalost"
+ },
+ {
+  "id": "01.341",
+  "name": "Pultost"
+ },
+ {
+  "id": "01.180",
+  "name": "Rømmedressing"
+ },
+ {
+  "id": "02.001",
+  "name": "Egg"
+ },
+ {
+  "id": "02.002",
+  "name": "Eggehvite"
+ },
+ {
+  "id": "02.003",
+  "name": "Eggeplomme"
+ },
+ {
+  "id": "03.205",
+  "name": "Kyllingfilet"
+ },
+ {
+  "id": "03.333",
+  "name": "Kyllinglårfilet"
+ },
+ {
+  "id": "03.332",
+  "name": "Kyllinglår uten skinn"
+ },
+ {
+  "id": "03.331",
+  "name": "Kyllinglårklubber"
+ },
+ {
+  "id": "03.006",
+  "name": "Kylling, hel"
+ },
+ {
+  "id": "03.204",
+  "name": "Kalkunfilet"
+ },
+ {
+  "id": "03.239",
+  "name": "Kalkunkjøtt"
+ },
+ {
+  "id": "03.366",
+  "name": "Kyllingkjøttdeig"
+ },
+ {
+  "id": "03.126",
+  "name": "Karbonadedeig"
+ },
+ {
+  "id": "03.397",
+  "name": "Kjøttdeig av storfe"
+ },
+ {
+  "id": "03.348",
+  "name": "Kjøttdeig av svin"
+ },
+ {
+  "id": "03.479",
+  "name": "Lammekjøttdeig"
+ },
+ {
+  "id": "03.132",
+  "name": "Hamburgere, rå"
+ },
+ {
+  "id": "03.056",
+  "name": "Flatbiff av storfe"
+ },
+ {
+  "id": "03.066",
+  "name": "Ytrefilet av storfe"
+ },
+ {
+  "id": "03.058",
+  "name": "Indrefilet av storfe"
+ },
+ {
+  "id": "03.064",
+  "name": "Mørbrad av storfe"
+ },
+ {
+  "id": "03.054",
+  "name": "Entrecôte"
+ },
+ {
+  "id": "03.219",
+  "name": "Rundstek av storfe"
+ },
+ {
+  "id": "03.221",
+  "name": "Bogstek av storfe"
+ },
+ {
+  "id": "03.476",
+  "name": "Storfekjøtt (strimler/gryte)"
+ },
+ {
+  "id": "03.051",
+  "name": "Bankekjøtt av storfe"
+ },
+ {
+  "id": "03.209",
+  "name": "Svinefilet (indrefilet)"
+ },
+ {
+  "id": "03.210",
+  "name": "Ytrefilet av svin"
+ },
+ {
+  "id": "03.208",
+  "name": "Svineschnitzel"
+ },
+ {
+  "id": "03.083",
+  "name": "Nakkekoteletter"
+ },
+ {
+  "id": "03.090",
+  "name": "Ribbe"
+ },
+ {
+  "id": "03.105",
+  "name": "Røkt svinekam"
+ },
+ {
+  "id": "03.212",
+  "name": "Lammefilet"
+ },
+ {
+  "id": "03.014",
+  "name": "Lammelår"
+ },
+ {
+  "id": "03.218",
+  "name": "Fårikålkjøtt"
+ },
+ {
+  "id": "03.266",
+  "name": "Lammekoteletter"
+ },
+ {
+  "id": "03.111",
+  "name": "Spekeskinke"
+ },
+ {
+  "id": "03.029",
+  "name": "Fenalår"
+ },
+ {
+  "id": "03.354",
+  "name": "Roastbiff (pålegg)"
+ },
+ {
+  "id": "03.323",
+  "name": "Kalkunpålegg"
+ },
+ {
+  "id": "03.103",
+  "name": "Kokt skinke (pålegg)"
+ },
+ {
+  "id": "03.475",
+  "name": "Pepperoni"
+ },
+ {
+  "id": "03.363",
+  "name": "Chorizo"
+ },
+ {
+  "id": "03.364",
+  "name": "Salsiccia"
+ },
+ {
+  "id": "03.199",
+  "name": "Grillpølse, mager"
+ },
+ {
+  "id": "03.356",
+  "name": "Kylling- og kalkunpølse"
+ },
+ {
+  "id": "04.220",
+  "name": "Laksefilet"
+ },
+ {
+  "id": "04.256",
+  "name": "Ørretfilet"
+ },
+ {
+  "id": "04.018",
+  "name": "Røkt laks"
+ },
+ {
+  "id": "04.255",
+  "name": "Gravlaks"
+ },
+ {
+  "id": "04.260",
+  "name": "Røkt ørret"
+ },
+ {
+  "id": "04.024",
+  "name": "Varmrøkt makrell"
+ },
+ {
+  "id": "04.038",
+  "name": "Torskefilet"
+ },
+ {
+  "id": "04.029",
+  "name": "Seifilet"
+ },
+ {
+  "id": "04.110",
+  "name": "Hysefilet"
+ },
+ {
+  "id": "04.042",
+  "name": "Lettsaltet torsk"
+ },
+ {
+  "id": "04.037",
+  "name": "Steinbitfilet"
+ },
+ {
+  "id": "04.325",
+  "name": "Kveitefilet"
+ },
+ {
+  "id": "04.005",
+  "name": "Rødspette"
+ },
+ {
+  "id": "04.117",
+  "name": "Røye"
+ },
+ {
+  "id": "04.341",
+  "name": "Alaska pollock"
+ },
+ {
+  "id": "04.043",
+  "name": "Tunfisk, fersk"
+ },
+ {
+  "id": "04.108",
+  "name": "Tunfisk i vann, hermetisk"
+ },
+ {
+  "id": "04.107",
+  "name": "Tunfisk i olje, hermetisk"
+ },
+ {
+  "id": "04.387",
+  "name": "Reker, pillede"
+ },
+ {
+  "id": "04.340",
+  "name": "Kongereker/scampi"
+ },
+ {
+  "id": "04.053",
+  "name": "Blåskjell"
+ },
+ {
+  "id": "04.114",
+  "name": "Kamskjell"
+ },
+ {
+  "id": "04.091",
+  "name": "Krabbekjøtt, hermetisk"
+ },
+ {
+  "id": "04.378",
+  "name": "Makrell i tomat"
+ },
+ {
+  "id": "04.089",
+  "name": "Kaviar (tube)"
+ },
+ {
+  "id": "04.270",
+  "name": "Fiskefarse"
+ },
+ {
+  "id": "04.079",
+  "name": "Fiskeboller, hermetisk"
+ },
+ {
+  "id": "04.075",
+  "name": "Ansjos"
+ },
+ {
+  "id": "05.003",
+  "name": "Havregryn"
+ },
+ {
+  "id": "05.004",
+  "name": "Havremel"
+ },
+ {
+  "id": "05.010",
+  "name": "Hvetemel",
+  "pantry": true
+ },
+ {
+  "id": "05.006",
+  "name": "Sammalt hvetemel"
+ },
+ {
+  "id": "05.495",
+  "name": "Speltmel"
+ },
+ {
+  "id": "05.026",
+  "name": "Rugmel"
+ },
+ {
+  "id": "05.122",
+  "name": "Havrekli"
+ },
+ {
+  "id": "05.548",
+  "name": "Hvetekli"
+ },
+ {
+  "id": "05.420",
+  "name": "Mandelmel"
+ },
+ {
+  "id": "05.383",
+  "name": "Kikertmel"
+ },
+ {
+  "id": "05.016",
+  "name": "Pasta"
+ },
+ {
+  "id": "05.332",
+  "name": "Fullkornspasta"
+ },
+ {
+  "id": "05.226",
+  "name": "Fersk pasta"
+ },
+ {
+  "id": "05.212",
+  "name": "Ris"
+ },
+ {
+  "id": "05.305",
+  "name": "Basmatiris"
+ },
+ {
+  "id": "05.306",
+  "name": "Jasminris"
+ },
+ {
+  "id": "05.384",
+  "name": "Risottoris"
+ },
+ {
+  "id": "05.021",
+  "name": "Fullkornsris"
+ },
+ {
+  "id": "05.254",
+  "name": "Ris, kokt"
+ },
+ {
+  "id": "05.225",
+  "name": "Couscous"
+ },
+ {
+  "id": "05.233",
+  "name": "Bulgur"
+ },
+ {
+  "id": "06.663",
+  "name": "Quinoa"
+ },
+ {
+  "id": "05.443",
+  "name": "Perlebygg"
+ },
+ {
+  "id": "05.442",
+  "name": "Perlespelt"
+ },
+ {
+  "id": "05.330",
+  "name": "Eggnudler"
+ },
+ {
+  "id": "05.331",
+  "name": "Risnudler"
+ },
+ {
+  "id": "05.222",
+  "name": "Hvetenudler"
+ },
+ {
+  "id": "05.381",
+  "name": "Tortillalefse"
+ },
+ {
+  "id": "05.248",
+  "name": "Maistortilla"
+ },
+ {
+  "id": "05.382",
+  "name": "Tacoskjell"
+ },
+ {
+  "id": "05.342",
+  "name": "Grovbrød"
+ },
+ {
+  "id": "05.188",
+  "name": "Pitabrød"
+ },
+ {
+  "id": "05.061",
+  "name": "Hamburgerbrød"
+ },
+ {
+  "id": "05.064",
+  "name": "Rundstykke"
+ },
+ {
+  "id": "05.385",
+  "name": "Polarbrød"
+ },
+ {
+  "id": "05.148",
+  "name": "Knekkebrød, grovt"
+ },
+ {
+  "id": "05.397",
+  "name": "Knekkebrød med frø (proteinrikt)"
+ },
+ {
+  "id": "05.194",
+  "name": "Riskaker"
+ },
+ {
+  "id": "05.235",
+  "name": "Müsli"
+ },
+ {
+  "id": "05.029",
+  "name": "Semulegryn"
+ },
+ {
+  "id": "05.084",
+  "name": "Lompe"
+ },
+ {
+  "id": "05.550",
+  "name": "Rispapir"
+ },
+ {
+  "id": "05.015",
+  "name": "Maisenna",
+  "pantry": true
+ },
+ {
+  "id": "05.020",
+  "name": "Potetmel",
+  "pantry": true
+ },
+ {
+  "id": "12.018",
+  "name": "Bakepulver",
+  "pantry": true
+ },
+ {
+  "id": "10.133",
+  "name": "Natron",
+  "pantry": true
+ },
+ {
+  "id": "12.009",
+  "name": "Tørrgjær"
+ },
+ {
+  "id": "06.042",
+  "name": "Løk"
+ },
+ {
+  "id": "06.124",
+  "name": "Sjalottløk"
+ },
+ {
+  "id": "06.038",
+  "name": "Hvitløk"
+ },
+ {
+  "id": "06.113",
+  "name": "Vårløk"
+ },
+ {
+  "id": "06.284",
+  "name": "Purre"
+ },
+ {
+  "id": "06.036",
+  "name": "Gulrot"
+ },
+ {
+  "id": "06.018",
+  "name": "Brokkoli"
+ },
+ {
+  "id": "06.740",
+  "name": "Brokkoli, fryst"
+ },
+ {
+  "id": "06.016",
+  "name": "Blomkål"
+ },
+ {
+  "id": "06.048",
+  "name": "Rød paprika"
+ },
+ {
+  "id": "06.047",
+  "name": "Grønn paprika"
+ },
+ {
+  "id": "06.088",
+  "name": "Gul paprika"
+ },
+ {
+  "id": "06.010",
+  "name": "Agurk"
+ },
+ {
+  "id": "06.069",
+  "name": "Tomat"
+ },
+ {
+  "id": "06.752",
+  "name": "Cherrytomater"
+ },
+ {
+  "id": "06.085",
+  "name": "Squash"
+ },
+ {
+  "id": "06.015",
+  "name": "Aubergine"
+ },
+ {
+  "id": "06.064",
+  "name": "Spinat"
+ },
+ {
+  "id": "06.211",
+  "name": "Babyspinat"
+ },
+ {
+  "id": "06.065",
+  "name": "Spinat, fryst"
+ },
+ {
+  "id": "06.100",
+  "name": "Ruccola"
+ },
+ {
+  "id": "06.059",
+  "name": "Isbergsalat"
+ },
+ {
+  "id": "06.138",
+  "name": "Romanosalat"
+ },
+ {
+  "id": "06.207",
+  "name": "Hjertesalat"
+ },
+ {
+  "id": "06.058",
+  "name": "Salatblanding"
+ },
+ {
+  "id": "06.035",
+  "name": "Grønnkål"
+ },
+ {
+  "id": "06.037",
+  "name": "Hodekål"
+ },
+ {
+  "id": "06.093",
+  "name": "Rødkål"
+ },
+ {
+  "id": "06.040",
+  "name": "Kinakål"
+ },
+ {
+  "id": "06.175",
+  "name": "Pak choi"
+ },
+ {
+  "id": "06.067",
+  "name": "Spisskål"
+ },
+ {
+  "id": "06.055",
+  "name": "Rosenkål"
+ },
+ {
+  "id": "06.112",
+  "name": "Fennikel"
+ },
+ {
+  "id": "06.068",
+  "name": "Stangselleri"
+ },
+ {
+  "id": "06.060",
+  "name": "Sellerirot"
+ },
+ {
+  "id": "06.041",
+  "name": "Kålrot"
+ },
+ {
+  "id": "06.049",
+  "name": "Pastinakk"
+ },
+ {
+  "id": "06.057",
+  "name": "Rødbete"
+ },
+ {
+  "id": "06.054",
+  "name": "Reddik"
+ },
+ {
+  "id": "06.210",
+  "name": "Butternut-gresskar"
+ },
+ {
+  "id": "06.209",
+  "name": "Hokkaido-gresskar"
+ },
+ {
+  "id": "06.136",
+  "name": "Søtpotet"
+ },
+ {
+  "id": "06.004",
+  "name": "Potet"
+ },
+ {
+  "id": "06.062",
+  "name": "Sjampinjong"
+ },
+ {
+  "id": "06.127",
+  "name": "Shiitake"
+ },
+ {
+  "id": "06.063",
+  "name": "Sjampinjong, hermetisk"
+ },
+ {
+  "id": "06.012",
+  "name": "Asparges"
+ },
+ {
+  "id": "06.031",
+  "name": "Sukkererter"
+ },
+ {
+  "id": "06.027",
+  "name": "Grønne erter, fryst"
+ },
+ {
+  "id": "06.736",
+  "name": "Mais, hermetisk"
+ },
+ {
+  "id": "06.148",
+  "name": "Babymais"
+ },
+ {
+  "id": "06.119",
+  "name": "Bambusskudd"
+ },
+ {
+  "id": "06.270",
+  "name": "Artisjokkhjerter"
+ },
+ {
+  "id": "06.524",
+  "name": "Avokado"
+ },
+ {
+  "id": "06.108",
+  "name": "Ingefær"
+ },
+ {
+  "id": "06.115",
+  "name": "Rød chili"
+ },
+ {
+  "id": "06.125",
+  "name": "Jalapeño"
+ },
+ {
+  "id": "06.145",
+  "name": "Bønnespirer"
+ },
+ {
+  "id": "06.106",
+  "name": "Wokgrønnsaker, fryst"
+ },
+ {
+  "id": "06.215",
+  "name": "Grønnsaksblanding, fryst"
+ },
+ {
+  "id": "06.197",
+  "name": "Edamamebønner"
+ },
+ {
+  "id": "06.098",
+  "name": "Aspargesbønner"
+ },
+ {
+  "id": "06.070",
+  "name": "Hakkede tomater, hermetisk"
+ },
+ {
+  "id": "06.080",
+  "name": "Tomatpuré"
+ },
+ {
+  "id": "06.103",
+  "name": "Soltørkede tomater"
+ },
+ {
+  "id": "06.079",
+  "name": "Ketchup"
+ },
+ {
+  "id": "06.202",
+  "name": "Salsa"
+ },
+ {
+  "id": "06.129",
+  "name": "Kapers"
+ },
+ {
+  "id": "06.611",
+  "name": "Sorte oliven"
+ },
+ {
+  "id": "06.556",
+  "name": "Grønne oliven"
+ },
+ {
+  "id": "06.076",
+  "name": "Sylteagurk"
+ },
+ {
+  "id": "06.077",
+  "name": "Syltede rødbeter"
+ },
+ {
+  "id": "06.139",
+  "name": "Nori"
+ },
+ {
+  "id": "06.673",
+  "name": "Tzatziki"
+ },
+ {
+  "id": "06.672",
+  "name": "Guacamole"
+ },
+ {
+  "id": "06.679",
+  "name": "Hummus"
+ },
+ {
+  "id": "06.702",
+  "name": "Tahini"
+ },
+ {
+  "id": "06.144",
+  "name": "Pesto, grønn"
+ },
+ {
+  "id": "06.269",
+  "name": "Pesto, rød"
+ },
+ {
+  "id": "06.701",
+  "name": "Kokosmelk"
+ },
+ {
+  "id": "06.780",
+  "name": "Kokosmelk, lett"
+ },
+ {
+  "id": "06.128",
+  "name": "Kikerter, hermetisk"
+ },
+ {
+  "id": "06.130",
+  "name": "Grønne linser, hermetisk"
+ },
+ {
+  "id": "06.184",
+  "name": "Røde linser"
+ },
+ {
+  "id": "06.104",
+  "name": "Grønne linser"
+ },
+ {
+  "id": "06.132",
+  "name": "Svarte bønner, hermetisk"
+ },
+ {
+  "id": "06.133",
+  "name": "Kidneybønner, hermetisk"
+ },
+ {
+  "id": "06.134",
+  "name": "Hvite bønner, hermetisk"
+ },
+ {
+  "id": "06.024",
+  "name": "Bønner i tomatsaus"
+ },
+ {
+  "id": "06.846",
+  "name": "Bønner i chilisaus"
+ },
+ {
+  "id": "06.704",
+  "name": "Tofu"
+ },
+ {
+  "id": "06.866",
+  "name": "Røkt tofu"
+ },
+ {
+  "id": "06.865",
+  "name": "Silketofu"
+ },
+ {
+  "id": "06.685",
+  "name": "Tempeh"
+ },
+ {
+  "id": "06.837",
+  "name": "Vegetarisk kjøttdeig"
+ },
+ {
+  "id": "06.737",
+  "name": "Soyaprotein, tørr"
+ },
+ {
+  "id": "06.525",
+  "name": "Banan"
+ },
+ {
+  "id": "06.758",
+  "name": "Eple"
+ },
+ {
+  "id": "06.760",
+  "name": "Pære"
+ },
+ {
+  "id": "06.520",
+  "name": "Appelsin"
+ },
+ {
+  "id": "06.526",
+  "name": "Klementin"
+ },
+ {
+  "id": "06.528",
+  "name": "Druer"
+ },
+ {
+  "id": "06.539",
+  "name": "Kiwi"
+ },
+ {
+  "id": "06.542",
+  "name": "Mango"
+ },
+ {
+  "id": "06.839",
+  "name": "Mango, fryst"
+ },
+ {
+  "id": "06.517",
+  "name": "Ananas"
+ },
+ {
+  "id": "06.842",
+  "name": "Ananas, fryst"
+ },
+ {
+  "id": "06.550",
+  "name": "Sitron"
+ },
+ {
+  "id": "06.603",
+  "name": "Lime"
+ },
+ {
+  "id": "06.502",
+  "name": "Blåbær"
+ },
+ {
+  "id": "06.847",
+  "name": "Blåbær, fryst"
+ },
+ {
+  "id": "06.503",
+  "name": "Bringebær"
+ },
+ {
+  "id": "06.841",
+  "name": "Bringebær, fryst"
+ },
+ {
+  "id": "06.504",
+  "name": "Jordbær"
+ },
+ {
+  "id": "06.840",
+  "name": "Jordbær, fryst"
+ },
+ {
+  "id": "06.844",
+  "name": "Bærmiks, fryst"
+ },
+ {
+  "id": "06.596",
+  "name": "Granateple"
+ },
+ {
+  "id": "06.605",
+  "name": "Nektarin"
+ },
+ {
+  "id": "06.544",
+  "name": "Plomme"
+ },
+ {
+  "id": "06.543",
+  "name": "Vannmelon"
+ },
+ {
+  "id": "06.610",
+  "name": "Honningmelon"
+ },
+ {
+  "id": "06.515",
+  "name": "Tyttebær"
+ },
+ {
+  "id": "06.506",
+  "name": "Kirsebær"
+ },
+ {
+  "id": "06.212",
+  "name": "Fiken"
+ },
+ {
+  "id": "06.549",
+  "name": "Rosiner"
+ },
+ {
+  "id": "06.228",
+  "name": "Tørkede tranebær"
+ },
+ {
+  "id": "06.803",
+  "name": "Eplemos uten tilsatt sukker"
+ },
+ {
+  "id": "06.797",
+  "name": "Blåbærsyltetøy"
+ },
+ {
+  "id": "06.729",
+  "name": "Sitronsaft"
+ },
+ {
+  "id": "06.568",
+  "name": "Appelsinjuice"
+ },
+ {
+  "id": "06.107",
+  "name": "Mandler"
+ },
+ {
+  "id": "06.582",
+  "name": "Cashewnøtter"
+ },
+ {
+  "id": "06.560",
+  "name": "Valnøtter"
+ },
+ {
+  "id": "06.553",
+  "name": "Hasselnøtter"
+ },
+ {
+  "id": "06.557",
+  "name": "Peanøtter"
+ },
+ {
+  "id": "06.558",
+  "name": "Saltede peanøtter"
+ },
+ {
+  "id": "06.668",
+  "name": "Pistasjnøtter"
+ },
+ {
+  "id": "06.614",
+  "name": "Pinjekjerner"
+ },
+ {
+  "id": "06.559",
+  "name": "Peanøttsmør"
+ },
+ {
+  "id": "05.380",
+  "name": "Chiafrø"
+ },
+ {
+  "id": "05.012",
+  "name": "Linfrø"
+ },
+ {
+  "id": "05.126",
+  "name": "Solsikkefrø"
+ },
+ {
+  "id": "05.170",
+  "name": "Gresskarkjerner"
+ },
+ {
+  "id": "05.147",
+  "name": "Sesamfrø"
+ },
+ {
+  "id": "08.005",
+  "name": "Smør",
+  "pantry": true
+ },
+ {
+  "id": "08.019",
+  "name": "Olivenolje",
+  "pantry": true
+ },
+ {
+  "id": "08.235",
+  "name": "Rapsolje",
+  "pantry": true
+ },
+ {
+  "id": "08.105",
+  "name": "Sesamolje",
+  "pantry": true
+ },
+ {
+  "id": "08.249",
+  "name": "Kokosolje"
+ },
+ {
+  "id": "08.009",
+  "name": "Majones"
+ },
+ {
+  "id": "08.022",
+  "name": "Lettmajones"
+ },
+ {
+  "id": "08.257",
+  "name": "Cæsardressing"
+ },
+ {
+  "id": "08.254",
+  "name": "Aioli"
+ },
+ {
+  "id": "08.013",
+  "name": "Remulade"
+ },
+ {
+  "id": "08.201",
+  "name": "Fransk dressing"
+ },
+ {
+  "id": "09.002",
+  "name": "Sukker",
+  "pantry": true
+ },
+ {
+  "id": "09.001",
+  "name": "Brunt sukker"
+ },
+ {
+  "id": "09.003",
+  "name": "Honning",
+  "pantry": true
+ },
+ {
+  "id": "09.004",
+  "name": "Melis"
+ },
+ {
+  "id": "09.108",
+  "name": "Vaniljesukker",
+  "pantry": true
+ },
+ {
+  "id": "09.179",
+  "name": "Agavesirup"
+ },
+ {
+  "id": "09.011",
+  "name": "Kakaopulver"
+ },
+ {
+  "id": "09.133",
+  "name": "Mørk sjokolade 70 %"
+ },
+ {
+  "id": "12.022",
+  "name": "Salt",
+  "pantry": true
+ },
+ {
+  "id": "12.111",
+  "name": "Sort pepper",
+  "pantry": true
+ },
+ {
+  "id": "06.166",
+  "name": "Hvit pepper",
+  "pantry": true
+ },
+ {
+  "id": "06.164",
+  "name": "Paprikapulver",
+  "pantry": true
+ },
+ {
+  "id": "06.152",
+  "name": "Chilipulver",
+  "pantry": true
+ },
+ {
+  "id": "06.165",
+  "name": "Cayennepepper",
+  "pantry": true
+ },
+ {
+  "id": "06.266",
+  "name": "Spisskummen",
+  "pantry": true
+ },
+ {
+  "id": "06.158",
+  "name": "Karri",
+  "pantry": true
+ },
+ {
+  "id": "06.153",
+  "name": "Gurkemeie",
+  "pantry": true
+ },
+ {
+  "id": "06.155",
+  "name": "Ingefær, malt",
+  "pantry": true
+ },
+ {
+  "id": "06.156",
+  "name": "Kanel",
+  "pantry": true
+ },
+ {
+  "id": "06.157",
+  "name": "Kardemomme",
+  "pantry": true
+ },
+ {
+  "id": "06.161",
+  "name": "Muskat",
+  "pantry": true
+ },
+ {
+  "id": "06.162",
+  "name": "Nellik",
+  "pantry": true
+ },
+ {
+  "id": "06.163",
+  "name": "Oregano",
+  "pantry": true
+ },
+ {
+  "id": "06.151",
+  "name": "Basilikum, tørket",
+  "pantry": true
+ },
+ {
+  "id": "06.172",
+  "name": "Timian, tørket",
+  "pantry": true
+ },
+ {
+  "id": "06.169",
+  "name": "Rosmarin, tørket",
+  "pantry": true
+ },
+ {
+  "id": "06.154",
+  "name": "Hvitløkspulver",
+  "pantry": true
+ },
+ {
+  "id": "06.177",
+  "name": "Laurbærblad",
+  "pantry": true
+ },
+ {
+  "id": "06.206",
+  "name": "Dill, tørket",
+  "pantry": true
+ },
+ {
+  "id": "06.167",
+  "name": "Persille, tørket",
+  "pantry": true
+ },
+ {
+  "id": "06.159",
+  "name": "Karve",
+  "pantry": true
+ },
+ {
+  "id": "06.194",
+  "name": "Korianderfrø",
+  "pantry": true
+ },
+ {
+  "id": "06.183",
+  "name": "Estragon",
+  "pantry": true
+ },
+ {
+  "id": "06.111",
+  "name": "Basilikum, fersk"
+ },
+ {
+  "id": "06.050",
+  "name": "Persille, fersk"
+ },
+ {
+  "id": "06.121",
+  "name": "Koriander, fersk"
+ },
+ {
+  "id": "06.120",
+  "name": "Dill, fersk"
+ },
+ {
+  "id": "06.034",
+  "name": "Gressløk"
+ },
+ {
+  "id": "06.259",
+  "name": "Mynte, fersk"
+ },
+ {
+  "id": "06.168",
+  "name": "Rosmarin, fersk"
+ },
+ {
+  "id": "06.171",
+  "name": "Timian, fersk"
+ },
+ {
+  "id": "12.008",
+  "name": "Sennep"
+ },
+ {
+  "id": "12.027",
+  "name": "Eddik",
+  "pantry": true
+ },
+ {
+  "id": "12.119",
+  "name": "Rødvinseddik",
+  "pantry": true
+ },
+ {
+  "id": "10.178",
+  "name": "Eplecidereddik",
+  "pantry": true
+ },
+ {
+  "id": "10.126",
+  "name": "Soyasaus",
+  "pantry": true
+ },
+ {
+  "id": "10.177",
+  "name": "Sweet chili-saus"
+ },
+ {
+  "id": "10.197",
+  "name": "Hoisinsaus"
+ },
+ {
+  "id": "10.218",
+  "name": "Worcestersaus",
+  "pantry": true
+ },
+ {
+  "id": "10.100",
+  "name": "Buljong, pulver",
+  "pantry": true
+ },
+ {
+  "id": "12.004",
+  "name": "Kraft/buljong, ferdig"
+ },
+ {
+  "id": "10.131",
+  "name": "Karripasta"
+ },
+ {
+  "id": "01.030",
+  "name": "Edamer"
+ },
+ {
+  "id": "01.267",
+  "name": "Raclette"
+ },
+ {
+  "id": "01.261",
+  "name": "Gorgonzola"
+ },
+ {
+  "id": "01.064",
+  "name": "Magerost, smørbar"
+ },
+ {
+  "id": "01.086",
+  "name": "Seterrømme"
+ },
+ {
+  "id": "01.336",
+  "name": "Grana padano"
+ },
+ {
+  "id": "03.225",
+  "name": "Kyllinglår med skinn"
+ },
+ {
+  "id": "03.334",
+  "name": "Kyllinglårklubber uten skinn"
+ },
+ {
+  "id": "03.211",
+  "name": "Lammeflatbiff"
+ },
+ {
+  "id": "03.215",
+  "name": "Lammebog"
+ },
+ {
+  "id": "03.037",
+  "name": "Kalvestek"
+ },
+ {
+  "id": "03.086",
+  "name": "Svinemørbrad"
+ },
+ {
+  "id": "03.128",
+  "name": "Medisterdeig"
+ },
+ {
+  "id": "03.512",
+  "name": "Serranoskinke"
+ },
+ {
+  "id": "03.426",
+  "name": "Salami"
+ },
+ {
+  "id": "04.022",
+  "name": "Makrell"
+ },
+ {
+  "id": "04.019",
+  "name": "Lange"
+ },
+ {
+  "id": "04.322",
+  "name": "Brisling i olje"
+ },
+ {
+  "id": "04.262",
+  "name": "Blekksprut (akkar)"
+ },
+ {
+  "id": "06.044",
+  "name": "Maiskolbe"
+ },
+ {
+  "id": "06.746",
+  "name": "Blomkål, fryst"
+ },
+ {
+  "id": "06.137",
+  "name": "Feltsalat"
+ },
+ {
+  "id": "06.126",
+  "name": "Østerssopp"
+ },
+ {
+  "id": "06.116",
+  "name": "Kantarell"
+ },
+ {
+  "id": "06.109",
+  "name": "Jordskokk"
+ },
+ {
+  "id": "06.146",
+  "name": "Grønn chili"
+ },
+ {
+  "id": "06.001",
+  "name": "Nypotet"
+ },
+ {
+  "id": "06.140",
+  "name": "Syltet ingefær"
+ },
+ {
+  "id": "06.745",
+  "name": "Mais, fryst"
+ },
+ {
+  "id": "06.521",
+  "name": "Aprikos"
+ },
+ {
+  "id": "06.532",
+  "name": "Fersken"
+ },
+ {
+  "id": "06.581",
+  "name": "Pasjonsfrukt"
+ },
+ {
+  "id": "06.513",
+  "name": "Solbær"
+ },
+ {
+  "id": "06.508",
+  "name": "Multer"
+ },
+ {
+  "id": "05.231",
+  "name": "Bokhvete"
+ },
+ {
+  "id": "05.379",
+  "name": "Glassnudler"
+ },
+ {
+  "id": "10.130",
+  "name": "Butterdeig"
+ },
+ {
+  "id": "10.132",
+  "name": "Filodeig"
+ },
+ {
+  "id": "10.139",
+  "name": "Wonton-ark"
+ },
+ {
+  "id": "x.001",
+  "name": "Skyr naturell"
+ },
+ {
+  "id": "x.002",
+  "name": "Proteinpulver (myse)"
+ },
+ {
+  "id": "x.003",
+  "name": "Proteinpasta"
+ },
+ {
+  "id": "x.004",
+  "name": "Fiskesaus",
+  "pantry": true
+ },
+ {
+  "id": "x.005",
+  "name": "Gochujang"
+ },
+ {
+  "id": "x.006",
+  "name": "Sriracha"
+ },
+ {
+  "id": "x.007",
+  "name": "Fullkornstortilla"
+ },
+ {
+  "id": "x.008",
+  "name": "Bacon"
+ },
+ {
+  "id": "x.009",
+  "name": "Tacokrydder",
+  "pantry": true
+ },
+ {
+  "id": "x.010",
+  "name": "Sambal oelek"
+ },
+ {
+  "id": "x.011",
+  "name": "Cottage cheese mager"
+ }
+]
