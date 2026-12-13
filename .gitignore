@@ -1,0 +1,9 @@
+node_modules
+dist
+data/raw
+test-results
+playwright-report
+.superpowers
+*.log
+*.local
+.DS_Store
