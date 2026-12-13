@@ -567,3 +567,198 @@ textarea {
   opacity: 0.4;
   cursor: default;
 }
+
+/* ---------- Bibliotek ---------- */
+
+.recipe-list {
+  display: grid;
+  gap: var(--space-2);
+  margin-top: var(--space-2);
+}
+
+.recipe-card {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  width: 100%;
+  padding: var(--space-3);
+  border: none;
+  border-radius: var(--radius-m);
+  background: var(--surface);
+  color: inherit;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.recipe-card:active {
+  background: #e8ecf7;
+}
+
+.rc-main {
+  display: grid;
+  gap: 2px;
+  flex: 1;
+  min-width: 0;
+}
+
+.rc-title {
+  font-weight: 650;
+  line-height: 1.25;
+}
+
+.rc-meta,
+.recipe-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px var(--space-3);
+  color: var(--muted);
+  font-size: var(--step--1);
+}
+
+.rc-own {
+  color: var(--cobalt);
+  font-weight: 650;
+}
+
+.rc-protein {
+  display: grid;
+  justify-items: end;
+  flex: none;
+  line-height: 1.1;
+}
+
+.rc-protein strong {
+  font-size: var(--step-1);
+  font-weight: 800;
+}
+
+.rc-protein span {
+  font-size: 0.6875rem;
+  color: var(--muted);
+}
+
+/* ---------- Oppskrift ---------- */
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 48px;
+  padding-top: var(--space-2);
+}
+
+.back {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--cobalt);
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.recipe-hero {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-4);
+  padding: var(--space-2) 0 var(--space-4);
+}
+
+.recipe-hero h1 {
+  font-size: var(--step-2);
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+.recipe-hero .recipe-meta {
+  margin: var(--space-2) 0 0;
+}
+
+.nutrition {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.nutrition-row .nr-label {
+  display: block;
+  font-size: var(--step--1);
+  font-weight: 650;
+  color: var(--ink-soft);
+  margin-bottom: var(--space-1);
+}
+
+.nutrition-row dl {
+  display: grid;
+  grid-template-columns: 1.4fr repeat(4, 1fr);
+  gap: var(--space-2);
+  margin: 0;
+}
+
+.nutrition-row dt {
+  font-size: 0.6875rem;
+  color: var(--muted);
+}
+
+.nutrition-row dd {
+  margin: 0;
+  font-weight: 700;
+}
+
+.nutrition-row .nr-protein dd {
+  font-size: var(--step-2);
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.section-title-row {
+  margin: var(--space-5) 0 var(--space-3);
+}
+
+.section-title-row .section-title {
+  margin: 0;
+}
+
+.ingredients li {
+  display: grid;
+  grid-template-columns: 6.5rem 1fr;
+  gap: var(--space-3);
+  padding: var(--space-2) 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.ing-amount {
+  font-weight: 700;
+  text-align: right;
+}
+
+.steps {
+  margin: 0;
+  padding-left: 1.5em;
+  display: grid;
+  gap: var(--space-3);
+  max-width: 62ch;
+}
+
+.steps li::marker {
+  font-weight: 800;
+  color: var(--cobalt);
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin: var(--space-5) 0 0;
+}
+
+.tag {
+  padding: 2px var(--space-2);
+  border-radius: var(--radius-s);
+  background: #e3e7ee;
+  font-size: var(--step--1);
+}
+
+.h-missing {
+  font-size: var(--step-2);
+  margin-bottom: var(--space-3);
+}

@@ -1,5 +1,6 @@
 import type { Food, FoodIndex } from '../core/types'
 import allFoods from './foods.json'
+import { normalize } from '../core/text'
 
 const list = allFoods as Food[]
 
@@ -9,9 +10,7 @@ const collator = new Intl.Collator('nb')
 
 export const cookingFoods: Food[] = list.filter((f) => f.cooking).sort((a, b) => collator.compare(a.name, b.name))
 
-export function normalize(s: string): string {
-  return s.toLocaleLowerCase('nb').trim()
-}
+export { normalize }
 
 function rank(name: string, q: string): number {
   const n = normalize(name)
