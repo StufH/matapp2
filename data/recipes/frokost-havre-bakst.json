@@ -1,0 +1,1345 @@
+[
+  {
+    "id": "proteingrot-havre-banan",
+    "title": "Proteingrøt med havre og banan",
+    "category": "frokost",
+    "mainProtein": "meieri",
+    "minutes": 10,
+    "servings": 1,
+    "tags": [
+      "rask",
+      "grøt"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.003",
+        "qty": 0.8,
+        "unit": "dl"
+      },
+      {
+        "foodId": "01.229",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "x.002",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.525",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.156",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Kok havregryn og melk i en kjele under omrøring i 3–4 minutter.",
+      "Ta kjelen av varmen og la grøten hvile i ett minutt.",
+      "Rør inn proteinpulveret med en gaffel til grøten er jevn og kremet.",
+      "Topp med bananskiver og kanel."
+    ]
+  },
+  {
+    "id": "eggehvitegrot-med-blabaer",
+    "title": "Eggehvitegrøt med blåbær",
+    "category": "frokost",
+    "mainProtein": "egg",
+    "minutes": 10,
+    "servings": 1,
+    "tags": [
+      "rask",
+      "grøt"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.003",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "02.002",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "01.236",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.502",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Kok havregryn og melk i en kjele i 3 minutter.",
+      "Senk varmen og pisk inn eggehvitene under konstant omrøring.",
+      "Rør i 2 minutter til grøten tykner og eggehvitene har stivnet.",
+      "Server med blåbær og et drypp honning."
+    ]
+  },
+  {
+    "id": "varm-skyrgrot-med-eple",
+    "title": "Varm skyrgrøt med eple og kanel",
+    "category": "frokost",
+    "mainProtein": "meieri",
+    "minutes": 10,
+    "servings": 1,
+    "tags": [
+      "rask",
+      "grøt"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.003",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "x.001",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "01.236",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.758",
+        "qty": 1,
+        "unit": "stk",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.156",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Kok havregryn og melk med 1 dl vann i 3 minutter.",
+      "Rør inn revet eple og kanel og la det koke i ett minutt.",
+      "Ta av varmen og vend inn skyren rett før servering.",
+      "Strø over litt ekstra kanel."
+    ]
+  },
+  {
+    "id": "quinoagrot-med-bringebaer",
+    "title": "Kremet quinoagrøt med bringebær",
+    "category": "frokost",
+    "mainProtein": "meieri",
+    "minutes": 20,
+    "servings": 1,
+    "tags": [
+      "grøt",
+      "uten gluten"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.663",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "01.236",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "x.002",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.503",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Skyll quinoaen godt i sil.",
+      "Kok quinoa med melk og 1 dl vann i 15 minutter til den er myk og grøten er tykk.",
+      "Rør inn proteinpulveret utenfor varmen.",
+      "Server med bringebær og honning."
+    ]
+  },
+  {
+    "id": "bokhvetegrot-med-peanottsmor",
+    "title": "Bokhvetegrøt med peanøttsmør",
+    "category": "frokost",
+    "mainProtein": "blandet",
+    "minutes": 20,
+    "servings": 2,
+    "tags": [
+      "grøt",
+      "uten gluten"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.231",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "01.236",
+        "qty": 4,
+        "unit": "dl"
+      },
+      {
+        "foodId": "x.002",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.525",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.559",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.156",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Skyll bokhveten og kok den med melk og 1 dl vann i 12–15 minutter.",
+      "Rør innimellom så ikke grøten brenner seg.",
+      "Ta kjelen av varmen og rør inn proteinpulver.",
+      "Del grøten i to skåler og topp med bananskiver, peanøttsmør og kanel."
+    ]
+  },
+  {
+    "id": "proteinrisgrot-med-kvarg",
+    "title": "Proteinrisgrøt med kvarg",
+    "category": "frokost",
+    "mainProtein": "meieri",
+    "minutes": 35,
+    "servings": 2,
+    "tags": [
+      "grøt",
+      "langkok"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.212",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "01.236",
+        "qty": 6,
+        "unit": "dl"
+      },
+      {
+        "foodId": "01.036",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "x.002",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.156",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "09.002",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Kok ris og melk på svak varme i 25–30 minutter under jevnlig omrøring.",
+      "Ta kjelen av varmen og la grøten avkjøles i 3 minutter.",
+      "Rør inn kvarg og proteinpulver til grøten er jevn.",
+      "Server med kanel og sukker."
+    ]
+  },
+  {
+    "id": "overnight-oats-med-kvarg",
+    "title": "Overnight oats med kvarg og jordbær",
+    "category": "frokost",
+    "mainProtein": "meieri",
+    "minutes": 5,
+    "servings": 1,
+    "tags": [
+      "meal prep",
+      "uten koking"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.003",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "01.036",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "01.236",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "05.380",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.504",
+        "qty": 1,
+        "unit": "dl",
+        "note": "i skiver"
+      }
+    ],
+    "steps": [
+      "Bland havregryn, kvarg, melk og chiafrø i et glass.",
+      "Sett glasset kaldt over natten.",
+      "Rør om og topp med jordbær før servering."
+    ]
+  },
+  {
+    "id": "kokosgrot-med-mango",
+    "title": "Kokosgrøt med mango og chia",
+    "category": "frokost",
+    "mainProtein": "blandet",
+    "minutes": 15,
+    "servings": 2,
+    "tags": [
+      "grøt"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.003",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.780",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "01.236",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "05.380",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "x.002",
+        "qty": 4,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.839",
+        "qty": 150,
+        "unit": "g",
+        "note": "tint"
+      }
+    ],
+    "steps": [
+      "Kok havregryn, kokosmelk og melk i 4 minutter.",
+      "Rør inn chiafrø og la grøten stå i 3 minutter.",
+      "Rør inn proteinpulveret utenfor varmen.",
+      "Server med tint mango."
+    ]
+  },
+  {
+    "id": "klassiske-proteinpannekaker",
+    "title": "Klassiske proteinpannekaker",
+    "category": "frokost",
+    "mainProtein": "egg",
+    "minutes": 20,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "pannekaker"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.003",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 3,
+        "unit": "stk"
+      },
+      {
+        "foodId": "x.011",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "x.002",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.018",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 10,
+        "unit": "g",
+        "note": "til steking"
+      }
+    ],
+    "steps": [
+      "Blend havregryn, egg, cottage cheese, proteinpulver og bakepulver til en jevn røre.",
+      "La røren hvile i 5 minutter.",
+      "Smelt litt smør i en stekepanne og stek små pannekaker 2 minutter på hver side.",
+      "Server varme."
+    ]
+  },
+  {
+    "id": "bananpannekaker-med-pulver",
+    "title": "Bananpannekaker med proteinpulver",
+    "category": "frokost",
+    "mainProtein": "egg",
+    "minutes": 20,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "pannekaker"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.525",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 3,
+        "unit": "stk"
+      },
+      {
+        "foodId": "02.002",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "05.004",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "x.002",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.018",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 10,
+        "unit": "g",
+        "note": "til steking"
+      }
+    ],
+    "steps": [
+      "Mos bananene i en bolle.",
+      "Pisk inn egg, eggehvite, havremel, proteinpulver og bakepulver.",
+      "Stek små pannekaker i smør på middels varme, 2 minutter på hver side.",
+      "Server med ekstra banan om du vil."
+    ]
+  },
+  {
+    "id": "blabaerpannekaker-med-skyr",
+    "title": "Blåbærpannekaker med skyr",
+    "category": "frokost",
+    "mainProtein": "meieri",
+    "minutes": 25,
+    "servings": 2,
+    "tags": [
+      "pannekaker"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.495",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "x.001",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "01.236",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "12.018",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.502",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 10,
+        "unit": "g",
+        "note": "til steking"
+      }
+    ],
+    "steps": [
+      "Rør sammen skyr, egg og melk.",
+      "Vend inn speltmel og bakepulver, og fold forsiktig inn blåbærene.",
+      "Stek tykke pannekaker i smør på middels varme i 2–3 minutter på hver side.",
+      "Server med litt ekstra blåbær."
+    ]
+  },
+  {
+    "id": "kvargpannekaker-med-honning",
+    "title": "Luftige kvargpannekaker med honning",
+    "category": "frokost",
+    "mainProtein": "meieri",
+    "minutes": 20,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "pannekaker"
+    ],
+    "ingredients": [
+      {
+        "foodId": "01.036",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "05.004",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "12.018",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 10,
+        "unit": "g",
+        "note": "til steking"
+      }
+    ],
+    "steps": [
+      "Rør kvarg og egg glatt.",
+      "Vend inn havremel og bakepulver.",
+      "Stek små pannekaker i smør på svak til middels varme, 2–3 minutter på hver side.",
+      "Drypp over honning før servering."
+    ]
+  },
+  {
+    "id": "sjokoladepannekaker-med-peanottsmor",
+    "title": "Sjokoladepannekaker med peanøttsmør",
+    "category": "frokost",
+    "mainProtein": "egg",
+    "minutes": 20,
+    "servings": 2,
+    "tags": [
+      "pannekaker"
+    ],
+    "ingredients": [
+      {
+        "foodId": "02.001",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "02.002",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "05.003",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "09.011",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "x.002",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "01.236",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "12.018",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.559",
+        "qty": 2,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Blend egg, eggehvite, havregryn, kakao, proteinpulver, melk og bakepulver til en jevn røre.",
+      "Stek små pannekaker i en tørr non-stick-panne i 2 minutter på hver side.",
+      "Stable pannekakene og smør på peanøttsmør.",
+      "Server med en gang."
+    ]
+  },
+  {
+    "id": "gulrotpannekaker-med-cottage",
+    "title": "Gulrotpannekaker med cottage cheese",
+    "category": "frokost",
+    "mainProtein": "egg",
+    "minutes": 25,
+    "servings": 2,
+    "tags": [
+      "pannekaker"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.036",
+        "qty": 150,
+        "unit": "g",
+        "note": "fint revet"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 3,
+        "unit": "stk"
+      },
+      {
+        "foodId": "x.011",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "05.003",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "x.002",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.156",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "12.018",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.560",
+        "qty": 20,
+        "unit": "g",
+        "note": "grovhakket"
+      }
+    ],
+    "steps": [
+      "Rør sammen egg, cottage cheese, havregryn, proteinpulver, kanel og bakepulver.",
+      "Vend inn revet gulrot.",
+      "Stek pannekakene i en panne med litt smør eller olje i 3 minutter på hver side.",
+      "Strø over hakkede valnøtter."
+    ]
+  },
+  {
+    "id": "kikertpannekaker-med-spinat-og-feta",
+    "title": "Salte kikertpannekaker med spinat og feta",
+    "category": "frokost",
+    "mainProtein": "egg",
+    "minutes": 25,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "uten gluten"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.383",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 3,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.064",
+        "qty": 60,
+        "unit": "g",
+        "note": "hakket"
+      },
+      {
+        "foodId": "01.188",
+        "qty": 50,
+        "unit": "g",
+        "note": "smuldret"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "klype"
+      }
+    ],
+    "steps": [
+      "Pisk kikertmel, egg, 1 dl vann og salt til en jevn røre.",
+      "Vend inn hakket spinat og smuldret feta.",
+      "Stek små pannekaker i olivenolje i 2–3 minutter på hver side.",
+      "Server varme."
+    ]
+  },
+  {
+    "id": "amerikanske-pancakes-med-myse",
+    "title": "Amerikanske pancakes med proteinpulver",
+    "category": "frokost",
+    "mainProtein": "egg",
+    "minutes": 25,
+    "servings": 2,
+    "tags": [
+      "pannekaker"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.010",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "01.083",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "02.002",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "x.002",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.018",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "09.002",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 10,
+        "unit": "g",
+        "note": "til steking"
+      }
+    ],
+    "steps": [
+      "Bland mel, proteinpulver, bakepulver og sukker i en bolle.",
+      "Pisk kulturmelk, egg og eggehvite sammen og rør det inn i mel-blandingen.",
+      "Stek tykke pancakes i smør på middels varme til det kommer bobler i overflaten, snu og stek ferdig.",
+      "Server stablet."
+    ]
+  },
+  {
+    "id": "proteinvafler-med-havre",
+    "title": "Proteinvafler med havre og skyr",
+    "category": "frokost",
+    "mainProtein": "egg",
+    "minutes": 30,
+    "servings": 4,
+    "tags": [
+      "meal prep",
+      "vafler"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.004",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 4,
+        "unit": "stk"
+      },
+      {
+        "foodId": "x.001",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "01.236",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "x.002",
+        "qty": 4,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.018",
+        "qty": 2,
+        "unit": "ts"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 40,
+        "unit": "g",
+        "note": "smeltet"
+      }
+    ],
+    "steps": [
+      "Pisk egg, skyr, melk og smeltet smør sammen.",
+      "Bland havremel, proteinpulver og bakepulver og vend det inn i røren.",
+      "La røren hvile i 5 minutter.",
+      "Stek vaflene i vaffeljern til de er gylne.",
+      "Avkjølte vafler kan fryses og varmes i brødrist."
+    ]
+  },
+  {
+    "id": "cottage-cheese-vafler",
+    "title": "Cottage cheese-vafler",
+    "category": "frokost",
+    "mainProtein": "egg",
+    "minutes": 30,
+    "servings": 4,
+    "tags": [
+      "meal prep",
+      "vafler"
+    ],
+    "ingredients": [
+      {
+        "foodId": "x.011",
+        "qty": 4,
+        "unit": "dl"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 4,
+        "unit": "stk"
+      },
+      {
+        "foodId": "05.003",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "x.002",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.018",
+        "qty": 2,
+        "unit": "ts"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Blend cottage cheese, egg, havregryn, proteinpulver, bakepulver og olje til en jevn røre.",
+      "La røren svelle i 5 minutter.",
+      "Smør vaffeljernet og stek vaflene i 4–5 minutter.",
+      "Server med bær eller yoghurt."
+    ]
+  },
+  {
+    "id": "speltvafler-med-kvarg",
+    "title": "Speltvafler med kvarg",
+    "category": "frokost",
+    "mainProtein": "egg",
+    "minutes": 30,
+    "servings": 4,
+    "tags": [
+      "vafler"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.495",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "01.036",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 3,
+        "unit": "stk"
+      },
+      {
+        "foodId": "02.002",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "01.236",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "x.002",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.018",
+        "qty": 2,
+        "unit": "ts"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 30,
+        "unit": "g",
+        "note": "smeltet"
+      }
+    ],
+    "steps": [
+      "Rør kvarg, egg, eggehvite, melk og smeltet smør sammen.",
+      "Bland speltmel, proteinpulver og bakepulver og rør det inn i røren.",
+      "La røren stå i 10 minutter.",
+      "Stek vaflene gylne i vaffeljern."
+    ]
+  },
+  {
+    "id": "bananvafler-med-havre",
+    "title": "Bananvafler med havre og skyr",
+    "category": "frokost",
+    "mainProtein": "egg",
+    "minutes": 25,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "vafler"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.525",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "05.003",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 3,
+        "unit": "stk"
+      },
+      {
+        "foodId": "x.001",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "x.002",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.156",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "12.018",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Blend banan, havregryn, egg, skyr, proteinpulver, kanel og bakepulver til en jevn røre.",
+      "La røren hvile i 5 minutter.",
+      "Stek vaflene i et godt smurt vaffeljern i 4–5 minutter.",
+      "Server med skyr eller bær."
+    ]
+  },
+  {
+    "id": "kakaovafler-med-kvarg",
+    "title": "Kakaovafler med kvarg",
+    "category": "frokost",
+    "mainProtein": "egg",
+    "minutes": 30,
+    "servings": 4,
+    "tags": [
+      "vafler"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.004",
+        "qty": 2.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 3,
+        "unit": "stk"
+      },
+      {
+        "foodId": "09.011",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "x.002",
+        "qty": 4,
+        "unit": "ss"
+      },
+      {
+        "foodId": "01.036",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "01.236",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "12.018",
+        "qty": 2,
+        "unit": "ts"
+      },
+      {
+        "foodId": "09.002",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 30,
+        "unit": "g",
+        "note": "smeltet"
+      }
+    ],
+    "steps": [
+      "Bland havremel, kakao, proteinpulver, bakepulver og sukker.",
+      "Pisk egg, kvarg, melk og smeltet smør sammen og rør det inn i de tørre ingrediensene.",
+      "La røren hvile i 5 minutter.",
+      "Stek vaflene i vaffeljern til de er faste i kantene."
+    ]
+  },
+  {
+    "id": "proteinbrod-med-kvarg-og-havre",
+    "title": "Proteinbrød med kvarg og havre",
+    "category": "frokost",
+    "mainProtein": "meieri",
+    "minutes": 50,
+    "servings": 6,
+    "tags": [
+      "meal prep",
+      "ovn"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.495",
+        "qty": 4,
+        "unit": "dl"
+      },
+      {
+        "foodId": "05.003",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "01.036",
+        "qty": 4,
+        "unit": "dl"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 4,
+        "unit": "stk"
+      },
+      {
+        "foodId": "x.002",
+        "qty": 6,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.018",
+        "qty": 2,
+        "unit": "ts"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "05.012",
+        "qty": 2,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 190 °C og kle en brødform med bakepapir.",
+      "Bland speltmel, havregryn, proteinpulver, bakepulver, salt og linfrø.",
+      "Rør kvarg og egg sammen og vend det inn i de tørre ingrediensene.",
+      "Hell røren i formen og stek midt i ovnen i 40 minutter.",
+      "La brødet hvile på rist før du skjærer det i seks skiver."
+    ]
+  },
+  {
+    "id": "proteinmuffins-med-blabaer",
+    "title": "Proteinmuffins med blåbær",
+    "category": "frokost",
+    "mainProtein": "egg",
+    "minutes": 30,
+    "servings": 4,
+    "tags": [
+      "meal prep",
+      "ovn"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.003",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 3,
+        "unit": "stk"
+      },
+      {
+        "foodId": "x.001",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "x.002",
+        "qty": 4,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.018",
+        "qty": 2,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.502",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 2,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 180 °C og sett frem åtte muffinsformer.",
+      "Blend havregryn, egg, skyr, proteinpulver, bakepulver og honning til en jevn røre.",
+      "Vend inn blåbærene og fordel røren i formene.",
+      "Stek i 20–22 minutter til muffinsene er gylne.",
+      "Regn med to muffins per porsjon."
+    ]
+  },
+  {
+    "id": "proteinbananbrod-med-valnotter",
+    "title": "Proteinbananbrød med valnøtter",
+    "category": "frokost",
+    "mainProtein": "egg",
+    "minutes": 55,
+    "servings": 4,
+    "tags": [
+      "meal prep",
+      "ovn"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.525",
+        "qty": 3,
+        "unit": "stk",
+        "note": "godt modne"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 3,
+        "unit": "stk"
+      },
+      {
+        "foodId": "05.004",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "x.002",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "x.001",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "12.018",
+        "qty": 2,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.560",
+        "qty": 40,
+        "unit": "g",
+        "note": "grovhakket"
+      },
+      {
+        "foodId": "06.156",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 175 °C og kle en brødform med bakepapir.",
+      "Mos bananene og pisk inn egg og skyr.",
+      "Vend inn havremel, proteinpulver, bakepulver og kanel, og til slutt valnøttene.",
+      "Stek i 40–45 minutter til en spiss kniv kommer ren ut.",
+      "La brødet kjølne før du skjærer det i fire store skiver."
+    ]
+  },
+  {
+    "id": "eggemuffins-med-skinke-og-spinat",
+    "title": "Eggemuffins med skinke og spinat",
+    "category": "frokost",
+    "mainProtein": "egg",
+    "minutes": 30,
+    "servings": 4,
+    "tags": [
+      "meal prep",
+      "ovn",
+      "uten gluten"
+    ],
+    "ingredients": [
+      {
+        "foodId": "02.001",
+        "qty": 8,
+        "unit": "stk"
+      },
+      {
+        "foodId": "x.011",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.064",
+        "qty": 100,
+        "unit": "g",
+        "note": "hakket"
+      },
+      {
+        "foodId": "03.103",
+        "qty": 100,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "01.219",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "klype"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 190 °C og smør en muffinsform for åtte.",
+      "Visp egg og cottage cheese sammen med salt.",
+      "Fordel spinat, skinke og ost i formene og hell eggerøren over.",
+      "Stek i 18–20 minutter til eggene har stivnet.",
+      "Regn med to muffins per porsjon."
+    ]
+  }
+]

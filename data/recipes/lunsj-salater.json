@@ -1,0 +1,1749 @@
+[
+  {
+    "id": "cobb-salat-med-kylling-og-egg",
+    "title": "Cobbsalat med kylling og egg",
+    "category": "lunsj",
+    "mainProtein": "kylling",
+    "minutes": 30,
+    "servings": 2,
+    "tags": [
+      "meal prep",
+      "uten gluten"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.205",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 4,
+        "unit": "stk"
+      },
+      {
+        "foodId": "x.008",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.524",
+        "qty": 150,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.752",
+        "qty": 150,
+        "unit": "g",
+        "note": "halvert"
+      },
+      {
+        "foodId": "06.138",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.188",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.119",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.008",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Kok eggene i 9 minutter, avkjøl dem i kaldt vann og del dem i kvarter.",
+      "Stek kyllingfilet i olivenolje i 6 minutter på hver side, og skjær den i skiver.",
+      "Stek baconet sprøtt og smuldre det.",
+      "Rør sammen rødvinseddik, sennep, salt og pepper til en dressing.",
+      "Legg romanosalat i to skåler og ordne kylling, egg, bacon, avokado, tomat og fetaost i striper.",
+      "Drypp over dressingen like før servering."
+    ]
+  },
+  {
+    "id": "tunfisksalat-med-hvite-bonner",
+    "title": "Tunfisksalat med hvite bønner og rødløk",
+    "category": "lunsj",
+    "mainProtein": "blandet",
+    "minutes": 15,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "uten koking"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.108",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.134",
+        "qty": 340,
+        "unit": "g",
+        "note": "skylt"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 60,
+        "unit": "g",
+        "note": "tynne skiver"
+      },
+      {
+        "foodId": "06.752",
+        "qty": 150,
+        "unit": "g",
+        "note": "halvert"
+      },
+      {
+        "foodId": "06.050",
+        "qty": 1,
+        "unit": "dl",
+        "note": "hakket"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.729",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.100",
+        "qty": 50,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Sil tunfisken og del den i store biter.",
+      "Bland bønner, rødløk, tomater og persille i en bolle.",
+      "Rør olivenolje og sitronsaft sammen med salt og pepper.",
+      "Vend dressingen i salaten og la den trekke i 5 minutter.",
+      "Legg ruccola på tallerkener og topp med tunfisksalaten."
+    ]
+  },
+  {
+    "id": "salade-nicoise-med-fersk-tunfisk",
+    "title": "Salade nicoise med fersk tunfisk",
+    "category": "lunsj",
+    "mainProtein": "blandet",
+    "minutes": 30,
+    "servings": 2,
+    "tags": [
+      "uten gluten"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.043",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 3,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.001",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.098",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.752",
+        "qty": 150,
+        "unit": "g",
+        "note": "halvert"
+      },
+      {
+        "foodId": "06.611",
+        "qty": 30,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.138",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.008",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.729",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Kok potetene møre i 15 minutter, og kok eggene i 8 minutter.",
+      "Blanchér aspargesbønnene i 3 minutter og avkjøl dem.",
+      "Stek tunfisken 1–2 minutter på hver side i varm panne, og skjær i skiver.",
+      "Rør olivenolje, sennep og sitronsaft til en dressing.",
+      "Fordel salat, potet, bønner, tomat, oliven og egg på tallerkener.",
+      "Legg tunfisken på toppen og drypp over dressing."
+    ]
+  },
+  {
+    "id": "laksesalat-med-quinoa-og-edamame",
+    "title": "Laksesalat med quinoa og edamame",
+    "category": "lunsj",
+    "mainProtein": "laks",
+    "minutes": 30,
+    "servings": 2,
+    "tags": [
+      "ovn",
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.220",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.663",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.197",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.010",
+        "qty": 150,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.524",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.105",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.729",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "05.147",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 200 grader og bak laksen i 12 minutter.",
+      "Kok quinoaen etter anvisningen og la den avkjøles litt.",
+      "Kok edamamebønnene i 3 minutter og sil dem.",
+      "Bland soyasaus, sesamolje og sitronsaft til en dressing.",
+      "Del laksen i flak og bland den med quinoa, edamame, agurk og avokado.",
+      "Vend inn dressingen og strø over sesamfrø."
+    ]
+  },
+  {
+    "id": "rekesalat-med-avokado-og-egg",
+    "title": "Rekesalat med avokado og egg",
+    "category": "lunsj",
+    "mainProtein": "skalldyr",
+    "minutes": 20,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "uten gluten"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.387",
+        "qty": 350,
+        "unit": "g"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 3,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.524",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.010",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.120",
+        "qty": 2,
+        "unit": "ss",
+        "note": "hakket"
+      },
+      {
+        "foodId": "01.334",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.729",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.138",
+        "qty": 100,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Kok eggene i 9 minutter, avkjøl og skjær dem i båter.",
+      "Rør sammen gresk yoghurt, sitronsaft, dill, salt og pepper.",
+      "Skjær avokado og agurk i terninger.",
+      "Legg romanosalat i bunnen av to skåler.",
+      "Fordel reker, avokado, agurk og egg over salaten og topp med dressingen."
+    ]
+  },
+  {
+    "id": "kikertsalat-med-feta-og-egg",
+    "title": "Kikertsalat med feta og egg",
+    "category": "lunsj",
+    "mainProtein": "egg",
+    "minutes": 20,
+    "servings": 2,
+    "tags": [
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.128",
+        "qty": 500,
+        "unit": "g",
+        "note": "skylt"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 4,
+        "unit": "stk"
+      },
+      {
+        "foodId": "01.188",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.010",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.752",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 40,
+        "unit": "g",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.121",
+        "qty": 1,
+        "unit": "dl",
+        "note": "hakket"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.729",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.266",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Kok eggene i 9 minutter og avkjøl dem.",
+      "Rist kikertene i tørr panne med spisskummen i 3 minutter.",
+      "Skjær agurk og tomat i biter og bland med kikerter og løk.",
+      "Rør olivenolje og sitronsaft til dressing og vend den inn.",
+      "Topp med smuldret fetaost, egghalvdeler og koriander."
+    ]
+  },
+  {
+    "id": "svartbonnesalat-med-kylling-og-mais",
+    "title": "Svartbønnesalat med kylling og mais",
+    "category": "lunsj",
+    "mainProtein": "kylling",
+    "minutes": 25,
+    "servings": 2,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.205",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.132",
+        "qty": 340,
+        "unit": "g",
+        "note": "skylt"
+      },
+      {
+        "foodId": "06.736",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.048",
+        "qty": 120,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 40,
+        "unit": "g",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.603",
+        "qty": 1,
+        "unit": "stk",
+        "note": "saft"
+      },
+      {
+        "foodId": "06.121",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "x.009",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.524",
+        "qty": 100,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Strø tacokrydder over kyllingen og stek den i olivenolje i 12 minutter til den er gjennomstekt.",
+      "La kyllingen hvile og skjær den i skiver.",
+      "Bland bønner, mais, paprika, løk og koriander i en bolle.",
+      "Press over limesaft og smak til med salt.",
+      "Legg kylling og avokadoskiver på toppen."
+    ]
+  },
+  {
+    "id": "linsesalat-med-roykt-orret",
+    "title": "Linsesalat med røkt ørret og rødbeter",
+    "category": "lunsj",
+    "mainProtein": "laks",
+    "minutes": 20,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "uten gluten"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.130",
+        "qty": 400,
+        "unit": "g",
+        "note": "skylt"
+      },
+      {
+        "foodId": "04.260",
+        "qty": 200,
+        "unit": "g",
+        "note": "i biter"
+      },
+      {
+        "foodId": "06.057",
+        "qty": 200,
+        "unit": "g",
+        "note": "kokt, i terninger"
+      },
+      {
+        "foodId": "06.058",
+        "qty": 80,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.334",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "12.008",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.120",
+        "qty": 1,
+        "unit": "ss",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.729",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Bland linser, rødbeter og salatblanding i en bolle.",
+      "Rør yoghurt, sennep, sitronsaft, dill og olivenolje til en dressing.",
+      "Vend dressingen forsiktig inn i linsene.",
+      "Legg ørret på toppen og server."
+    ]
+  },
+  {
+    "id": "tabbouleh-med-kylling",
+    "title": "Tabbouleh med grillet kylling",
+    "category": "lunsj",
+    "mainProtein": "kylling",
+    "minutes": 30,
+    "servings": 2,
+    "tags": [
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.205",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "05.233",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.050",
+        "qty": 3,
+        "unit": "dl",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.259",
+        "qty": 5,
+        "unit": "g",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.069",
+        "qty": 250,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.010",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.113",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.729",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.128",
+        "qty": 200,
+        "unit": "g",
+        "note": "skylt"
+      }
+    ],
+    "steps": [
+      "Hell kokende vann over bulguren og la den svelle i 15 minutter.",
+      "Stek kyllingfilet i panne i 6 minutter på hver side og skjær i skiver.",
+      "Hakk persille, mynte, tomat, agurk og vårløk fint.",
+      "Bland alt med bulguren og kikertene.",
+      "Vend inn sitronsaft og olivenolje og smak til med salt.",
+      "Legg kylling på toppen."
+    ]
+  },
+  {
+    "id": "tzatziki-bowl-med-lam",
+    "title": "Gresk salat med lammekjøttdeig og tzatziki",
+    "category": "lunsj",
+    "mainProtein": "lam",
+    "minutes": 25,
+    "servings": 2,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.479",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.010",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.069",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 40,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.611",
+        "qty": 40,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.188",
+        "qty": 80,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.673",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.163",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.138",
+        "qty": 100,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Stek lammekjøttdeigen i olivenolje til den er brun og smuldret, og krydre med oregano, salt og pepper.",
+      "Skjær agurk, tomat og løk i grove biter.",
+      "Legg romanosalat, grønnsaker og oliven i to skåler.",
+      "Topp med lammekjøttdeig og smuldret fetaost.",
+      "Server med en stor klatt tzatziki."
+    ]
+  },
+  {
+    "id": "asiatisk-kyllingsalat-med-peanotter",
+    "title": "Asiatisk kyllingsalat med peanøtter",
+    "category": "lunsj",
+    "mainProtein": "kylling",
+    "minutes": 25,
+    "servings": 2,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.205",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.040",
+        "qty": 250,
+        "unit": "g",
+        "note": "tynne strimler"
+      },
+      {
+        "foodId": "06.036",
+        "qty": 100,
+        "unit": "g",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.048",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.121",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.557",
+        "qty": 30,
+        "unit": "g",
+        "note": "hakket"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.105",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.603",
+        "qty": 1,
+        "unit": "stk",
+        "note": "saft"
+      },
+      {
+        "foodId": "06.108",
+        "qty": 1,
+        "unit": "ts",
+        "note": "revet"
+      }
+    ],
+    "steps": [
+      "Stek kyllingfilet i panne i 6 minutter på hver side og la den hvile.",
+      "Skjær kinakål og paprika i tynne strimler og riv gulrot.",
+      "Bland soyasaus, sesamolje, limesaft og ingefær til dressing.",
+      "Riv kyllingen i trevler og bland med grønnsakene.",
+      "Vend inn dressingen og strø over koriander og peanøtter."
+    ]
+  },
+  {
+    "id": "spinatsalat-med-bacon-og-posjerte-egg",
+    "title": "Spinatsalat med bacon og posjerte egg",
+    "category": "lunsj",
+    "mainProtein": "egg",
+    "minutes": 20,
+    "servings": 2,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.211",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 4,
+        "unit": "stk"
+      },
+      {
+        "foodId": "x.008",
+        "qty": 80,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.062",
+        "qty": 150,
+        "unit": "g",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "01.200",
+        "qty": 30,
+        "unit": "g",
+        "note": "spon"
+      },
+      {
+        "foodId": "12.119",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "01.334",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.553",
+        "qty": 20,
+        "unit": "g",
+        "note": "hakket"
+      }
+    ],
+    "steps": [
+      "Stek bacon sprøtt i en tørr panne og legg det på kjøkkenpapir.",
+      "Stek sopp i baconfettet i 5 minutter.",
+      "Posjer eggene i simrende vann med litt eddik i 3 minutter.",
+      "Bland spinat, sopp og bacon med olivenolje og rødvinseddik.",
+      "Fordel på tallerkener, legg på posjerte egg og strø over parmesan og nøtter."
+    ]
+  },
+  {
+    "id": "bulgursalat-med-roykt-laks-og-cottage",
+    "title": "Bulgursalat med røkt laks og cottage cheese",
+    "category": "lunsj",
+    "mainProtein": "laks",
+    "minutes": 20,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "uten koking"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.018",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "x.011",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "foodId": "05.233",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.010",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.120",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.054",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.729",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.100",
+        "qty": 50,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Kok bulguren i lettsaltet vann i 10 minutter, sil og avkjøl.",
+      "Skjær agurk og reddik i tynne skiver.",
+      "Bland bulgur med sitronsaft, olivenolje og dill.",
+      "Fordel bulguren og ruccola i skåler.",
+      "Topp med cottage cheese, røkt laks, agurk og reddik."
+    ]
+  },
+  {
+    "id": "pastasalat-med-kylling-og-pesto",
+    "title": "Pastasalat med kylling og pesto",
+    "category": "lunsj",
+    "mainProtein": "kylling",
+    "minutes": 25,
+    "servings": 2,
+    "tags": [
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "x.003",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "foodId": "03.205",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.144",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.752",
+        "qty": 200,
+        "unit": "g",
+        "note": "halvert"
+      },
+      {
+        "foodId": "06.211",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.200",
+        "qty": 20,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.614",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "01.066",
+        "qty": 60,
+        "unit": "g",
+        "note": "i biter"
+      }
+    ],
+    "steps": [
+      "Kok proteinpastaen etter anvisningen, sil og skyll i kaldt vann.",
+      "Stek kyllingfilet i olivenolje i 12 minutter og skjær i biter.",
+      "Bland pasta, pesto, tomater og spinat i en stor bolle.",
+      "Vend inn kylling og mozzarella.",
+      "Strø over parmesan og pinjekjerner."
+    ]
+  },
+  {
+    "id": "tacosalat-med-kalkun-og-kidneybonner",
+    "title": "Tacosalat med kalkun og kidneybønner",
+    "category": "lunsj",
+    "mainProtein": "kalkun",
+    "minutes": 25,
+    "servings": 2,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.204",
+        "qty": 300,
+        "unit": "g",
+        "note": "i strimler"
+      },
+      {
+        "foodId": "06.133",
+        "qty": 300,
+        "unit": "g",
+        "note": "skylt"
+      },
+      {
+        "foodId": "x.009",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.059",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.202",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.736",
+        "qty": 80,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.069",
+        "qty": 190,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.334",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.603",
+        "qty": 1,
+        "unit": "stk",
+        "note": "saft"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Stek kalkunstrimlene i olivenolje med tacokrydder i 8 minutter.",
+      "Tilsett kidneybønner og varm dem i 2 minutter.",
+      "Riv isbergsalat og skjær tomat i terninger.",
+      "Rør yoghurt og limesaft til en dressing.",
+      "Legg salat, mais og tomat i skåler, topp med kalkun og bønner, og server med salsa og dressing."
+    ]
+  },
+  {
+    "id": "varm-torskesalat-med-linser",
+    "title": "Varm torskesalat med linser og fennikel",
+    "category": "lunsj",
+    "mainProtein": "hvitfisk",
+    "minutes": 30,
+    "servings": 2,
+    "tags": [
+      "uten gluten"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.038",
+        "qty": 350,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.130",
+        "qty": 400,
+        "unit": "g",
+        "note": "skylt"
+      },
+      {
+        "foodId": "06.112",
+        "qty": 150,
+        "unit": "g",
+        "note": "tynne skiver"
+      },
+      {
+        "foodId": "06.050",
+        "qty": 1,
+        "unit": "dl",
+        "note": "hakket"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.550",
+        "qty": 1,
+        "unit": "stk",
+        "note": "saft og skall"
+      },
+      {
+        "foodId": "12.008",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.100",
+        "qty": 50,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Krydre torsken med salt og pepper og stek den i olivenolje i 3–4 minutter på hver side.",
+      "Varm linsene forsiktig i en kjele med litt vann.",
+      "Bland fennikel, persille, sitronsaft, sennep og resten av olivenoljen.",
+      "Vend linsene inn i dressingen sammen med ruccola.",
+      "Legg torsken i store biter oppå linsene."
+    ]
+  },
+  {
+    "id": "tofusalat-med-edamame-og-peanotter",
+    "title": "Sprø tofusalat med edamame og peanøtter",
+    "category": "lunsj",
+    "mainProtein": "tofu",
+    "minutes": 30,
+    "servings": 2,
+    "tags": [
+      "vegetar",
+      "ovn"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.704",
+        "qty": 400,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.197",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.040",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.036",
+        "qty": 100,
+        "unit": "g",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.557",
+        "qty": 30,
+        "unit": "g"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.105",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.559",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.603",
+        "qty": 1,
+        "unit": "stk",
+        "note": "saft"
+      },
+      {
+        "foodId": "05.020",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 220 grader. Vend tofuen i potetmel og litt soyasaus.",
+      "Bak tofuen i 25 minutter til den er gyllen og sprø.",
+      "Kok edamamebønnene i 3 minutter og sil dem.",
+      "Rør peanøttsmør, resten av soyasausen, sesamolje og limesaft til en dressing.",
+      "Bland kinakål, gulrot og edamame, og vend inn dressingen.",
+      "Topp med tofu og hakkede peanøtter."
+    ]
+  },
+  {
+    "id": "linse-og-eggesalat-med-spinat",
+    "title": "Linse- og eggesalat med spinat og sennepsdressing",
+    "category": "lunsj",
+    "mainProtein": "egg",
+    "minutes": 25,
+    "servings": 2,
+    "tags": [
+      "vegetar"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.130",
+        "qty": 400,
+        "unit": "g",
+        "note": "skylt"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 4,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.064",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.069",
+        "qty": 190,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 30,
+        "unit": "g",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "12.008",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.119",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.050",
+        "qty": 2,
+        "unit": "ss",
+        "note": "hakket"
+      }
+    ],
+    "steps": [
+      "Kok eggene i 8 minutter og avkjøl dem.",
+      "Rør sennep, rødvinseddik og olivenolje til en dressing.",
+      "Bland linser, løk, tomat og persille i en bolle.",
+      "Legg spinat på tallerkener og topp med linsene.",
+      "Del eggene i halvdeler, legg dem på toppen og drypp over dressing."
+    ]
+  },
+  {
+    "id": "sitronkylling-med-couscoussalat",
+    "title": "Sitronkylling med couscoussalat",
+    "category": "lunsj",
+    "mainProtein": "kylling",
+    "minutes": 30,
+    "servings": 2,
+    "tags": [
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.333",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "foodId": "05.225",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.550",
+        "qty": 1,
+        "unit": "stk",
+        "note": "saft og skall"
+      },
+      {
+        "foodId": "06.010",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.048",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.128",
+        "qty": 200,
+        "unit": "g",
+        "note": "skylt"
+      },
+      {
+        "foodId": "06.259",
+        "qty": 5,
+        "unit": "g",
+        "note": "hakket"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd",
+        "note": "finhakket"
+      }
+    ],
+    "steps": [
+      "Mariner kyllinglårfilet i sitronsaft, skall, hvitløk og halvparten av oljen i 10 minutter.",
+      "Stek kyllingen i panne i 5–6 minutter på hver side.",
+      "Hell kokende vann over couscousen, dekk til og la stå i 5 minutter.",
+      "Skjær agurk og paprika i små terninger og bland med couscous, kikerter og mynte.",
+      "Server kyllingen over couscoussalaten."
+    ]
+  },
+  {
+    "id": "makrellsalat-med-rodbeter-og-eple",
+    "title": "Makrellsalat med rødbeter og eple",
+    "category": "lunsj",
+    "mainProtein": "hvitfisk",
+    "minutes": 15,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "uten koking"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.024",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.057",
+        "qty": 200,
+        "unit": "g",
+        "note": "kokt, i terninger"
+      },
+      {
+        "foodId": "06.758",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i tynne skiver"
+      },
+      {
+        "foodId": "06.137",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.334",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "12.008",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.120",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.134",
+        "qty": 250,
+        "unit": "g",
+        "note": "skylt"
+      },
+      {
+        "foodId": "06.560",
+        "qty": 20,
+        "unit": "g",
+        "note": "hakket"
+      }
+    ],
+    "steps": [
+      "Fjern skinn og bein fra makrellen og del den i biter.",
+      "Rør yoghurt, sennep og dill til en dressing.",
+      "Bland rødbeter, eple, hvite bønner og feltsalat.",
+      "Legg makrell på toppen og drypp over dressingen.",
+      "Strø over hakkede valnøtter."
+    ]
+  },
+  {
+    "id": "kyllingsalat-med-mango-og-cashew",
+    "title": "Kyllingsalat med mango og cashewnøtter",
+    "category": "lunsj",
+    "mainProtein": "kylling",
+    "minutes": 25,
+    "servings": 2,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.205",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.542",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.138",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.048",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.582",
+        "qty": 30,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.121",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.603",
+        "qty": 1,
+        "unit": "stk",
+        "note": "saft"
+      },
+      {
+        "foodId": "10.177",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "01.334",
+        "qty": 100,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Stek kyllingfilet i olivenolje i 6 minutter på hver side og skjær i skiver.",
+      "Rør yoghurt, sweet chili-saus og limesaft til en dressing.",
+      "Bland romanosalat, mango, paprika og koriander.",
+      "Legg kylling på toppen.",
+      "Drypp over dressing og strø over cashewnøtter."
+    ]
+  },
+  {
+    "id": "gresk-kikertsalat-med-tunfisk",
+    "title": "Gresk kikertsalat med tunfisk",
+    "category": "lunsj",
+    "mainProtein": "blandet",
+    "minutes": 15,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "uten koking"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.108",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.128",
+        "qty": 400,
+        "unit": "g",
+        "note": "skylt"
+      },
+      {
+        "foodId": "01.188",
+        "qty": 80,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.010",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.069",
+        "qty": 190,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.611",
+        "qty": 30,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 30,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.163",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.119",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Sil tunfisken og skjær agurk og tomat i biter.",
+      "Bland kikerter, grønnsaker, oliven og tynne skiver av løk.",
+      "Rør olivenolje, rødvinseddik og oregano til en dressing.",
+      "Vend dressingen inn i salaten.",
+      "Topp med tunfisk og smuldret fetaost."
+    ]
+  },
+  {
+    "id": "halloumisalat-med-svarte-bonner",
+    "title": "Halloumisalat med svarte bønner og avokado",
+    "category": "lunsj",
+    "mainProtein": "meieri",
+    "minutes": 20,
+    "servings": 2,
+    "tags": [
+      "vegetar",
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "01.270",
+        "qty": 250,
+        "unit": "g",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.132",
+        "qty": 340,
+        "unit": "g",
+        "note": "skylt"
+      },
+      {
+        "foodId": "06.524",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.752",
+        "qty": 150,
+        "unit": "g",
+        "note": "halvert"
+      },
+      {
+        "foodId": "06.736",
+        "qty": 80,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.100",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.603",
+        "qty": 1,
+        "unit": "stk",
+        "note": "saft"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Stek halloumiskivene gyllne i tørr panne, 2 minutter på hver side.",
+      "Bland bønner, mais, tomat og ruccola i en bolle.",
+      "Skjær avokado i terninger og vend forsiktig inn.",
+      "Press over limesaft og olivenolje og smak til med salt.",
+      "Legg halloumi på toppen."
+    ]
+  },
+  {
+    "id": "risnudelsalat-med-reker-og-lime",
+    "title": "Risnudelsalat med reker og lime",
+    "category": "lunsj",
+    "mainProtein": "skalldyr",
+    "minutes": 25,
+    "servings": 2,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.387",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "05.331",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.010",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.036",
+        "qty": 100,
+        "unit": "g",
+        "note": "strimler"
+      },
+      {
+        "foodId": "06.121",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.259",
+        "qty": 5,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.603",
+        "qty": 2,
+        "unit": "stk",
+        "note": "saft"
+      },
+      {
+        "foodId": "x.004",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.557",
+        "qty": 20,
+        "unit": "g",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.115",
+        "qty": 1,
+        "unit": "stk",
+        "note": "finhakket"
+      }
+    ],
+    "steps": [
+      "Bløtlegg risnudlene etter anvisningen, sil og skyll i kaldt vann.",
+      "Skjær agurk og gulrot i tynne strimler.",
+      "Rør limesaft, fiskesaus, honning og chili til en dressing.",
+      "Bland nudler, grønnsaker, reker og urter.",
+      "Vend inn dressingen og strø over peanøtter."
+    ]
+  },
+  {
+    "id": "bakt-sotpotet-med-kylling-og-cottage",
+    "title": "Salatskål med kylling, søtpotet og cottage cheese",
+    "category": "lunsj",
+    "mainProtein": "kylling",
+    "minutes": 35,
+    "servings": 2,
+    "tags": [
+      "ovn",
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.205",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.136",
+        "qty": 300,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "x.011",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.211",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.164",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "05.170",
+        "qty": 20,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.729",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 220 grader. Bland søtpotet med halvparten av oljen, paprikapulver og salt.",
+      "Bak søtpotetene i 25 minutter.",
+      "Stek kyllingfilet i resten av oljen i 6 minutter på hver side, og skjær i skiver.",
+      "Legg spinat i skåler og topp med søtpotet og kylling.",
+      "Ha på cottage cheese, sitronsaft og gresskarkjerner."
+    ]
+  }
+]

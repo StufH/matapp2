@@ -1,0 +1,1237 @@
+[
+  {
+    "id": "overnight-oats-skyr-blabaer",
+    "title": "Overnight oats med skyr og blåbær",
+    "category": "frokost",
+    "mainProtein": "meieri",
+    "minutes": 5,
+    "servings": 1,
+    "tags": [
+      "meal prep",
+      "uten koking"
+    ],
+    "ingredients": [
+      {
+        "foodId": "x.001",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "05.003",
+        "qty": 0.75,
+        "unit": "dl"
+      },
+      {
+        "foodId": "05.380",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "01.229",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.502",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Rør sammen skyr, havregryn, chiafrø og melk i et glass.",
+      "Legg over lokk og la stå i kjøleskapet over natten.",
+      "Rør om om morgenen og topp med blåbær og honning."
+    ]
+  },
+  {
+    "id": "kvargbowl-jordbaer-pistasj",
+    "title": "Kvargbowl med jordbær og pistasj",
+    "category": "frokost",
+    "mainProtein": "meieri",
+    "minutes": 5,
+    "servings": 1,
+    "tags": [
+      "rask",
+      "uten koking"
+    ],
+    "ingredients": [
+      {
+        "foodId": "01.036",
+        "qty": 2.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.504",
+        "qty": 1.5,
+        "unit": "dl",
+        "note": "skåret i biter"
+      },
+      {
+        "foodId": "06.668",
+        "qty": 1,
+        "unit": "ss",
+        "note": "grovhakket"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "09.108",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Rør vaniljesukker inn i kvargen og ha den i en bolle.",
+      "Legg jordbærbitene over.",
+      "Dryss på pistasj og drypp over honning."
+    ]
+  },
+  {
+    "id": "cottage-cheese-bowl-mango",
+    "title": "Cottage cheese-bowl med mango og gresskarkjerner",
+    "category": "frokost",
+    "mainProtein": "meieri",
+    "minutes": 5,
+    "servings": 1,
+    "tags": [
+      "rask",
+      "uten koking"
+    ],
+    "ingredients": [
+      {
+        "foodId": "x.011",
+        "qty": 2.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.542",
+        "qty": 100,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "05.170",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.729",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Ha cottage cheese i en skål.",
+      "Bland mango med sitronsaft og legg den over.",
+      "Strø på gresskarkjerner og drypp over honning."
+    ]
+  },
+  {
+    "id": "jordbaer-skyr-smoothie",
+    "title": "Jordbær- og skyrsmoothie",
+    "category": "frokost",
+    "mainProtein": "meieri",
+    "minutes": 5,
+    "servings": 1,
+    "tags": [
+      "rask",
+      "uten koking"
+    ],
+    "ingredients": [
+      {
+        "foodId": "x.001",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.840",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.525",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "x.002",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "01.229",
+        "qty": 1.5,
+        "unit": "dl"
+      }
+    ],
+    "steps": [
+      "Ha melk og skyr i blenderen.",
+      "Tilsett frosne jordbær, banan og proteinpulver.",
+      "Kjør til smoothien er jevn og drikk med en gang."
+    ]
+  },
+  {
+    "id": "gronn-smoothie-cottage-cheese",
+    "title": "Grønn smoothie med cottage cheese og ananas",
+    "category": "frokost",
+    "mainProtein": "meieri",
+    "minutes": 5,
+    "servings": 1,
+    "tags": [
+      "rask",
+      "uten koking"
+    ],
+    "ingredients": [
+      {
+        "foodId": "x.011",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.211",
+        "qty": 40,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.525",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.842",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.229",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.729",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Ha melk og cottage cheese i blenderen.",
+      "Tilsett spinat, banan, frossen ananas og sitronsaft.",
+      "Blend i ett minutt til smoothien er helt glatt."
+    ]
+  },
+  {
+    "id": "sjokolade-peanotts-overnight-oats",
+    "title": "Sjokolade- og peanøtt-overnight oats",
+    "category": "frokost",
+    "mainProtein": "meieri",
+    "minutes": 5,
+    "servings": 1,
+    "tags": [
+      "meal prep",
+      "uten koking"
+    ],
+    "ingredients": [
+      {
+        "foodId": "x.001",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "05.003",
+        "qty": 0.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "09.011",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.559",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "01.289",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Rør kakao, honning og melk glatt i et glass.",
+      "Bland inn skyr og havregryn.",
+      "Sett kaldt over natten og topp med peanøttsmør om morgenen."
+    ]
+  },
+  {
+    "id": "mango-kokos-skyrbowl",
+    "title": "Mango- og kokosbowl med skyr",
+    "category": "frokost",
+    "mainProtein": "meieri",
+    "minutes": 5,
+    "servings": 1,
+    "tags": [
+      "rask",
+      "uten koking"
+    ],
+    "ingredients": [
+      {
+        "foodId": "x.001",
+        "qty": 2.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.839",
+        "qty": 100,
+        "unit": "g",
+        "note": "tint"
+      },
+      {
+        "foodId": "06.780",
+        "qty": 0.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "05.380",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "05.126",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Mos den tinte mangoen grovt med en gaffel.",
+      "Rør kokosmelk og chiafrø inn i skyren.",
+      "Legg mango over og strø på solsikkefrø."
+    ]
+  },
+  {
+    "id": "eple-kanel-overnight-oats-kvarg",
+    "title": "Eple- og kanel-overnight oats med kvarg",
+    "category": "frokost",
+    "mainProtein": "meieri",
+    "minutes": 10,
+    "servings": 1,
+    "tags": [
+      "meal prep",
+      "uten koking"
+    ],
+    "ingredients": [
+      {
+        "foodId": "01.036",
+        "qty": 2.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "05.003",
+        "qty": 0.75,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.758",
+        "qty": 1,
+        "unit": "stk",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.156",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.560",
+        "qty": 1,
+        "unit": "ss",
+        "note": "hakket"
+      },
+      {
+        "foodId": "01.289",
+        "qty": 1,
+        "unit": "dl"
+      }
+    ],
+    "steps": [
+      "Rør kvarg, havregryn, melk og kanel sammen i et glass.",
+      "Bland inn revet eple og la stå i kjøleskapet over natten.",
+      "Topp med hakkede valnøtter før servering."
+    ]
+  },
+  {
+    "id": "bringebaer-cheesecake-bowl",
+    "title": "Bringebær-cheesecakebowl med kvarg",
+    "category": "frokost",
+    "mainProtein": "meieri",
+    "minutes": 10,
+    "servings": 1,
+    "tags": [
+      "rask",
+      "uten koking"
+    ],
+    "ingredients": [
+      {
+        "foodId": "01.036",
+        "qty": 2.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.503",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "05.397",
+        "qty": 2,
+        "unit": "stk",
+        "note": "knust"
+      },
+      {
+        "foodId": "09.108",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.729",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Rør kvarg, vaniljesukker, sitronsaft og honning til en kremet masse.",
+      "Legg halvparten i et glass, strø på knust knekkebrød og bringebær.",
+      "Fyll på med resten av kvargen og avslutt med bringebær."
+    ]
+  },
+  {
+    "id": "salt-cottage-cheese-bowl-avokado",
+    "title": "Salt cottage cheese-bowl med avokado og tomat",
+    "category": "frokost",
+    "mainProtein": "meieri",
+    "minutes": 8,
+    "servings": 1,
+    "tags": [
+      "rask",
+      "uten koking"
+    ],
+    "ingredients": [
+      {
+        "foodId": "x.011",
+        "qty": 2.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.524",
+        "qty": 60,
+        "unit": "g",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.752",
+        "qty": 6,
+        "unit": "stk",
+        "note": "halvert"
+      },
+      {
+        "foodId": "06.034",
+        "qty": 1,
+        "unit": "ss",
+        "note": "finkuttet"
+      },
+      {
+        "foodId": "05.397",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "12.111",
+        "qty": 1,
+        "unit": "klype"
+      }
+    ],
+    "steps": [
+      "Ha cottage cheese i en bolle.",
+      "Legg avokado og cherrytomater på toppen.",
+      "Dryss på gressløk og pepper, og server med knekkebrød ved siden av."
+    ]
+  },
+  {
+    "id": "cottage-cheese-fersken-valnott",
+    "title": "Cottage cheese med fersken og valnøtter",
+    "category": "frokost",
+    "mainProtein": "meieri",
+    "minutes": 5,
+    "servings": 1,
+    "tags": [
+      "rask",
+      "uten koking"
+    ],
+    "ingredients": [
+      {
+        "foodId": "x.011",
+        "qty": 2.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.532",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i båter"
+      },
+      {
+        "foodId": "06.560",
+        "qty": 1,
+        "unit": "ss",
+        "note": "hakket"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.156",
+        "qty": 1,
+        "unit": "klype"
+      }
+    ],
+    "steps": [
+      "Ha cottage cheese i en skål.",
+      "Legg ferskenbåtene over.",
+      "Dryss på valnøtter og kanel, og drypp over honning."
+    ]
+  },
+  {
+    "id": "peanottsmor-banan-skyrsmoothie",
+    "title": "Peanøttsmør- og bananshake med skyr",
+    "category": "frokost",
+    "mainProtein": "meieri",
+    "minutes": 5,
+    "servings": 1,
+    "tags": [
+      "rask",
+      "uten koking"
+    ],
+    "ingredients": [
+      {
+        "foodId": "x.001",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.525",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.559",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "x.002",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "01.289",
+        "qty": 1.5,
+        "unit": "dl"
+      }
+    ],
+    "steps": [
+      "Ha melk, skyr og peanøttsmør i blenderen.",
+      "Tilsett banan og proteinpulver.",
+      "Blend glatt og server kald."
+    ]
+  },
+  {
+    "id": "tropisk-smoothiebowl-skyr",
+    "title": "Tropisk smoothiebowl med skyr",
+    "category": "frokost",
+    "mainProtein": "meieri",
+    "minutes": 8,
+    "servings": 1,
+    "tags": [
+      "rask",
+      "uten koking"
+    ],
+    "ingredients": [
+      {
+        "foodId": "x.001",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.842",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.839",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "x.002",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "05.126",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "05.380",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Blend skyr, frossen ananas, frossen mango og proteinpulver til en tykk masse.",
+      "Hell blandingen i en bolle.",
+      "Strø på solsikkefrø og chiafrø."
+    ]
+  },
+  {
+    "id": "kakao-kvargmousse-bringebaer",
+    "title": "Kakaomousse av kvarg med bringebær",
+    "category": "frokost",
+    "mainProtein": "meieri",
+    "minutes": 8,
+    "servings": 1,
+    "tags": [
+      "rask",
+      "uten koking"
+    ],
+    "ingredients": [
+      {
+        "foodId": "01.036",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "09.011",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.503",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "09.133",
+        "qty": 10,
+        "unit": "g",
+        "note": "revet"
+      }
+    ],
+    "steps": [
+      "Pisk kvarg, kakao og honning til en jevn mousse.",
+      "Ha moussen i et glass og la den stå kaldt i ti minutter.",
+      "Topp med bringebær og revet mørk sjokolade."
+    ]
+  },
+  {
+    "id": "gresskarkrydret-overnight-oats",
+    "title": "Gresskarkrydret overnight oats",
+    "category": "frokost",
+    "mainProtein": "meieri",
+    "minutes": 15,
+    "servings": 1,
+    "tags": [
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "x.001",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "05.003",
+        "qty": 0.75,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.210",
+        "qty": 100,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.156",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.155",
+        "qty": 1,
+        "unit": "klype"
+      },
+      {
+        "foodId": "01.229",
+        "qty": 1,
+        "unit": "dl"
+      }
+    ],
+    "steps": [
+      "Kok gresskarterningene møre i vann i ca. 10 minutter og mos dem.",
+      "La moset kjølne, og bland med skyr, havregryn, melk og krydder.",
+      "Sett kaldt over natten og server."
+    ]
+  },
+  {
+    "id": "kiwi-skyrbowl-druer",
+    "title": "Skyrbowl med kiwi, druer og solsikkefrø",
+    "category": "frokost",
+    "mainProtein": "meieri",
+    "minutes": 5,
+    "servings": 1,
+    "tags": [
+      "rask",
+      "uten koking"
+    ],
+    "ingredients": [
+      {
+        "foodId": "x.001",
+        "qty": 2.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.539",
+        "qty": 2,
+        "unit": "stk",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.528",
+        "qty": 1,
+        "unit": "dl",
+        "note": "halvert"
+      },
+      {
+        "foodId": "05.126",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Ha skyr i en bolle.",
+      "Legg kiwiskiver og druer pent over.",
+      "Strø på solsikkefrø og drypp over honning."
+    ]
+  },
+  {
+    "id": "havregrot-skyr-tyttebaer",
+    "title": "Havregrøt med skyr og tyttebær",
+    "category": "frokost",
+    "mainProtein": "meieri",
+    "minutes": 10,
+    "servings": 1,
+    "tags": [
+      "varm",
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.003",
+        "qty": 0.75,
+        "unit": "dl"
+      },
+      {
+        "foodId": "01.229",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "x.001",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.515",
+        "qty": 0.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "x.002",
+        "qty": 0.5,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "klype"
+      }
+    ],
+    "steps": [
+      "Kok havregryn, melk og salt i 4–5 minutter under omrøring.",
+      "Ta kjelen av varmen og rør inn proteinpulver.",
+      "Hell grøten i en bolle, legg skyr og tyttebær på toppen."
+    ]
+  },
+  {
+    "id": "proteinpannekaker-cottage-cheese",
+    "title": "Proteinpannekaker med cottage cheese og skyr",
+    "category": "frokost",
+    "mainProtein": "egg",
+    "minutes": 20,
+    "servings": 2,
+    "tags": [
+      "meal prep",
+      "helg"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.003",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "x.011",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "12.018",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "x.001",
+        "qty": 2,
+        "unit": "dl",
+        "note": "til servering"
+      },
+      {
+        "foodId": "06.502",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 1,
+        "unit": "ss",
+        "note": "til steking"
+      }
+    ],
+    "steps": [
+      "Blend havregryn, egg, cottage cheese og bakepulver til en jevn røre.",
+      "Stek små pannekaker i smør, ca. 2 minutter på hver side.",
+      "Server med skyr og blåbær på toppen."
+    ]
+  },
+  {
+    "id": "kirsebaer-mandel-overnight-oats",
+    "title": "Kirsebær- og mandel-overnight oats",
+    "category": "frokost",
+    "mainProtein": "meieri",
+    "minutes": 5,
+    "servings": 1,
+    "tags": [
+      "meal prep",
+      "uten koking"
+    ],
+    "ingredients": [
+      {
+        "foodId": "01.036",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "05.003",
+        "qty": 0.75,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.506",
+        "qty": 1,
+        "unit": "dl",
+        "note": "uten stein"
+      },
+      {
+        "foodId": "05.420",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.157",
+        "qty": 1,
+        "unit": "klype"
+      },
+      {
+        "foodId": "x.002",
+        "qty": 0.5,
+        "unit": "ss"
+      },
+      {
+        "foodId": "01.289",
+        "qty": 1,
+        "unit": "dl"
+      }
+    ],
+    "steps": [
+      "Rør kvarg, havregryn, mandelmel, proteinpulver, kardemomme og melk sammen i et glass.",
+      "La stå i kjøleskapet over natten.",
+      "Topp med kirsebær før servering."
+    ]
+  },
+  {
+    "id": "gulrotkake-overnight-oats",
+    "title": "Gulrotkake-overnight oats",
+    "category": "frokost",
+    "mainProtein": "meieri",
+    "minutes": 10,
+    "servings": 1,
+    "tags": [
+      "meal prep",
+      "uten koking"
+    ],
+    "ingredients": [
+      {
+        "foodId": "x.001",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "05.003",
+        "qty": 0.75,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.036",
+        "qty": 1,
+        "unit": "stk",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.549",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.156",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.560",
+        "qty": 1,
+        "unit": "ss",
+        "note": "hakket"
+      },
+      {
+        "foodId": "01.229",
+        "qty": 1,
+        "unit": "dl"
+      }
+    ],
+    "steps": [
+      "Bland skyr, havregryn, melk og kanel i et glass.",
+      "Rør inn revet gulrot og rosiner.",
+      "Sett kaldt over natten og topp med valnøtter."
+    ]
+  },
+  {
+    "id": "appelsin-gulrot-skyrsmoothie",
+    "title": "Appelsin-, gulrot- og ingefærsmoothie med skyr",
+    "category": "frokost",
+    "mainProtein": "meieri",
+    "minutes": 8,
+    "servings": 1,
+    "tags": [
+      "rask",
+      "uten koking"
+    ],
+    "ingredients": [
+      {
+        "foodId": "x.001",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.520",
+        "qty": 1,
+        "unit": "stk",
+        "note": "skrellet"
+      },
+      {
+        "foodId": "06.036",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i biter"
+      },
+      {
+        "foodId": "06.108",
+        "qty": 1,
+        "unit": "ts",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.525",
+        "qty": 0.5,
+        "unit": "stk"
+      },
+      {
+        "foodId": "x.002",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Ha skyr, appelsin, gulrot og ingefær i blenderen.",
+      "Tilsett banan og proteinpulver.",
+      "Blend i ett til to minutter til smoothien er glatt."
+    ]
+  },
+  {
+    "id": "rodbet-blabaer-kvargsmoothie",
+    "title": "Rødbet- og blåbærsmoothie med kvarg",
+    "category": "frokost",
+    "mainProtein": "meieri",
+    "minutes": 8,
+    "servings": 1,
+    "tags": [
+      "rask",
+      "uten koking"
+    ],
+    "ingredients": [
+      {
+        "foodId": "01.036",
+        "qty": 2.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.057",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "kokt"
+      },
+      {
+        "foodId": "06.847",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.525",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "x.002",
+        "qty": 0.5,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.729",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "01.289",
+        "qty": 1,
+        "unit": "dl"
+      }
+    ],
+    "steps": [
+      "Ha melk og kvarg i blenderen.",
+      "Tilsett rødbete, frosne blåbær, banan, proteinpulver og sitronsaft.",
+      "Blend glatt og server straks."
+    ]
+  },
+  {
+    "id": "honning-sesam-skyr-fiken",
+    "title": "Skyr med fiken, sesam og honning",
+    "category": "frokost",
+    "mainProtein": "meieri",
+    "minutes": 5,
+    "servings": 1,
+    "tags": [
+      "rask",
+      "uten koking"
+    ],
+    "ingredients": [
+      {
+        "foodId": "x.001",
+        "qty": 2.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.212",
+        "qty": 60,
+        "unit": "g",
+        "note": "i båter"
+      },
+      {
+        "foodId": "05.147",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.668",
+        "qty": 1,
+        "unit": "ss",
+        "note": "hakket"
+      }
+    ],
+    "steps": [
+      "Ha skyr i en bolle.",
+      "Legg fikenbåtene oppå.",
+      "Strø over sesamfrø og pistasj, og drypp over honning."
+    ]
+  },
+  {
+    "id": "eggerore-cottage-cheese-spinat",
+    "title": "Cremet eggerøre med cottage cheese og spinat",
+    "category": "frokost",
+    "mainProtein": "egg",
+    "minutes": 10,
+    "servings": 1,
+    "tags": [
+      "rask",
+      "varm"
+    ],
+    "ingredients": [
+      {
+        "foodId": "02.001",
+        "qty": 3,
+        "unit": "stk"
+      },
+      {
+        "foodId": "x.011",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.064",
+        "qty": 30,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.752",
+        "qty": 5,
+        "unit": "stk",
+        "note": "halvert"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "05.342",
+        "qty": 1,
+        "unit": "skive"
+      }
+    ],
+    "steps": [
+      "Pisk eggene lett sammen og smelt smør i en panne.",
+      "Ha i spinat og tomat, og rør over lav varme til eggene begynner å stivne.",
+      "Rør inn cottage cheese, og server med brødskiven."
+    ]
+  },
+  {
+    "id": "skyr-agurk-mynte-valnott",
+    "title": "Salt skyrbowl med agurk, mynte og valnøtter",
+    "category": "frokost",
+    "mainProtein": "meieri",
+    "minutes": 8,
+    "servings": 1,
+    "tags": [
+      "rask",
+      "uten koking"
+    ],
+    "ingredients": [
+      {
+        "foodId": "x.001",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.010",
+        "qty": 80,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.259",
+        "qty": 1,
+        "unit": "klype",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.560",
+        "qty": 1,
+        "unit": "ss",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.729",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "klype"
+      },
+      {
+        "foodId": "05.397",
+        "qty": 2,
+        "unit": "stk"
+      }
+    ],
+    "steps": [
+      "Rør skyr sammen med sitronsaft og salt.",
+      "Ha skyren i en bolle og legg agurk på toppen.",
+      "Dryss på mynte og valnøtter, og server med knekkebrød."
+    ]
+  }
+]

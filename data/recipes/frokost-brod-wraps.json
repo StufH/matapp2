@@ -1,0 +1,1301 @@
+[
+  {
+    "id": "eggerore-royt-laks-grovbrod",
+    "title": "Eggerøre på grovbrød med røkt laks",
+    "category": "frokost",
+    "mainProtein": "egg",
+    "minutes": 10,
+    "servings": 2,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "02.001",
+        "qty": 4,
+        "unit": "stk"
+      },
+      {
+        "foodId": "05.342",
+        "qty": 4,
+        "unit": "skive"
+      },
+      {
+        "foodId": "04.018",
+        "qty": 4,
+        "unit": "skive"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "01.236",
+        "qty": 0.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.034",
+        "qty": 1,
+        "unit": "ss",
+        "note": "finhakket"
+      }
+    ],
+    "steps": [
+      "Visp egg og melk sammen i en bolle, og krydre med salt og pepper.",
+      "Smelt smøret i en panne på middels varme og ha i eggblandingen.",
+      "Rør forsiktig til eggerøren er myk og kremet.",
+      "Rist brødskivene og legg dem på tallerkener.",
+      "Fordel eggerøre og røkt laks over brødet, og dryss over gressløk."
+    ]
+  },
+  {
+    "id": "avokadotoast-med-egg-og-feta",
+    "title": "Avokadotoast med posjert egg og feta",
+    "category": "frokost",
+    "mainProtein": "egg",
+    "minutes": 12,
+    "servings": 1,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.342",
+        "qty": 2,
+        "unit": "skive"
+      },
+      {
+        "foodId": "06.524",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "01.188",
+        "qty": 40,
+        "unit": "g",
+        "note": "smuldret"
+      },
+      {
+        "foodId": "06.752",
+        "qty": 4,
+        "unit": "stk",
+        "note": "halvert"
+      },
+      {
+        "foodId": "06.550",
+        "qty": 0.5,
+        "unit": "stk"
+      }
+    ],
+    "steps": [
+      "Kok opp vann i en kjele, og senk varmen så det så vidt småkoker.",
+      "Posjer eggene i 3 minutter, og løft dem opp med en hullsleiv.",
+      "Rist brødet, og mos avokadoen med et klemt av sitron og litt salt.",
+      "Smør avokadomos på brødet og legg på tomat og feta.",
+      "Legg eggene øverst og kvern over pepper."
+    ]
+  },
+  {
+    "id": "cottage-cheese-toast-med-jordbaer",
+    "title": "Cottage cheese-toast med jordbær og honning",
+    "category": "frokost",
+    "mainProtein": "meieri",
+    "minutes": 5,
+    "servings": 1,
+    "tags": [
+      "rask",
+      "uten koking"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.342",
+        "qty": 2,
+        "unit": "skive"
+      },
+      {
+        "foodId": "01.028",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.504",
+        "qty": 1.5,
+        "unit": "dl",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.614",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Rist brødskivene gylne.",
+      "Fordel cottage cheese tykt utover skivene.",
+      "Legg jordbærskivene oppå, og drypp over honning.",
+      "Strø over pinjekjerner og server med en gang."
+    ]
+  },
+  {
+    "id": "tunfisk-melt-pa-grovbrod",
+    "title": "Tunfisk-melt på grovbrød",
+    "category": "frokost",
+    "mainProtein": "blandet",
+    "minutes": 15,
+    "servings": 2,
+    "tags": [
+      "ovn"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.342",
+        "qty": 4,
+        "unit": "skive"
+      },
+      {
+        "foodId": "04.108",
+        "qty": 185,
+        "unit": "g",
+        "note": "avrent"
+      },
+      {
+        "foodId": "08.022",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "01.219",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "12.008",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 220 grader og legg brødskivene på en bakeplate.",
+      "Bland tunfisk, majones, løk og sennep til en jevn røre.",
+      "Fordel tunfiskblandingen på brødet og strø over revet ost.",
+      "Stek øverst i ovnen i 6–8 minutter til osten er gyllen og smeltet.",
+      "Server varmt, gjerne med agurkskiver ved siden av."
+    ]
+  },
+  {
+    "id": "frokostwrap-egg-bacon-spinat",
+    "title": "Frokostwrap med egg, bacon og spinat",
+    "category": "frokost",
+    "mainProtein": "egg",
+    "minutes": 15,
+    "servings": 2,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "x.007",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 4,
+        "unit": "stk"
+      },
+      {
+        "foodId": "x.008",
+        "qty": 4,
+        "unit": "skive"
+      },
+      {
+        "foodId": "06.064",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "01.185",
+        "qty": 30,
+        "unit": "g",
+        "note": "revet"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Stek baconet sprøtt i en tørr panne, og legg det på kjøkkenpapir.",
+      "Visp eggene med salt og pepper, og stek dem til eggerøre i olivenolje.",
+      "Varm tortillaene kort i en tørr panne.",
+      "Fordel spinat, eggerøre, smuldret bacon og ost på tortillaene.",
+      "Brett sammen wrapene og server med en gang."
+    ]
+  },
+  {
+    "id": "kyllingwrap-med-hummus-og-agurk",
+    "title": "Kyllingwrap med hummus og agurk",
+    "category": "frokost",
+    "mainProtein": "kylling",
+    "minutes": 15,
+    "servings": 2,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "x.007",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "03.205",
+        "qty": 150,
+        "unit": "g",
+        "note": "i strimler"
+      },
+      {
+        "foodId": "06.679",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.010",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "i staver"
+      },
+      {
+        "foodId": "06.138",
+        "qty": 30,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.164",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Krydre kyllingstrimlene med paprikapulver, salt og pepper.",
+      "Stek kyllingen i olivenolje i 5–6 minutter til den er gjennomstekt.",
+      "Smør hummus utover tortillaene.",
+      "Legg på salat, agurk og kylling, og rull sammen.",
+      "Del wrapene i to og server."
+    ]
+  },
+  {
+    "id": "knekkebrod-royt-orret-kvarg",
+    "title": "Knekkebrød med røkt ørret og kvarg",
+    "category": "frokost",
+    "mainProtein": "hvitfisk",
+    "minutes": 8,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "uten koking"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.397",
+        "qty": 6,
+        "unit": "stk"
+      },
+      {
+        "foodId": "04.260",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.036",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.120",
+        "qty": 1,
+        "unit": "ss",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.010",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.550",
+        "qty": 0.5,
+        "unit": "stk"
+      }
+    ],
+    "steps": [
+      "Rør kvarg sammen med dill, sitronsaft fra en halv sitron, salt og pepper.",
+      "Smør kvargblandingen på knekkebrødene.",
+      "Legg på agurkskiver og biter av røkt ørret.",
+      "Pynt med litt ekstra dill og kvern over pepper."
+    ]
+  },
+  {
+    "id": "knekkebrod-pultost-skinke",
+    "title": "Knekkebrød med pultost og kokt skinke",
+    "category": "frokost",
+    "mainProtein": "svin",
+    "minutes": 5,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "uten koking"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.148",
+        "qty": 6,
+        "unit": "stk"
+      },
+      {
+        "foodId": "01.341",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "03.103",
+        "qty": 4,
+        "unit": "skive"
+      },
+      {
+        "foodId": "06.069",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.034",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Legg knekkebrødene på et fat.",
+      "Smør et tykt lag pultost på hvert knekkebrød.",
+      "Legg på skinke og tomatskiver.",
+      "Dryss over gressløk og litt pepper."
+    ]
+  },
+  {
+    "id": "french-toast-med-skyr-og-blabaer",
+    "title": "French toast med skyr og blåbær",
+    "category": "frokost",
+    "mainProtein": "egg",
+    "minutes": 15,
+    "servings": 2,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.342",
+        "qty": 4,
+        "unit": "skive"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 3,
+        "unit": "stk"
+      },
+      {
+        "foodId": "01.236",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.156",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 2,
+        "unit": "ts"
+      },
+      {
+        "foodId": "x.001",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.502",
+        "qty": 1,
+        "unit": "dl"
+      }
+    ],
+    "steps": [
+      "Visp egg, melk og kanel sammen i en dyp tallerken.",
+      "Vend brødskivene i eggeblandingen så de trekker godt.",
+      "Stek skivene gylne i smør i en panne, 2–3 minutter på hver side.",
+      "Legg på tallerkener og topp med skyr og blåbær."
+    ]
+  },
+  {
+    "id": "cottage-cheese-wrap-med-salsa",
+    "title": "Wrap med cottage cheese, egg og salsa",
+    "category": "frokost",
+    "mainProtein": "egg",
+    "minutes": 12,
+    "servings": 2,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "x.007",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "x.011",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 3,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.202",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.121",
+        "qty": 1,
+        "unit": "ss",
+        "note": "hakket"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Stek eggene som eggerøre i olivenolje, og ta dem av varmen mens de er myke.",
+      "Varm tortillaene i en tørr panne.",
+      "Smør cottage cheese utover tortillaene.",
+      "Fordel eggerøre og salsa på toppen, og dryss over koriander.",
+      "Brett sammen og server."
+    ]
+  },
+  {
+    "id": "croque-monsieur-light",
+    "title": "Croque monsieur light",
+    "category": "frokost",
+    "mainProtein": "svin",
+    "minutes": 20,
+    "servings": 2,
+    "tags": [
+      "ovn"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.342",
+        "qty": 4,
+        "unit": "skive"
+      },
+      {
+        "foodId": "03.103",
+        "qty": 6,
+        "unit": "skive"
+      },
+      {
+        "foodId": "01.262",
+        "qty": 80,
+        "unit": "g",
+        "note": "revet"
+      },
+      {
+        "foodId": "12.008",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "01.236",
+        "qty": 0.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 200 grader.",
+      "Smør sennep på to av brødskivene, og legg på skinke og halvparten av osten.",
+      "Legg på de to andre brødskivene og pensle med smeltet smør.",
+      "Hell melk over toppen og strø over resten av osten.",
+      "Stek i ovnen i 10–12 minutter til de er gylne og osten har smeltet."
+    ]
+  },
+  {
+    "id": "pitalomme-med-egg-og-feta",
+    "title": "Pitalomme med egg, feta og grønnsaker",
+    "category": "frokost",
+    "mainProtein": "egg",
+    "minutes": 15,
+    "servings": 2,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.188",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 4,
+        "unit": "stk"
+      },
+      {
+        "foodId": "01.188",
+        "qty": 80,
+        "unit": "g",
+        "note": "smuldret"
+      },
+      {
+        "foodId": "06.069",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.010",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Stek eggene som speilegg eller omelett i olivenolje.",
+      "Varm pitabrødene i brødristeren og skjær dem opp som lommer.",
+      "Bland tomat, agurk og feta i en liten bolle.",
+      "Fyll pitaene med grønnsaksblandingen og eggene, og server varmt."
+    ]
+  },
+  {
+    "id": "meksikansk-frokostwrap-svarte-bonner",
+    "title": "Meksikansk frokostwrap med svarte bønner",
+    "category": "frokost",
+    "mainProtein": "egg",
+    "minutes": 15,
+    "servings": 2,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "x.007",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.132",
+        "qty": 150,
+        "unit": "g",
+        "note": "avrent"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 3,
+        "unit": "stk"
+      },
+      {
+        "foodId": "01.027",
+        "qty": 40,
+        "unit": "g",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.202",
+        "qty": 45,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.672",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "foodId": "x.009",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Varm bønnene i en liten kjele med tacokrydder i 3–4 minutter.",
+      "Lag eggerøre i en panne og ha i litt salt.",
+      "Varm tortillaene og fordel bønner, egg og ost.",
+      "Topp med salsa og guacamole, og rull sammen."
+    ]
+  },
+  {
+    "id": "polarbrodrull-laks-kremost",
+    "title": "Polarbrødrull med røkt laks og kremost",
+    "category": "frokost",
+    "mainProtein": "laks",
+    "minutes": 10,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "uten koking"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.385",
+        "qty": 4,
+        "unit": "stk"
+      },
+      {
+        "foodId": "04.018",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.150",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.010",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "i staver"
+      },
+      {
+        "foodId": "06.120",
+        "qty": 1,
+        "unit": "ss",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.550",
+        "qty": 0.5,
+        "unit": "stk"
+      }
+    ],
+    "steps": [
+      "Rør kremosten glatt med dill og et klemt sitron.",
+      "Smør kremblandingen utover polarbrødene.",
+      "Legg på laks og agurkstaver.",
+      "Rull sammen stramt og skjær i skiver."
+    ]
+  },
+  {
+    "id": "rundstykke-roastbiff-remulade",
+    "title": "Rundstykke med roastbiff og remulade",
+    "category": "frokost",
+    "mainProtein": "storfe",
+    "minutes": 8,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "uten koking"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.064",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "03.354",
+        "qty": 8,
+        "unit": "skive"
+      },
+      {
+        "foodId": "08.013",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.076",
+        "qty": 6,
+        "unit": "skive"
+      },
+      {
+        "foodId": "06.138",
+        "qty": 20,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.054",
+        "qty": 4,
+        "unit": "stk",
+        "note": "i skiver"
+      }
+    ],
+    "steps": [
+      "Del rundstykkene i to og smør remulade på begge halvdeler.",
+      "Legg på salat og roastbiff.",
+      "Topp med sylteagurk og reddikskiver.",
+      "Sett sammen og server."
+    ]
+  },
+  {
+    "id": "shakshuka-pa-toast",
+    "title": "Shakshuka på toast",
+    "category": "frokost",
+    "mainProtein": "egg",
+    "minutes": 25,
+    "servings": 2,
+    "tags": [
+      "ovn"
+    ],
+    "ingredients": [
+      {
+        "foodId": "02.001",
+        "qty": 4,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.048",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.164",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "01.188",
+        "qty": 60,
+        "unit": "g",
+        "note": "smuldret"
+      },
+      {
+        "foodId": "05.342",
+        "qty": 4,
+        "unit": "skive"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Fres løk og paprika i olivenolje i 5 minutter.",
+      "Ha i hvitløk og paprikapulver, og fres i 1 minutt.",
+      "Hell i hakkede tomater og la det småkoke i 8 minutter.",
+      "Lag fire groper i sausen, knekk et egg i hver, og la det trekke under lokk i 6–8 minutter.",
+      "Strø over feta og server med ristet grovbrød."
+    ]
+  },
+  {
+    "id": "peanottsmortoast-banan-skyr",
+    "title": "Peanøttsmørtoast med banan og skyr",
+    "category": "frokost",
+    "mainProtein": "meieri",
+    "minutes": 5,
+    "servings": 1,
+    "tags": [
+      "rask",
+      "uten koking"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.342",
+        "qty": 2,
+        "unit": "skive"
+      },
+      {
+        "foodId": "06.559",
+        "qty": 30,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.525",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "x.001",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.156",
+        "qty": 1,
+        "unit": "klype"
+      }
+    ],
+    "steps": [
+      "Rist brødskivene.",
+      "Smør peanøttsmør tykt utover skivene.",
+      "Legg på bananskiver og dryss over kanel.",
+      "Server med skyr i en skål ved siden av."
+    ]
+  },
+  {
+    "id": "reke-og-avokadotoast",
+    "title": "Reke- og avokadotoast",
+    "category": "frokost",
+    "mainProtein": "skalldyr",
+    "minutes": 10,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "uten koking"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.342",
+        "qty": 4,
+        "unit": "skive"
+      },
+      {
+        "foodId": "04.387",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.524",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "08.022",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.550",
+        "qty": 0.5,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.120",
+        "qty": 1,
+        "unit": "ss",
+        "note": "hakket"
+      }
+    ],
+    "steps": [
+      "Rist brødskivene.",
+      "Mos avokadoen med litt sitronsaft og salt, og smør den på brødet.",
+      "Bland rekene med majones og dill.",
+      "Fordel rekene over avokadoen og server med sitronbåter."
+    ]
+  },
+  {
+    "id": "makrell-pa-knekkebrod-med-kremost",
+    "title": "Varmrøkt makrell på knekkebrød",
+    "category": "frokost",
+    "mainProtein": "hvitfisk",
+    "minutes": 8,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "uten koking"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.397",
+        "qty": 4,
+        "unit": "stk"
+      },
+      {
+        "foodId": "04.024",
+        "qty": 200,
+        "unit": "g",
+        "note": "i biter"
+      },
+      {
+        "foodId": "01.150",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 0.25,
+        "unit": "stk",
+        "note": "i tynne ringer"
+      },
+      {
+        "foodId": "06.550",
+        "qty": 0.5,
+        "unit": "stk"
+      }
+    ],
+    "steps": [
+      "Smør kremost på knekkebrødene.",
+      "Legg på biter av makrell.",
+      "Topp med løkringer og et klemt sitron.",
+      "Kvern over pepper og server."
+    ]
+  },
+  {
+    "id": "frokostburger-egg-bacon",
+    "title": "Frokostburger med egg og bacon",
+    "category": "frokost",
+    "mainProtein": "egg",
+    "minutes": 15,
+    "servings": 2,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.061",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 3,
+        "unit": "stk"
+      },
+      {
+        "foodId": "x.008",
+        "qty": 5,
+        "unit": "skive"
+      },
+      {
+        "foodId": "01.027",
+        "qty": 40,
+        "unit": "g",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.069",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Stek baconet sprøtt i en panne og sett det til side.",
+      "Stek eggene i smør, og snu dem om du liker dem faste.",
+      "Rist brødene lett i en tørr panne.",
+      "Legg på ost, egg, bacon og tomat, og sett sammen."
+    ]
+  },
+  {
+    "id": "tofuscramble-wrap-med-spinat",
+    "title": "Tofuscramble-wrap med spinat",
+    "category": "frokost",
+    "mainProtein": "tofu",
+    "minutes": 15,
+    "servings": 2,
+    "tags": [
+      "vegetar",
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.704",
+        "qty": 300,
+        "unit": "g",
+        "note": "smuldret"
+      },
+      {
+        "foodId": "x.007",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.064",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.153",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.048",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Stek paprika i olivenolje i 3 minutter.",
+      "Ha i tofuen og gurkemeie, og stek under omrøring i 5 minutter.",
+      "Tilsett spinat og soyasaus, og rør til spinaten faller sammen.",
+      "Varm tortillaene og fordel tofublandingen på dem.",
+      "Rull sammen og server."
+    ]
+  },
+  {
+    "id": "kalkunwrap-med-kremost-og-ruccola",
+    "title": "Kalkunwrap med kremost og ruccola",
+    "category": "frokost",
+    "mainProtein": "kalkun",
+    "minutes": 8,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "uten koking"
+    ],
+    "ingredients": [
+      {
+        "foodId": "x.007",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "03.323",
+        "qty": 9,
+        "unit": "skive"
+      },
+      {
+        "foodId": "01.271",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.219",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.100",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.048",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "i strimler"
+      }
+    ],
+    "steps": [
+      "Smør kremost utover tortillaene.",
+      "Dryss over revet ost og legg på kalkunpålegget.",
+      "Fordel ruccola og paprika over.",
+      "Rull stramt sammen og del i to."
+    ]
+  },
+  {
+    "id": "bruschetta-mozzarella-pesto",
+    "title": "Bruschetta med mozzarella og pesto",
+    "category": "frokost",
+    "mainProtein": "meieri",
+    "minutes": 15,
+    "servings": 2,
+    "tags": [
+      "ovn"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.342",
+        "qty": 4,
+        "unit": "skive"
+      },
+      {
+        "foodId": "01.066",
+        "qty": 125,
+        "unit": "g",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.144",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.069",
+        "qty": 2,
+        "unit": "stk",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.111",
+        "qty": 1,
+        "unit": "ss",
+        "note": "hakket"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 225 grader og rist brødskivene i 3 minutter.",
+      "Smør pesto på skivene og legg på tomat og mozzarella.",
+      "Stek i ovnen i 5–6 minutter til osten smelter.",
+      "Dryss over basilikum og kvern over pepper."
+    ]
+  },
+  {
+    "id": "lompewrap-eggerore-royt-laks",
+    "title": "Lompewrap med eggerøre og røkt laks",
+    "category": "frokost",
+    "mainProtein": "egg",
+    "minutes": 12,
+    "servings": 2,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.084",
+        "qty": 160,
+        "unit": "g"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 4,
+        "unit": "stk"
+      },
+      {
+        "foodId": "04.018",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.034",
+        "qty": 1,
+        "unit": "ss",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "01.086",
+        "qty": 2,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Lag eggerøre i smør på middels varme, og ta den av mens den er myk.",
+      "Varm lompene kort i en tørr panne.",
+      "Smør rømme på lompene og legg på eggerøre og laks.",
+      "Dryss over gressløk og rull sammen."
+    ]
+  },
+  {
+    "id": "gravlakstoast-med-egg-og-sennep",
+    "title": "Gravlakstoast med egg og sennepsdressing",
+    "category": "frokost",
+    "mainProtein": "laks",
+    "minutes": 15,
+    "servings": 2,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.342",
+        "qty": 4,
+        "unit": "skive"
+      },
+      {
+        "foodId": "04.255",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "12.008",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "01.086",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.120",
+        "qty": 1,
+        "unit": "ss",
+        "note": "hakket"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Kok eggene i 8 minutter, avkjøl dem i kaldt vann og skall dem.",
+      "Rør sammen sennep, rømme, honning og dill til en dressing.",
+      "Rist brødet og legg på gravlaks og eggeskiver.",
+      "Skje dressingen over og kvern over pepper."
+    ]
+  }
+]

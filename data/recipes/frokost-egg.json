@@ -1,0 +1,1434 @@
+[
+  {
+    "id": "omelett-spinat-feta",
+    "title": "Omelett med spinat og fetaost",
+    "category": "frokost",
+    "mainProtein": "egg",
+    "minutes": 15,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "vegetar"
+    ],
+    "ingredients": [
+      {
+        "foodId": "02.001",
+        "qty": 6,
+        "unit": "stk"
+      },
+      {
+        "foodId": "01.188",
+        "qty": 60,
+        "unit": "g",
+        "note": "smuldret"
+      },
+      {
+        "foodId": "06.211",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "klype"
+      },
+      {
+        "foodId": "12.111",
+        "qty": 1,
+        "unit": "klype"
+      }
+    ],
+    "steps": [
+      "Visp eggene med salt og pepper i en bolle.",
+      "Smelt smør i en stekepanne på middels varme og ha i spinaten til den faller sammen.",
+      "Hell eggemassen over og dra kantene inn mot midten med en slikkepott mens massen stivner.",
+      "Strø over fetaost, brett omeletten sammen og del den i to porsjoner."
+    ]
+  },
+  {
+    "id": "ostomelett-med-skinke",
+    "title": "Ostomelett med skinke og gressløk",
+    "category": "frokost",
+    "mainProtein": "egg",
+    "minutes": 12,
+    "servings": 2,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "02.001",
+        "qty": 6,
+        "unit": "stk"
+      },
+      {
+        "foodId": "03.103",
+        "qty": 60,
+        "unit": "g",
+        "note": "i strimler"
+      },
+      {
+        "foodId": "01.219",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.034",
+        "qty": 1,
+        "unit": "ss",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.111",
+        "qty": 1,
+        "unit": "klype"
+      }
+    ],
+    "steps": [
+      "Visp eggene med pepper.",
+      "Smelt smør i en stekepanne og hell i eggemassen.",
+      "Stek på middels varme til undersiden er satt, og fordel skinke og revet ost over.",
+      "Brett omeletten sammen, la osten smelte og dryss over gressløk før servering."
+    ]
+  },
+  {
+    "id": "soppomelett-med-timian",
+    "title": "Soppomelett med cottage cheese og timian",
+    "category": "frokost",
+    "mainProtein": "egg",
+    "minutes": 18,
+    "servings": 2,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "02.001",
+        "qty": 6,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.062",
+        "qty": 150,
+        "unit": "g",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "01.028",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.172",
+        "qty": 1,
+        "unit": "klype"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "klype"
+      },
+      {
+        "foodId": "12.111",
+        "qty": 1,
+        "unit": "klype"
+      }
+    ],
+    "steps": [
+      "Stek soppen i halvparten av smøret til den er gylden og væsken har kokt bort. Krydre med timian og salt.",
+      "Visp eggene med pepper og ha dem i en annen panne med resten av smøret.",
+      "Stek på middels varme til eggene nesten er stivnet.",
+      "Legg soppen og cottage cheese på halvparten, brett sammen og stek ett minutt til."
+    ]
+  },
+  {
+    "id": "fransk-omelett-med-urter",
+    "title": "Fransk omelett med urter og ost",
+    "category": "frokost",
+    "mainProtein": "egg",
+    "minutes": 10,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "vegetar"
+    ],
+    "ingredients": [
+      {
+        "foodId": "02.001",
+        "qty": 6,
+        "unit": "stk"
+      },
+      {
+        "foodId": "01.212",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.219",
+        "qty": 30,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.050",
+        "qty": 2,
+        "unit": "ss",
+        "note": "hakket"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "klype"
+      }
+    ],
+    "steps": [
+      "Visp eggene med salt og persille.",
+      "Smelt smør i en panne og hell i eggemassen.",
+      "Rør forsiktig i massen mens den setter seg, så omeletten blir myk og kremet.",
+      "Fordel kremost og revet ost på midten, rull sammen og del i to."
+    ]
+  },
+  {
+    "id": "spansk-tortilla-med-serrano",
+    "title": "Spansk tortilla med potet og serranoskinke",
+    "category": "frokost",
+    "mainProtein": "egg",
+    "minutes": 35,
+    "servings": 2,
+    "tags": [
+      "meal prep",
+      "uten gluten"
+    ],
+    "ingredients": [
+      {
+        "foodId": "02.001",
+        "qty": 6,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.004",
+        "qty": 200,
+        "unit": "g",
+        "note": "i tynne skiver"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i tynne skiver"
+      },
+      {
+        "foodId": "03.512",
+        "qty": 40,
+        "unit": "g",
+        "note": "i biter"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Stek potet og løk i olivenolje på middels varme i 15 minutter til de er møre.",
+      "Visp eggene med salt og bland inn potetblandingen og skinken.",
+      "Hell alt tilbake i pannen og stek på lav varme i 6 minutter.",
+      "Snu tortillaen ved hjelp av en tallerken og stek i 4 minutter til.",
+      "La den hvile litt og skjær i store biter."
+    ]
+  },
+  {
+    "id": "eggerore-med-rokt-laks",
+    "title": "Eggerøre med røkt laks og crème fraîche",
+    "category": "frokost",
+    "mainProtein": "laks",
+    "minutes": 12,
+    "servings": 2,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "02.001",
+        "qty": 6,
+        "unit": "stk"
+      },
+      {
+        "foodId": "04.018",
+        "qty": 100,
+        "unit": "g",
+        "note": "i strimler"
+      },
+      {
+        "foodId": "01.089",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.034",
+        "qty": 1,
+        "unit": "ss",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "05.342",
+        "qty": 2,
+        "unit": "skive"
+      },
+      {
+        "foodId": "12.111",
+        "qty": 1,
+        "unit": "klype"
+      }
+    ],
+    "steps": [
+      "Visp eggene med pepper.",
+      "Smelt smør på lav varme og rør eggene sakte til de akkurat begynner å stivne.",
+      "Ta pannen av varmen og rør inn crème fraîche.",
+      "Rist brødet, legg på eggerøren og topp med laks og gressløk."
+    ]
+  },
+  {
+    "id": "eggerore-med-cottage-cheese",
+    "title": "Kremet eggerøre med cottage cheese",
+    "category": "frokost",
+    "mainProtein": "egg",
+    "minutes": 10,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "uten koking"
+    ],
+    "ingredients": [
+      {
+        "foodId": "02.001",
+        "qty": 6,
+        "unit": "stk"
+      },
+      {
+        "foodId": "01.028",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.034",
+        "qty": 1,
+        "unit": "ss",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "05.148",
+        "qty": 4,
+        "unit": "stk"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "klype"
+      },
+      {
+        "foodId": "12.111",
+        "qty": 1,
+        "unit": "klype"
+      }
+    ],
+    "steps": [
+      "Visp eggene med salt og pepper.",
+      "Smelt smør i en panne på lav varme og ha i eggene.",
+      "Rør jevnt til eggene er nesten stivnet, og vend inn cottage cheese.",
+      "Server med gressløk og knekkebrød."
+    ]
+  },
+  {
+    "id": "eggerore-bacon-tomat",
+    "title": "Eggerøre med sprøtt bacon og tomat",
+    "category": "frokost",
+    "mainProtein": "egg",
+    "minutes": 15,
+    "servings": 2,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "02.001",
+        "qty": 6,
+        "unit": "stk"
+      },
+      {
+        "foodId": "x.008",
+        "qty": 4,
+        "unit": "skive"
+      },
+      {
+        "foodId": "06.752",
+        "qty": 100,
+        "unit": "g",
+        "note": "halvert"
+      },
+      {
+        "foodId": "05.342",
+        "qty": 2,
+        "unit": "skive"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "12.111",
+        "qty": 1,
+        "unit": "klype"
+      }
+    ],
+    "steps": [
+      "Stek baconet sprøtt i en tørr panne og legg det på kjøkkenpapir.",
+      "Tøm ut mesteparten av fettet og stek cherrytomatene i to minutter.",
+      "Visp eggene med pepper, hell dem i pannen og rør til de er kremete.",
+      "Rist brødet og server eggerøren med smuldret bacon."
+    ]
+  },
+  {
+    "id": "eggerore-med-reker-og-dill",
+    "title": "Eggerøre med reker og dill",
+    "category": "frokost",
+    "mainProtein": "egg",
+    "minutes": 12,
+    "servings": 2,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "02.001",
+        "qty": 6,
+        "unit": "stk"
+      },
+      {
+        "foodId": "04.387",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.120",
+        "qty": 1,
+        "unit": "ss",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.729",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "05.342",
+        "qty": 2,
+        "unit": "skive"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "klype"
+      }
+    ],
+    "steps": [
+      "Visp eggene med salt.",
+      "Smelt smør på lav varme og rør eggene til de er halvstivnet.",
+      "Vend inn rekene og la dem varmes i ett minutt.",
+      "Smak til med sitronsaft og dill, og server på ristet brød."
+    ]
+  },
+  {
+    "id": "frokostburrito-med-eggerore",
+    "title": "Frokostburrito med eggerøre og svarte bønner",
+    "category": "frokost",
+    "mainProtein": "egg",
+    "minutes": 15,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "02.001",
+        "qty": 6,
+        "unit": "stk"
+      },
+      {
+        "foodId": "x.007",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.132",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "01.219",
+        "qty": 40,
+        "unit": "g"
+      },
+      {
+        "foodId": "x.009",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.069",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Varm bønnene med tacokrydder i en liten kjele i 3 minutter.",
+      "Stek eggene som eggerøre i olivenolje.",
+      "Varm tortillaene kort i en tørr panne.",
+      "Fordel eggerøre, bønner, tomat og ost på tortillaene, rull sammen og del i to."
+    ]
+  },
+  {
+    "id": "eggemuffins-skinke-ost",
+    "title": "Eggemuffins med skinke og ost",
+    "category": "frokost",
+    "mainProtein": "egg",
+    "minutes": 25,
+    "servings": 2,
+    "tags": [
+      "meal prep",
+      "ovn"
+    ],
+    "ingredients": [
+      {
+        "foodId": "02.001",
+        "qty": 6,
+        "unit": "stk"
+      },
+      {
+        "foodId": "03.103",
+        "qty": 100,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "01.219",
+        "qty": 40,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.113",
+        "qty": 2,
+        "unit": "stk",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "klype"
+      },
+      {
+        "foodId": "12.111",
+        "qty": 1,
+        "unit": "klype"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 1,
+        "unit": "ts",
+        "note": "til å smøre former"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 190 grader og smør seks muffinsformer.",
+      "Visp eggene med salt og pepper.",
+      "Fordel skinke, vårløk og ost i formene og hell eggemasse over.",
+      "Stek i 15–18 minutter til muffinsene er faste og lett gylne."
+    ]
+  },
+  {
+    "id": "eggemuffins-spinat-feta",
+    "title": "Eggemuffins med spinat og feta",
+    "category": "frokost",
+    "mainProtein": "egg",
+    "minutes": 25,
+    "servings": 2,
+    "tags": [
+      "meal prep",
+      "ovn",
+      "vegetar"
+    ],
+    "ingredients": [
+      {
+        "foodId": "02.001",
+        "qty": 6,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.065",
+        "qty": 100,
+        "unit": "g",
+        "note": "tint og presset tørr"
+      },
+      {
+        "foodId": "01.188",
+        "qty": 80,
+        "unit": "g",
+        "note": "smuldret"
+      },
+      {
+        "foodId": "06.103",
+        "qty": 3,
+        "unit": "stk",
+        "note": "hakket"
+      },
+      {
+        "foodId": "12.111",
+        "qty": 1,
+        "unit": "klype"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 1,
+        "unit": "ts",
+        "note": "til å smøre former"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 190 grader og smør seks muffinsformer.",
+      "Visp eggene med pepper.",
+      "Bland inn spinat, feta og soltørkede tomater.",
+      "Fordel i formene og stek i 18 minutter til de er stivnet."
+    ]
+  },
+  {
+    "id": "eggemuffins-bacon-purre",
+    "title": "Eggemuffins med bacon og purre",
+    "category": "frokost",
+    "mainProtein": "egg",
+    "minutes": 30,
+    "servings": 2,
+    "tags": [
+      "meal prep",
+      "ovn"
+    ],
+    "ingredients": [
+      {
+        "foodId": "02.001",
+        "qty": 6,
+        "unit": "stk"
+      },
+      {
+        "foodId": "x.008",
+        "qty": 4,
+        "unit": "skive",
+        "note": "stekt og smuldret"
+      },
+      {
+        "foodId": "06.284",
+        "qty": 100,
+        "unit": "g",
+        "note": "i tynne ringer"
+      },
+      {
+        "foodId": "01.219",
+        "qty": 40,
+        "unit": "g"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.111",
+        "qty": 1,
+        "unit": "klype"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 190 grader.",
+      "Fres purren i smør i 4 minutter til den er myk.",
+      "Visp eggene med pepper og bland inn purre, bacon og ost.",
+      "Fordel i smurte muffinsformer og stek i 16–18 minutter."
+    ]
+  },
+  {
+    "id": "eggemuffins-kalkun-kvarg",
+    "title": "Eggemuffins med kalkun og kvarg",
+    "category": "frokost",
+    "mainProtein": "egg",
+    "minutes": 25,
+    "servings": 2,
+    "tags": [
+      "meal prep",
+      "ovn"
+    ],
+    "ingredients": [
+      {
+        "foodId": "02.001",
+        "qty": 6,
+        "unit": "stk"
+      },
+      {
+        "foodId": "03.323",
+        "qty": 100,
+        "unit": "g",
+        "note": "i strimler"
+      },
+      {
+        "foodId": "01.036",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.034",
+        "qty": 2,
+        "unit": "ss",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.048",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "i små terninger"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "klype"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 1,
+        "unit": "ts",
+        "note": "til å smøre former"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 180 grader og smør seks muffinsformer.",
+      "Visp egg, kvarg og salt til en jevn masse.",
+      "Bland inn kalkunpålegg, paprika og gressløk.",
+      "Fordel i formene og stek i 18–20 minutter."
+    ]
+  },
+  {
+    "id": "klassisk-shakshuka",
+    "title": "Klassisk shakshuka med feta",
+    "category": "frokost",
+    "mainProtein": "egg",
+    "minutes": 30,
+    "servings": 2,
+    "tags": [
+      "vegetar",
+      "one-pot"
+    ],
+    "ingredients": [
+      {
+        "foodId": "02.001",
+        "qty": 6,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 1,
+        "unit": "boks"
+      },
+      {
+        "foodId": "06.048",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 3,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.266",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.164",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "01.188",
+        "qty": 50,
+        "unit": "g",
+        "note": "smuldret"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Fres løk og paprika i olivenolje i 5 minutter.",
+      "Tilsett hvitløk, spisskummen og paprikapulver, og la det steke i ett minutt.",
+      "Hell i hakkede tomater og la sausen småkoke i 10 minutter.",
+      "Lag seks groper og slå eggene ut i dem.",
+      "Legg på lokk og la eggene stivne i 6–8 minutter, og strø over feta."
+    ]
+  },
+  {
+    "id": "shakshuka-med-kikerter",
+    "title": "Shakshuka med kikerter og feta",
+    "category": "frokost",
+    "mainProtein": "egg",
+    "minutes": 30,
+    "servings": 2,
+    "tags": [
+      "vegetar",
+      "one-pot"
+    ],
+    "ingredients": [
+      {
+        "foodId": "02.001",
+        "qty": 6,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.128",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 1,
+        "unit": "boks"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.080",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "01.188",
+        "qty": 60,
+        "unit": "g",
+        "note": "smuldret"
+      },
+      {
+        "foodId": "06.050",
+        "qty": 1,
+        "unit": "ss",
+        "note": "hakket"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Fres løk og hvitløk i olivenolje til de er myke.",
+      "Rør inn tomatpuré, hakkede tomater og kikerter og la det småkoke i 10 minutter.",
+      "Lag groper og slå eggene i.",
+      "Dekk til og kok i 7 minutter til hviten er stivnet.",
+      "Strø over feta og persille."
+    ]
+  },
+  {
+    "id": "gronn-shakshuka",
+    "title": "Grønn shakshuka med spinat og grønnkål",
+    "category": "frokost",
+    "mainProtein": "egg",
+    "minutes": 25,
+    "servings": 2,
+    "tags": [
+      "vegetar",
+      "one-pot"
+    ],
+    "ingredients": [
+      {
+        "foodId": "02.001",
+        "qty": 6,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.064",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.035",
+        "qty": 100,
+        "unit": "g",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "01.188",
+        "qty": 60,
+        "unit": "g",
+        "note": "smuldret"
+      },
+      {
+        "foodId": "06.034",
+        "qty": 1,
+        "unit": "ss",
+        "note": "hakket"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Fres løk og hvitløk i olivenolje i 4 minutter.",
+      "Tilsett grønnkål og spinat og la det falle sammen i 5 minutter.",
+      "Lag groper i grønnsakene og slå eggene i.",
+      "Dekk til og stek i 6 minutter, og topp med feta og gressløk."
+    ]
+  },
+  {
+    "id": "shakshuka-med-chorizo",
+    "title": "Shakshuka med chorizo og chili",
+    "category": "frokost",
+    "mainProtein": "egg",
+    "minutes": 30,
+    "servings": 2,
+    "tags": [
+      "one-pot"
+    ],
+    "ingredients": [
+      {
+        "foodId": "02.001",
+        "qty": 6,
+        "unit": "stk"
+      },
+      {
+        "foodId": "03.363",
+        "qty": 80,
+        "unit": "g",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 1,
+        "unit": "boks"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.088",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.152",
+        "qty": 0.5,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.050",
+        "qty": 1,
+        "unit": "ss",
+        "note": "hakket"
+      }
+    ],
+    "steps": [
+      "Stek chorizoen i en bred panne til den slipper fett.",
+      "Fres løk og paprika i fettet i 5 minutter og rør inn chilipulver.",
+      "Hell i hakkede tomater og la det småkoke i 10 minutter.",
+      "Lag groper, slå i eggene og la dem stivne under lokk i 7 minutter.",
+      "Strø over persille."
+    ]
+  },
+  {
+    "id": "shakshuka-hvite-bonner-parmesan",
+    "title": "Shakshuka med hvite bønner og parmesan",
+    "category": "frokost",
+    "mainProtein": "egg",
+    "minutes": 30,
+    "servings": 2,
+    "tags": [
+      "one-pot"
+    ],
+    "ingredients": [
+      {
+        "foodId": "02.001",
+        "qty": 6,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.134",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 1,
+        "unit": "boks"
+      },
+      {
+        "foodId": "06.269",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "01.200",
+        "qty": 20,
+        "unit": "g",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.111",
+        "qty": 1,
+        "unit": "ss",
+        "note": "revet"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Varm olivenolje og fres hvitløk i ett minutt.",
+      "Tilsett hakkede tomater, rød pesto og bønner og la det småkoke i 8 minutter.",
+      "Lag groper og slå eggene i.",
+      "Stek under lokk i 6–7 minutter.",
+      "Server med parmesan og basilikum."
+    ]
+  },
+  {
+    "id": "indisk-eggerore-bhurji",
+    "title": "Indisk eggerøre med yoghurt og pita",
+    "category": "frokost",
+    "mainProtein": "egg",
+    "minutes": 20,
+    "servings": 2,
+    "tags": [
+      "krydret"
+    ],
+    "ingredients": [
+      {
+        "foodId": "02.001",
+        "qty": 6,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.069",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.146",
+        "qty": 1,
+        "unit": "stk",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.153",
+        "qty": 0.5,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.158",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "01.334",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.121",
+        "qty": 1,
+        "unit": "ss",
+        "note": "hakket"
+      },
+      {
+        "foodId": "05.188",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Fres løk og grønn chili i olivenolje til løken er myk.",
+      "Tilsett gurkemeie, karri og tomat og la det koke i 3 minutter.",
+      "Hell i sammenvispede egg og rør til de er stivnet.",
+      "Strø over koriander og server med pitabrød og yoghurt."
+    ]
+  },
+  {
+    "id": "frittata-squash-mozzarella",
+    "title": "Frittata med squash og mozzarella",
+    "category": "frokost",
+    "mainProtein": "egg",
+    "minutes": 25,
+    "servings": 2,
+    "tags": [
+      "ovn",
+      "vegetar"
+    ],
+    "ingredients": [
+      {
+        "foodId": "02.001",
+        "qty": 6,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.085",
+        "qty": 200,
+        "unit": "g",
+        "note": "i tynne skiver"
+      },
+      {
+        "foodId": "01.138",
+        "qty": 80,
+        "unit": "g",
+        "note": "i biter"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "i tynne skiver"
+      },
+      {
+        "foodId": "06.111",
+        "qty": 1,
+        "unit": "ss",
+        "note": "revet"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "klype"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 200 grader.",
+      "Stek squash og løk i olivenolje i en ovnsfast panne i 5 minutter.",
+      "Visp eggene med salt og hell dem over grønnsakene.",
+      "Legg mozzarella på toppen og stek i ovnen i 12 minutter.",
+      "Dryss over basilikum."
+    ]
+  },
+  {
+    "id": "ovnsomelett-sotpotet-polse",
+    "title": "Ovnsomelett med søtpotet og kyllingpølse",
+    "category": "frokost",
+    "mainProtein": "egg",
+    "minutes": 35,
+    "servings": 2,
+    "tags": [
+      "ovn",
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "02.001",
+        "qty": 6,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.136",
+        "qty": 200,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "03.356",
+        "qty": 120,
+        "unit": "g",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.088",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "klype"
+      },
+      {
+        "foodId": "12.111",
+        "qty": 1,
+        "unit": "klype"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 200 grader og stek søtpotetterninger med olivenolje i 15 minutter.",
+      "Bland inn pølse og paprika.",
+      "Visp eggene med salt og pepper og hell over.",
+      "Stek i 12–15 minutter til eggene er stivnet."
+    ]
+  },
+  {
+    "id": "egg-i-hull-med-serrano",
+    "title": "Egg i hull med serranoskinke",
+    "category": "frokost",
+    "mainProtein": "egg",
+    "minutes": 15,
+    "servings": 2,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "02.001",
+        "qty": 4,
+        "unit": "stk"
+      },
+      {
+        "foodId": "05.342",
+        "qty": 4,
+        "unit": "skive"
+      },
+      {
+        "foodId": "03.512",
+        "qty": 40,
+        "unit": "g"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.100",
+        "qty": 20,
+        "unit": "g"
+      },
+      {
+        "foodId": "12.111",
+        "qty": 1,
+        "unit": "klype"
+      }
+    ],
+    "steps": [
+      "Stikk et hull midt i hver brødskive med et glass.",
+      "Smelt smør i en panne og stek brødskivene på middels varme.",
+      "Slå et egg i hvert hull og stek til hviten er stivnet, og snu om du vil ha dem gjennomstekt.",
+      "Server med serranoskinke, ruccola og pepper."
+    ]
+  },
+  {
+    "id": "eggewrap-med-tunfisk",
+    "title": "Eggewrap med tunfisk og kremost",
+    "category": "frokost",
+    "mainProtein": "egg",
+    "minutes": 15,
+    "servings": 2,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "02.001",
+        "qty": 4,
+        "unit": "stk"
+      },
+      {
+        "foodId": "05.381",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "foodId": "04.108",
+        "qty": 100,
+        "unit": "g",
+        "note": "avrent"
+      },
+      {
+        "foodId": "01.271",
+        "qty": 40,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.058",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Visp eggene og stek to tynne eggeplater i olivenolje.",
+      "Smør kremost på tortillalefsene og legg eggeplatene på toppen.",
+      "Fordel tunfisk og salatblanding.",
+      "Rull stramt sammen og skjær hver i to."
+    ]
+  },
+  {
+    "id": "asiatisk-eggerore-med-tofu",
+    "title": "Asiatisk eggerøre med tofu og vårløk",
+    "category": "frokost",
+    "mainProtein": "egg",
+    "minutes": 15,
+    "servings": 2,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "02.001",
+        "qty": 5,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.704",
+        "qty": 200,
+        "unit": "g",
+        "note": "smuldret"
+      },
+      {
+        "foodId": "06.113",
+        "qty": 2,
+        "unit": "stk",
+        "note": "i ringer"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.105",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "x.006",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Varm rapsolje i en panne og stek tofuen i 4 minutter til den får farge.",
+      "Visp eggene med soyasaus og hell dem over tofuen.",
+      "Rør til eggene er stivnet.",
+      "Drypp over sesamolje og sriracha og strø over vårløk."
+    ]
+  }
+]
