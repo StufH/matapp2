@@ -1,0 +1,1473 @@
+[
+  {
+    "id": "proteinpasta-kyllingpesto-cherrytomat",
+    "title": "Kyllingpasta med grønn pesto og cherrytomater",
+    "category": "middag",
+    "mainProtein": "kylling",
+    "minutes": 25,
+    "servings": 3,
+    "tags": [
+      "rask",
+      "proteinrik"
+    ],
+    "ingredients": [
+      {
+        "foodId": "x.003",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "03.205",
+        "qty": 450,
+        "unit": "g",
+        "note": "i strimler"
+      },
+      {
+        "foodId": "06.144",
+        "qty": 4,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.752",
+        "qty": 250,
+        "unit": "g",
+        "note": "halverte"
+      },
+      {
+        "foodId": "01.200",
+        "qty": 40,
+        "unit": "g",
+        "note": "revet"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Kok pastaen al dente etter anvisningen på pakken, og spar en kopp kokevann før du heller av.",
+      "Stek kyllingstrimlene i olivenolje i 6–8 minutter til de er gjennomstekte.",
+      "Tilsett cherrytomatene og stek i 2 minutter.",
+      "Bland pasta, pesto og litt kokevann med kyllingen, og strø over parmesan."
+    ]
+  },
+  {
+    "id": "kremet-kalkunpasta-med-spinat-og-ricotta",
+    "title": "Kremet kalkunpasta med spinat og ricotta",
+    "category": "middag",
+    "mainProtein": "kalkun",
+    "minutes": 25,
+    "servings": 3,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "x.003",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "03.239",
+        "qty": 450,
+        "unit": "g",
+        "note": "grovhakket"
+      },
+      {
+        "foodId": "06.211",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.266",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 3,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "01.200",
+        "qty": 30,
+        "unit": "g"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Kok pastaen al dente etter anvisningen på pakken, og spar en kopp kokevann før du heller av.",
+      "Brun kalkunkjøttet i olivenolje med hvitløk i 6 minutter.",
+      "Rør inn ricotta, spinat og litt kokevann, og la det koke sammen i 2 minutter.",
+      "Vend pastaen i sausen og topp med parmesan."
+    ]
+  },
+  {
+    "id": "storfegryte-penne-med-tomat-og-linser",
+    "title": "Penne med storfe, røde linser og tomatsaus",
+    "category": "middag",
+    "mainProtein": "storfe",
+    "minutes": 35,
+    "servings": 4,
+    "tags": [
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.332",
+        "qty": 320,
+        "unit": "g"
+      },
+      {
+        "foodId": "03.397",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.184",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 800,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 3,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.080",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.151",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Stek løk og kjøttdeig i olivenolje til kjøttet er brunt.",
+      "Tilsett hvitløk, tomatpuré, basilikum, hakkede tomater og linser, og la det småkoke i 20 minutter.",
+      "Kok pastaen al dente etter anvisningen på pakken, og spar en kopp kokevann før du heller av.",
+      "Bland pasta og saus og server."
+    ]
+  },
+  {
+    "id": "laksepasta-med-erter-og-dill-skyr",
+    "title": "Lakseskiver i sitronpasta med erter og skyr",
+    "category": "middag",
+    "mainProtein": "laks",
+    "minutes": 25,
+    "servings": 3,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.332",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "04.220",
+        "qty": 450,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.027",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "x.001",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.550",
+        "qty": 1,
+        "unit": "stk",
+        "note": "skall og saft"
+      },
+      {
+        "foodId": "06.113",
+        "qty": 2,
+        "unit": "stk",
+        "note": "i ringer"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Kok pastaen al dente etter anvisningen på pakken, og spar en kopp kokevann før du heller av. Ha i erter de siste 2 minuttene.",
+      "Stek lakseterningene i olivenolje i 4 minutter og smak til med salt.",
+      "Rør skyr, sitronskall og sitronsaft sammen.",
+      "Vend alt sammen med pastaen og strø over vårløk."
+    ]
+  },
+  {
+    "id": "skampi-og-rekepasta-med-tomat-og-feta",
+    "title": "Rekepasta med tomat og fetaost",
+    "category": "middag",
+    "mainProtein": "skalldyr",
+    "minutes": 25,
+    "servings": 3,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "x.003",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "04.340",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.752",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.188",
+        "qty": 100,
+        "unit": "g",
+        "note": "smuldret"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 3,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.111",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Kok pastaen al dente etter anvisningen på pakken, og spar en kopp kokevann før du heller av.",
+      "Stek hvitløk og tomater i olivenolje til tomatene faller sammen.",
+      "Tilsett kongerekene og stek til de er rosa.",
+      "Bland pasta, sausen og basilikum, og dryss over fetaost."
+    ]
+  },
+  {
+    "id": "tunfisk-pasta-bake-med-mozzarella",
+    "title": "Ovnsbakt pasta med tunfisk og mozzarella",
+    "category": "middag",
+    "mainProtein": "hvitfisk",
+    "minutes": 40,
+    "servings": 4,
+    "tags": [
+      "ovn"
+    ],
+    "ingredients": [
+      {
+        "foodId": "x.003",
+        "qty": 320,
+        "unit": "g"
+      },
+      {
+        "foodId": "04.108",
+        "qty": 370,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.138",
+        "qty": 200,
+        "unit": "g",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd"
+      },
+      {
+        "foodId": "06.111",
+        "qty": 0.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 200 grader.",
+      "Kok pastaen al dente etter anvisningen på pakken, og spar en kopp kokevann før du heller av.",
+      "Fres løk og hvitløk i olivenolje, tilsett tomater og la det småkoke i 5 minutter.",
+      "Bland pasta, tunfisk og saus i en ildfast form, og dekk med mozzarella.",
+      "Stek i ovnen i 15 minutter til osten er gyllen."
+    ]
+  },
+  {
+    "id": "lammepasta-med-aubergine-og-mynte-yoghurt",
+    "title": "Lammepasta med aubergine og tomat",
+    "category": "middag",
+    "mainProtein": "lam",
+    "minutes": 35,
+    "servings": 3,
+    "tags": [
+      "langkok"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.332",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "03.479",
+        "qty": 450,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.015",
+        "qty": 300,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 3,
+        "unit": "fedd"
+      },
+      {
+        "foodId": "x.001",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.050",
+        "qty": 1,
+        "unit": "dl",
+        "note": "hakket"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Stek aubergineterningene i olivenolje til de er myke, og ta dem opp.",
+      "Brun lammekjøttdeigen med hvitløk.",
+      "Ha i tomater og aubergine og la det småkoke i 15 minutter.",
+      "Kok pastaen al dente etter anvisningen på pakken, og spar en kopp kokevann før du heller av.",
+      "Server pastaen med sausen, en klatt skyr og persille."
+    ]
+  },
+  {
+    "id": "svinefilet-pasta-med-spinat-og-gorgonzola",
+    "title": "Svinefiletpasta med spinat og parmesansaus",
+    "category": "middag",
+    "mainProtein": "svin",
+    "minutes": 30,
+    "servings": 3,
+    "tags": [],
+    "ingredients": [
+      {
+        "foodId": "05.016",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "03.209",
+        "qty": 450,
+        "unit": "g",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.064",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.150",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.200",
+        "qty": 40,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.111",
+        "qty": 0.5,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Kok pastaen al dente etter anvisningen på pakken, og spar en kopp kokevann før du heller av.",
+      "Stek svinefiletskivene i olivenolje i 2–3 minutter på hver side.",
+      "Rør kremost, parmesan, hvitløk og kokevann til en saus, og ha i spinat.",
+      "Vend pasta og kjøtt i sausen og krydre med pepper."
+    ]
+  },
+  {
+    "id": "chili-kyllingpasta-med-bonner",
+    "title": "Krydret kyllingpasta med svarte bønner og mais",
+    "category": "middag",
+    "mainProtein": "kylling",
+    "minutes": 30,
+    "servings": 4,
+    "tags": [
+      "meksikansk"
+    ],
+    "ingredients": [
+      {
+        "foodId": "x.003",
+        "qty": 360,
+        "unit": "g"
+      },
+      {
+        "foodId": "03.366",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.132",
+        "qty": 360,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.745",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.152",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.164",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Fres løk og kyllingdeig i olivenolje i 6 minutter.",
+      "Rør inn krydder, tomater, bønner og mais, og la det småkoke i 10 minutter.",
+      "Kok pastaen al dente etter anvisningen på pakken, og spar en kopp kokevann før du heller av.",
+      "Bland pasta og saus og server."
+    ]
+  },
+  {
+    "id": "ricottapasta-med-roastbiff-og-ruccola",
+    "title": "Ricottapasta med roastbiff og ruccola",
+    "category": "middag",
+    "mainProtein": "storfe",
+    "minutes": 20,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "uten koking"
+    ],
+    "ingredients": [
+      {
+        "foodId": "x.003",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "03.354",
+        "qty": 200,
+        "unit": "g",
+        "note": "i strimler"
+      },
+      {
+        "foodId": "01.266",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.100",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.550",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "saft"
+      },
+      {
+        "foodId": "01.200",
+        "qty": 20,
+        "unit": "g"
+      },
+      {
+        "foodId": "12.111",
+        "qty": 1,
+        "unit": "klype"
+      }
+    ],
+    "steps": [
+      "Kok pastaen al dente etter anvisningen på pakken, og spar en kopp kokevann før du heller av.",
+      "Rør ricotta, sitronsaft og parmesan til en kremet saus med litt kokevann.",
+      "Vend pastaen i sausen.",
+      "Topp med roastbiff, ruccola og sort pepper."
+    ]
+  },
+  {
+    "id": "torskepasta-med-hvitlok-og-sitron",
+    "title": "Torskepasta med tomat og kapers",
+    "category": "middag",
+    "mainProtein": "hvitfisk",
+    "minutes": 30,
+    "servings": 3,
+    "tags": [],
+    "ingredients": [
+      {
+        "foodId": "x.003",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "04.038",
+        "qty": 500,
+        "unit": "g",
+        "note": "i biter"
+      },
+      {
+        "foodId": "06.752",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.129",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 3,
+        "unit": "fedd"
+      },
+      {
+        "foodId": "06.550",
+        "qty": 1,
+        "unit": "stk",
+        "note": "saft"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.050",
+        "qty": 0.5,
+        "unit": "dl",
+        "note": "hakket"
+      }
+    ],
+    "steps": [
+      "Kok pastaen al dente etter anvisningen på pakken, og spar en kopp kokevann før du heller av.",
+      "Stek hvitløk og cherrytomater i olivenolje i 4 minutter.",
+      "Legg i torskebitene og kapers, og la dem trekke under lokk i 5 minutter.",
+      "Vend pastaen forsiktig i fisken og finish med sitronsaft og persille."
+    ]
+  },
+  {
+    "id": "tofupasta-med-soya-og-brokkoli",
+    "title": "Nudelpasta med røkt tofu og brokkoli",
+    "category": "middag",
+    "mainProtein": "tofu",
+    "minutes": 20,
+    "servings": 2,
+    "tags": [
+      "vegetar",
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.330",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.866",
+        "qty": 300,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.018",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.105",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd"
+      },
+      {
+        "foodId": "06.558",
+        "qty": 30,
+        "unit": "g",
+        "note": "hakket"
+      }
+    ],
+    "steps": [
+      "Kok eggnudlene etter anvisningen, og ha i brokkoli de siste 2 minuttene.",
+      "Stek tofuterningene sprøtt i sesamolje med hvitløk.",
+      "Vend nudler, brokkoli og tofu med soyasaus.",
+      "Dryss over peanøtter."
+    ]
+  },
+  {
+    "id": "linsebolognese-med-proteinpasta",
+    "title": "Linsebolognese med vegetarisk deig og proteinpasta",
+    "category": "middag",
+    "mainProtein": "belgvekster",
+    "minutes": 35,
+    "servings": 4,
+    "tags": [
+      "vegetar",
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "x.003",
+        "qty": 360,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.837",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.184",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 800,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.036",
+        "qty": 1,
+        "unit": "stk",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.080",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 3,
+        "unit": "fedd"
+      },
+      {
+        "foodId": "01.200",
+        "qty": 40,
+        "unit": "g"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Fres løk, gulrot og hvitløk i olivenolje.",
+      "Tilsett vegetarisk deig, linser, tomatpuré og tomater og la det småkoke i 20 minutter.",
+      "Kok pastaen al dente etter anvisningen på pakken, og spar en kopp kokevann før du heller av.",
+      "Server sausen over pastaen med parmesan."
+    ]
+  },
+  {
+    "id": "chorizopasta-med-hvite-bonner",
+    "title": "Chorizopasta med hvite bønner og spinat",
+    "category": "middag",
+    "mainProtein": "svin",
+    "minutes": 25,
+    "servings": 3,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.016",
+        "qty": 280,
+        "unit": "g"
+      },
+      {
+        "foodId": "03.363",
+        "qty": 180,
+        "unit": "g",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.134",
+        "qty": 340,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.064",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd"
+      },
+      {
+        "foodId": "06.164",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Stek chorizoen til den slipper fett.",
+      "Ha i hvitløk, paprikapulver, tomater og bønner, og la det koke i 8 minutter.",
+      "Kok pastaen al dente etter anvisningen på pakken, og spar en kopp kokevann før du heller av.",
+      "Rør inn spinat og vend pastaen i sausen."
+    ]
+  },
+  {
+    "id": "kalkunkjottboller-med-spaghetti-og-tomat",
+    "title": "Kalkunkjøttboller med fullkornsspaghetti",
+    "category": "middag",
+    "mainProtein": "kalkun",
+    "minutes": 40,
+    "servings": 4,
+    "tags": [
+      "ovn"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.332",
+        "qty": 360,
+        "unit": "g"
+      },
+      {
+        "foodId": "03.239",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 800,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 3,
+        "unit": "fedd"
+      },
+      {
+        "foodId": "06.151",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "01.200",
+        "qty": 40,
+        "unit": "g"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 200 grader. Bland kalkun, egg, løk og parmesan, og form boller.",
+      "Stek bollene i ovnen i 15 minutter.",
+      "Kok tomater, hvitløk og basilikum til saus i 10 minutter.",
+      "Kok pastaen al dente etter anvisningen på pakken, og spar en kopp kokevann før du heller av.",
+      "Legg bollene i sausen og server over pastaen."
+    ]
+  },
+  {
+    "id": "pasta-med-kyllinglar-og-kremost-sopp",
+    "title": "Pasta med kylling og østerssopp i kremost",
+    "category": "middag",
+    "mainProtein": "kylling",
+    "minutes": 30,
+    "servings": 3,
+    "tags": [],
+    "ingredients": [
+      {
+        "foodId": "05.016",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "03.205",
+        "qty": 450,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.126",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.212",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Kok pastaen al dente etter anvisningen på pakken, og spar en kopp kokevann før du heller av.",
+      "Stek kyllingen i olivenolje til den er gyllen og gjennomstekt.",
+      "Tilsett sopp og hvitløk og stek i 4 minutter.",
+      "Rør inn kremost og kokevann, og vend pastaen i sausen."
+    ]
+  },
+  {
+    "id": "ansjos-og-tunfisk-pasta-puttanesca",
+    "title": "Puttanescapasta med ansjos og tunfisk",
+    "category": "middag",
+    "mainProtein": "hvitfisk",
+    "minutes": 25,
+    "servings": 3,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "x.003",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "04.107",
+        "qty": 185,
+        "unit": "g"
+      },
+      {
+        "foodId": "04.075",
+        "qty": 30,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.611",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.129",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 3,
+        "unit": "fedd"
+      },
+      {
+        "foodId": "06.115",
+        "qty": 1,
+        "unit": "stk",
+        "note": "hakket"
+      }
+    ],
+    "steps": [
+      "Smelt ansjos med hvitløk og chili i en panne.",
+      "Tilsett tomater, oliven og kapers og la det småkoke i 8 minutter.",
+      "Kok pastaen al dente etter anvisningen på pakken, og spar en kopp kokevann før du heller av.",
+      "Rør inn tunfisken og vend pastaen i sausen."
+    ]
+  },
+  {
+    "id": "pasta-med-kyllingpolse-og-paprika",
+    "title": "Pasta med kyllingpølse og paprika",
+    "category": "middag",
+    "mainProtein": "kylling",
+    "minutes": 25,
+    "servings": 3,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "x.003",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "03.356",
+        "qty": 360,
+        "unit": "g",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.048",
+        "qty": 246,
+        "unit": "g",
+        "note": "i strimler"
+      },
+      {
+        "foodId": "06.088",
+        "qty": 123,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.080",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "01.200",
+        "qty": 30,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Stek pølse, paprika og løk i olivenolje til de får farge.",
+      "Rør inn tomatpuré og tomater og la det småkoke i 8 minutter.",
+      "Kok pastaen al dente etter anvisningen på pakken, og spar en kopp kokevann før du heller av.",
+      "Vend pasta og saus og dryss over parmesan."
+    ]
+  },
+  {
+    "id": "ovnsbakt-laks-med-pestopasta",
+    "title": "Pestopasta med ovnsbakt laks",
+    "category": "middag",
+    "mainProtein": "laks",
+    "minutes": 30,
+    "servings": 3,
+    "tags": [
+      "ovn"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.332",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "04.220",
+        "qty": 450,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.144",
+        "qty": 4,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.752",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.150",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 200 grader. Legg laks og cherrytomater på en plate med olje og salt.",
+      "Stek i 12–15 minutter.",
+      "Kok pastaen al dente etter anvisningen på pakken, og spar en kopp kokevann før du heller av.",
+      "Rør pesto og kremost med kokevann, vend pastaen i og topp med laksen."
+    ]
+  },
+  {
+    "id": "asiatisk-svinepasta-med-hoisinlignende-soya",
+    "title": "Asiatisk svinepasta med sukkererter og chili",
+    "category": "middag",
+    "mainProtein": "svin",
+    "minutes": 25,
+    "servings": 3,
+    "tags": [
+      "rask",
+      "wok"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.330",
+        "qty": 240,
+        "unit": "g"
+      },
+      {
+        "foodId": "03.348",
+        "qty": 450,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.031",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "10.177",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 3,
+        "unit": "fedd"
+      },
+      {
+        "foodId": "06.115",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "08.105",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Kok eggnudlene og ta dem av.",
+      "Stek svinekjøttdeigen i sesamolje til den er gyllen, med hvitløk og chili.",
+      "Tilsett sukkererter og stek i 2 minutter.",
+      "Hell over soya og sweet chili, og vend nudlene i."
+    ]
+  },
+  {
+    "id": "lammefilet-pasta-med-feta-og-oliven",
+    "title": "Lammefiletpasta med feta og oliven",
+    "category": "middag",
+    "mainProtein": "lam",
+    "minutes": 30,
+    "servings": 3,
+    "tags": [],
+    "ingredients": [
+      {
+        "foodId": "05.016",
+        "qty": 280,
+        "unit": "g"
+      },
+      {
+        "foodId": "03.212",
+        "qty": 420,
+        "unit": "g",
+        "note": "i strimler"
+      },
+      {
+        "foodId": "01.188",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.556",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.752",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Kok pastaen al dente etter anvisningen på pakken, og spar en kopp kokevann før du heller av.",
+      "Stek lammestrimlene raskt i olivenolje med hvitløk.",
+      "Tilsett tomater og oliven og stek i 3 minutter.",
+      "Vend pastaen i og strø over fetaost."
+    ]
+  },
+  {
+    "id": "egg-og-skinke-pasta-med-cottage-cheese",
+    "title": "Cottage cheese-pasta med skinke og erter",
+    "category": "middag",
+    "mainProtein": "meieri",
+    "minutes": 20,
+    "servings": 3,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "x.003",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.028",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "03.103",
+        "qty": 200,
+        "unit": "g",
+        "note": "i strimler"
+      },
+      {
+        "foodId": "06.027",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.200",
+        "qty": 40,
+        "unit": "g"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "12.111",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Kok pastaen al dente etter anvisningen på pakken, og spar en kopp kokevann før du heller av. Ha i erter de siste 2 minuttene.",
+      "Visp egg, cottage cheese og parmesan sammen.",
+      "Stek skinken kort.",
+      "Bland alt med den varme pastaen utenfor varmen, så sausen blir kremet."
+    ]
+  },
+  {
+    "id": "kikert-og-fetapasta-med-sitron",
+    "title": "Kikertpasta med feta, spinat og sitron",
+    "category": "middag",
+    "mainProtein": "belgvekster",
+    "minutes": 25,
+    "servings": 3,
+    "tags": [
+      "vegetar"
+    ],
+    "ingredients": [
+      {
+        "foodId": "x.003",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.128",
+        "qty": 480,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.188",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.064",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.550",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Kok pastaen al dente etter anvisningen på pakken, og spar en kopp kokevann før du heller av.",
+      "Stek kikerter og hvitløk i olivenolje i 5 minutter.",
+      "Rør inn spinat til den faller sammen.",
+      "Vend pasta, sitronskall og sitronsaft i panna, og topp med fetaost."
+    ]
+  },
+  {
+    "id": "storfestrimler-pasta-med-rodvin-og-sopp",
+    "title": "Storfestrimler med bred pasta og østerssopp",
+    "category": "middag",
+    "mainProtein": "storfe",
+    "minutes": 35,
+    "servings": 3,
+    "tags": [],
+    "ingredients": [
+      {
+        "foodId": "05.226",
+        "qty": 350,
+        "unit": "g"
+      },
+      {
+        "foodId": "03.476",
+        "qty": 450,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.126",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.080",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd"
+      },
+      {
+        "foodId": "01.150",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Stek storfestrimlene i olivenolje i små porsjoner til de er brune.",
+      "Fres løk, sopp og hvitløk, og rør inn tomatpuré og kremost med litt vann.",
+      "Legg kjøttet tilbake og la det småkoke i 10 minutter.",
+      "Kok fersk pasta i 2–3 minutter og vend den i sausen."
+    ]
+  },
+  {
+    "id": "reke-og-edamamepasta-med-kokos",
+    "title": "Kokospasta med reker og edamame",
+    "category": "middag",
+    "mainProtein": "skalldyr",
+    "minutes": 20,
+    "servings": 2,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "x.003",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "04.387",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.197",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.780",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "10.131",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.113",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.550",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "saft"
+      }
+    ],
+    "steps": [
+      "Kok pastaen al dente.",
+      "Varm kokosmelk og karripasta i en kjele i 3 minutter.",
+      "Ha i reker og edamame og la det varmes i 3 minutter.",
+      "Vend pastaen i sausen og topp med vårløk og sitronsaft."
+    ]
+  }
+]

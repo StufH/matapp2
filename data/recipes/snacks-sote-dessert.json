@@ -1,0 +1,1401 @@
+[
+  {
+    "id": "proteinkuler-peanottsmor-havre",
+    "title": "Peanøttsmørkuler med havre og honning",
+    "category": "snacks",
+    "mainProtein": "meieri",
+    "minutes": 15,
+    "servings": 4,
+    "tags": [
+      "uten koking",
+      "meal prep",
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.003",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "x.002",
+        "qty": 4,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.559",
+        "qty": 4,
+        "unit": "ss"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "09.011",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "01.236",
+        "qty": 2,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Bland havregryn, proteinpulver og kakao i en bolle.",
+      "Rør inn peanøttsmør, honning og melk til en fast deig.",
+      "Rull deigen til 12 små kuler med fuktige hender.",
+      "Sett kulene kaldt i minst 30 minutter før servering."
+    ]
+  },
+  {
+    "id": "sjokolademousse-kvarg-kakao",
+    "title": "Sjokolademousse av kvarg og kakao",
+    "category": "snacks",
+    "mainProtein": "meieri",
+    "minutes": 10,
+    "servings": 2,
+    "tags": [
+      "uten koking",
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "01.036",
+        "qty": 4,
+        "unit": "dl"
+      },
+      {
+        "foodId": "x.002",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "09.011",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "09.108",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Ha kvarg, proteinpulver, kakao, honning og vaniljesukker i en bolle.",
+      "Pisk alt grundig til en jevn og luftig krem.",
+      "Fordel kremen i to glass.",
+      "Sett kaldt i 20 minutter og server."
+    ]
+  },
+  {
+    "id": "skyr-cheesecake-glass-bringebaer",
+    "title": "Skyr-cheesecake i glass med bringebær",
+    "category": "snacks",
+    "mainProtein": "meieri",
+    "minutes": 20,
+    "servings": 4,
+    "tags": [
+      "uten koking",
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "x.001",
+        "qty": 4,
+        "unit": "dl"
+      },
+      {
+        "foodId": "01.150",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "05.003",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.503",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "09.108",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Smelt smøret og bland det med havregryn til en smuldrete bunn.",
+      "Fordel bunnen i fire glass og trykk lett til.",
+      "Visp skyr, kremost, honning og vaniljesukker til en glatt krem.",
+      "Del kremen i glassene og topp med bringebær.",
+      "La stå kaldt i minst en time."
+    ]
+  },
+  {
+    "id": "mugkake-proteinpulver-kakao",
+    "title": "Sjokolade-mugkake med proteinpulver",
+    "category": "snacks",
+    "mainProtein": "egg",
+    "minutes": 5,
+    "servings": 1,
+    "tags": [
+      "rask",
+      "mikro"
+    ],
+    "ingredients": [
+      {
+        "foodId": "02.001",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "x.002",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "09.011",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.018",
+        "qty": 0.5,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.559",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "01.236",
+        "qty": 2,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Pisk egget sammen med melk og peanøttsmør i en stor kopp.",
+      "Rør inn proteinpulver, kakao og bakepulver til en jevn røre.",
+      "Stek i mikrobølgeovn i 1 minutt og 15 sekunder.",
+      "La kaken hvile ett minutt før du spiser den."
+    ]
+  },
+  {
+    "id": "skyrbark-jordbaer-pistasj",
+    "title": "Frossen skyrbark med jordbær og pistasj",
+    "category": "snacks",
+    "mainProtein": "meieri",
+    "minutes": 15,
+    "servings": 4,
+    "tags": [
+      "uten koking",
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "x.001",
+        "qty": 5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.504",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.668",
+        "qty": 0.5,
+        "unit": "dl"
+      }
+    ],
+    "steps": [
+      "Dekk et brett med bakepapir.",
+      "Rør skyr og honning glatt og smør tynt utover brettet.",
+      "Strø over skåret jordbær og grovhakket pistasj.",
+      "Frys i minst tre timer og bryt i biter."
+    ]
+  },
+  {
+    "id": "bananis-kakao-skyr",
+    "title": "Bananis med kakao og skyr",
+    "category": "snacks",
+    "mainProtein": "meieri",
+    "minutes": 10,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "uten koking"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.525",
+        "qty": 3,
+        "unit": "stk",
+        "note": "frosset i skiver"
+      },
+      {
+        "foodId": "x.001",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "09.011",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Ha frosne bananskiver, skyr, kakao og honning i en kraftig blender.",
+      "Kjør til massen er glatt og kremet som softis.",
+      "Server med en gang eller frys i 30 minutter for fastere konsistens."
+    ]
+  },
+  {
+    "id": "proteinbrownies-egg-banan",
+    "title": "Proteinbrownies med banan og kakao",
+    "category": "snacks",
+    "mainProtein": "egg",
+    "minutes": 30,
+    "servings": 6,
+    "tags": [
+      "ovn",
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "02.001",
+        "qty": 3,
+        "unit": "stk"
+      },
+      {
+        "foodId": "x.002",
+        "qty": 5,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.525",
+        "qty": 2,
+        "unit": "stk",
+        "note": "moset"
+      },
+      {
+        "foodId": "09.011",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "05.004",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "12.018",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "09.133",
+        "qty": 30,
+        "unit": "g",
+        "note": "grovhakket"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 175 grader og kle en liten form med bakepapir.",
+      "Pisk egg og moset banan til en jevn blanding.",
+      "Vend inn proteinpulver, kakao, havremel og bakepulver.",
+      "Ha i hakket sjokolade og hell røren i formen.",
+      "Stek i 18–20 minutter og la brownien avkjøles før du skjærer den i seks biter."
+    ]
+  },
+  {
+    "id": "chiapudding-kokos-protein-mango",
+    "title": "Kokos-chiapudding med mango og proteinpulver",
+    "category": "snacks",
+    "mainProtein": "meieri",
+    "minutes": 10,
+    "servings": 2,
+    "tags": [
+      "uten koking",
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.380",
+        "qty": 6,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.780",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "x.002",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.839",
+        "qty": 150,
+        "unit": "g",
+        "note": "tint"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Rør kokosmelk, proteinpulver og honning glatt i en bolle.",
+      "Visp inn chiafrøene og la blandingen stå i 5 minutter.",
+      "Rør en gang til og sett kaldt over natten.",
+      "Topp med mango før servering."
+    ]
+  },
+  {
+    "id": "pistasjkrem-kvarg-honning",
+    "title": "Pistasjkrem med kvarg og honning",
+    "category": "snacks",
+    "mainProtein": "meieri",
+    "minutes": 10,
+    "servings": 2,
+    "tags": [
+      "uten koking",
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "01.036",
+        "qty": 4,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.668",
+        "qty": 0.75,
+        "unit": "dl",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.550",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "skall, finrevet"
+      }
+    ],
+    "steps": [
+      "Bland kvarg og honning til en glatt krem.",
+      "Rør inn hakket pistasj og sitronskall.",
+      "Fordel i to glass og strø litt pistasj på toppen."
+    ]
+  },
+  {
+    "id": "bakt-eple-skyr-kanel",
+    "title": "Bakte epler med kanel og skyrkrem",
+    "category": "snacks",
+    "mainProtein": "meieri",
+    "minutes": 30,
+    "servings": 3,
+    "tags": [
+      "ovn"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.758",
+        "qty": 3,
+        "unit": "stk",
+        "note": "delt og kjernehuset fjernet"
+      },
+      {
+        "foodId": "05.003",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.156",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "x.001",
+        "qty": 4,
+        "unit": "dl"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 200 grader og legg eplehalvdelene i en form.",
+      "Bland havregryn, honning, kanel og smør, og fyll eplene.",
+      "Stek i 20–25 minutter til eplene er møre.",
+      "Server varme med en klatt skyr."
+    ]
+  },
+  {
+    "id": "cottage-cheese-is-jordbaer",
+    "title": "Cottage cheese-is med jordbær",
+    "category": "snacks",
+    "mainProtein": "meieri",
+    "minutes": 10,
+    "servings": 3,
+    "tags": [
+      "uten koking",
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "x.011",
+        "qty": 4,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.840",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "09.108",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Ha cottage cheese, frosne jordbær, honning og vaniljesukker i en blender.",
+      "Kjør til massen er helt glatt.",
+      "Server straks, eller frys i 20 minutter for fastere is."
+    ]
+  },
+  {
+    "id": "riskaker-kvargkrem-banan",
+    "title": "Riskaker med kvargkrem og banan",
+    "category": "snacks",
+    "mainProtein": "meieri",
+    "minutes": 5,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "uten koking"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.194",
+        "qty": 6,
+        "unit": "stk"
+      },
+      {
+        "foodId": "01.036",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.525",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "09.011",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.559",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Rør kvarg og kakao til en jevn krem.",
+      "Smør kremen på riskakene.",
+      "Skjær banan i skiver og legg dem oppå.",
+      "Drypp over litt varmet peanøttsmør."
+    ]
+  },
+  {
+    "id": "proteincookies-havre-sjokolade",
+    "title": "Havrecookies med proteinpulver og mørk sjokolade",
+    "category": "snacks",
+    "mainProtein": "egg",
+    "minutes": 25,
+    "servings": 6,
+    "tags": [
+      "ovn",
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.003",
+        "qty": 4,
+        "unit": "dl"
+      },
+      {
+        "foodId": "x.002",
+        "qty": 6,
+        "unit": "ss"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.525",
+        "qty": 2,
+        "unit": "stk",
+        "note": "moset"
+      },
+      {
+        "foodId": "09.133",
+        "qty": 40,
+        "unit": "g",
+        "note": "grovhakket"
+      },
+      {
+        "foodId": "12.018",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 180 grader og kle en plate med bakepapir.",
+      "Mos bananene og vend inn egg, havregryn, proteinpulver og bakepulver.",
+      "Hakk sjokoladen og rør den inn.",
+      "Del deigen i 12 klatter på platen og flat dem lett ut.",
+      "Stek i 12–14 minutter og la dem avkjøles."
+    ]
+  },
+  {
+    "id": "gresk-yoghurt-honning-valnott-granateple",
+    "title": "Gresk yoghurt med honning, valnøtter og granateple",
+    "category": "snacks",
+    "mainProtein": "meieri",
+    "minutes": 5,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "uten koking"
+    ],
+    "ingredients": [
+      {
+        "foodId": "01.334",
+        "qty": 4,
+        "unit": "dl"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.560",
+        "qty": 0.5,
+        "unit": "dl",
+        "note": "grovhakket"
+      },
+      {
+        "foodId": "06.596",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "kjerner"
+      }
+    ],
+    "steps": [
+      "Fordel yoghurten i to skåler.",
+      "Drypp over honning.",
+      "Strø over valnøtter og granateplekjerner."
+    ]
+  },
+  {
+    "id": "ricotta-fiken-knekkebrod",
+    "title": "Ricotta og fiken på proteinknekkebrød",
+    "category": "snacks",
+    "mainProtein": "meieri",
+    "minutes": 5,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "uten koking"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.397",
+        "qty": 6,
+        "unit": "stk"
+      },
+      {
+        "foodId": "01.266",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.212",
+        "qty": 120,
+        "unit": "g",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.156",
+        "qty": 1,
+        "unit": "klype"
+      }
+    ],
+    "steps": [
+      "Smør ricotta tykt på knekkebrødene.",
+      "Legg fikenskiver oppå.",
+      "Drypp over honning og dryss med kanel."
+    ]
+  },
+  {
+    "id": "mangoskyr-isbiter-kardemomme",
+    "title": "Mango-skyrisbiter med kardemomme",
+    "category": "snacks",
+    "mainProtein": "meieri",
+    "minutes": 10,
+    "servings": 4,
+    "tags": [
+      "uten koking",
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "x.001",
+        "qty": 5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.839",
+        "qty": 250,
+        "unit": "g",
+        "note": "tint"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.157",
+        "qty": 0.5,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Mos mango, skyr, honning og kardemomme glatt i en blender.",
+      "Hell blandingen i isformer eller små muffinsformer.",
+      "Frys i minst fire timer før servering."
+    ]
+  },
+  {
+    "id": "sjokolade-peanottbarer-uten-koking",
+    "title": "Sjokolade-peanøttbarer uten koking",
+    "category": "snacks",
+    "mainProtein": "meieri",
+    "minutes": 20,
+    "servings": 6,
+    "tags": [
+      "uten koking",
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.003",
+        "qty": 4,
+        "unit": "dl"
+      },
+      {
+        "foodId": "x.002",
+        "qty": 4,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.559",
+        "qty": 5,
+        "unit": "ss"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "09.133",
+        "qty": 40,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.236",
+        "qty": 3,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Kle en liten form med bakepapir.",
+      "Bland havregryn og proteinpulver.",
+      "Varm peanøttsmør og honning forsiktig og rør inn i havreblandingen sammen med melk.",
+      "Press massen jevnt ut i formen.",
+      "Smelt sjokoladen, hell den over og sett kaldt i to timer før du skjærer seks barer."
+    ]
+  },
+  {
+    "id": "pare-kanel-cottage-cheese-valnott",
+    "title": "Varm pære med kanel, cottage cheese og valnøtter",
+    "category": "snacks",
+    "mainProtein": "meieri",
+    "minutes": 15,
+    "servings": 2,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.760",
+        "qty": 300,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.156",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "x.011",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.560",
+        "qty": 0.5,
+        "unit": "dl",
+        "note": "grovhakket"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Stek pæreterningene i smør i 5 minutter til de er myke.",
+      "Rør inn kanel og la dem trekke av platen.",
+      "Fordel cottage cheese i to skåler.",
+      "Topp med varm pære, valnøtter og honning."
+    ]
+  },
+  {
+    "id": "appelsin-kvargkrem-mork-sjokolade",
+    "title": "Appelsinkrem av kvarg med mørk sjokolade",
+    "category": "snacks",
+    "mainProtein": "meieri",
+    "minutes": 10,
+    "servings": 3,
+    "tags": [
+      "uten koking"
+    ],
+    "ingredients": [
+      {
+        "foodId": "01.036",
+        "qty": 5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.520",
+        "qty": 1,
+        "unit": "stk",
+        "note": "skall og saft"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "09.133",
+        "qty": 30,
+        "unit": "g",
+        "note": "revet"
+      }
+    ],
+    "steps": [
+      "Riv skallet av appelsinen og press ut saften.",
+      "Rør kvarg, skall, saft og honning til en glatt krem.",
+      "Fordel i tre glass og riv sjokolade over."
+    ]
+  },
+  {
+    "id": "blabaermuffins-skyr-mandelmel",
+    "title": "Blåbærmuffins med skyr og mandelmel",
+    "category": "snacks",
+    "mainProtein": "egg",
+    "minutes": 30,
+    "servings": 6,
+    "tags": [
+      "ovn",
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "02.001",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "x.001",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "05.420",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "x.002",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.502",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "12.018",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 2,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 180 grader og gjør klar seks muffinsformer.",
+      "Pisk egg, skyr og honning sammen.",
+      "Vend inn mandelmel, proteinpulver og bakepulver.",
+      "Ha i blåbærene og fordel røren i formene.",
+      "Stek i 20–22 minutter."
+    ]
+  },
+  {
+    "id": "sitron-skyrkrem-knekkebrod",
+    "title": "Sitron-skyrkrem med knuste knekkebrød",
+    "category": "snacks",
+    "mainProtein": "meieri",
+    "minutes": 10,
+    "servings": 2,
+    "tags": [
+      "uten koking",
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "x.001",
+        "qty": 4,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.550",
+        "qty": 1,
+        "unit": "stk",
+        "note": "skall og saft"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "05.148",
+        "qty": 4,
+        "unit": "stk",
+        "note": "knust"
+      }
+    ],
+    "steps": [
+      "Rør skyr, sitronskall, sitronsaft og honning til en luftig krem.",
+      "Fordel kremen i to glass.",
+      "Strø knuste knekkebrød over rett før servering."
+    ]
+  },
+  {
+    "id": "gulrotkake-proteinkuler",
+    "title": "Gulrotkake-proteinkuler",
+    "category": "snacks",
+    "mainProtein": "meieri",
+    "minutes": 20,
+    "servings": 4,
+    "tags": [
+      "uten koking",
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.036",
+        "qty": 2,
+        "unit": "stk",
+        "note": "finrevet"
+      },
+      {
+        "foodId": "05.003",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "x.002",
+        "qty": 4,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.549",
+        "qty": 0.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.156",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.560",
+        "qty": 0.5,
+        "unit": "dl",
+        "note": "hakket"
+      }
+    ],
+    "steps": [
+      "Riv gulrøttene fint og klem ut overflødig væske.",
+      "Bland med havregryn, proteinpulver, rosiner, kanel og valnøtter.",
+      "Rør inn honning til deigen holder sammen.",
+      "Rull til 12 kuler og sett dem kaldt i en time."
+    ]
+  },
+  {
+    "id": "sjokoladekrem-silketofu-protein",
+    "title": "Sjokoladekrem av silketofu",
+    "category": "snacks",
+    "mainProtein": "tofu",
+    "minutes": 10,
+    "servings": 3,
+    "tags": [
+      "uten koking",
+      "vegansk-vennlig"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.865",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "x.002",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "09.133",
+        "qty": 80,
+        "unit": "g",
+        "note": "smeltet"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "09.011",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Smelt sjokoladen forsiktig og la den avkjøles litt.",
+      "Kjør silketofu, proteinpulver, kakao og honning glatt i en blender.",
+      "Tilsett sjokoladen og kjør til en glatt krem.",
+      "Fordel i tre glass og sett kaldt i en time."
+    ]
+  },
+  {
+    "id": "hasselnott-kakaokrem-kvarg",
+    "title": "Hasselnøtt-kakaokrem med kvarg",
+    "category": "snacks",
+    "mainProtein": "meieri",
+    "minutes": 10,
+    "servings": 3,
+    "tags": [
+      "uten koking"
+    ],
+    "ingredients": [
+      {
+        "foodId": "01.036",
+        "qty": 4,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.553",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "09.011",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 2,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Kjør hasselnøttene i en foodprosessor til en fin masse.",
+      "Tilsett kakao og honning og kjør videre.",
+      "Rør kvarg inn i massen til en jevn krem.",
+      "Server kald i små glass."
+    ]
+  },
+  {
+    "id": "sot-tortilla-kvarg-jordbaer",
+    "title": "Stekt tortilla med kvarg og jordbær",
+    "category": "snacks",
+    "mainProtein": "meieri",
+    "minutes": 10,
+    "servings": 2,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "x.007",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "01.036",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.504",
+        "qty": 2,
+        "unit": "dl",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.156",
+        "qty": 0.5,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Rør kvarg, honning og kanel sammen.",
+      "Varm tortillaene i en tørr stekepanne i 30 sekunder på hver side.",
+      "Smør på kvargkremen og legg på jordbær.",
+      "Brett sammen og server med en gang."
+    ]
+  },
+  {
+    "id": "bakte-havrebarer-blabaer-skyr",
+    "title": "Bakte havrebarer med blåbær og skyr",
+    "category": "snacks",
+    "mainProtein": "egg",
+    "minutes": 35,
+    "servings": 6,
+    "tags": [
+      "ovn",
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.003",
+        "qty": 5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "x.001",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.502",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.018",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.156",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 180 grader og kle en liten form med bakepapir.",
+      "Bland havregryn, bakepulver og kanel.",
+      "Pisk egg, skyr og honning, og rør det inn i havreblandingen.",
+      "Vend inn blåbærene og trykk massen ut i formen.",
+      "Stek i 25 minutter og skjær i seks barer når de er avkjølt."
+    ]
+  },
+  {
+    "id": "marengs-kvargkrem-bringebaer",
+    "title": "Marengsnester med kvargkrem og bringebær",
+    "category": "snacks",
+    "mainProtein": "egg",
+    "minutes": 90,
+    "servings": 4,
+    "tags": [
+      "ovn",
+      "langkok"
+    ],
+    "ingredients": [
+      {
+        "foodId": "02.002",
+        "qty": 6,
+        "unit": "stk"
+      },
+      {
+        "foodId": "09.002",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.036",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.503",
+        "qty": 2,
+        "unit": "dl"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 100 grader.",
+      "Pisk eggehvitene stive og tilsett sukkeret litt etter litt til marengsen er blank.",
+      "Spre fire nester på en plate med bakepapir og bak i 60–70 minutter.",
+      "La dem tørke i ovnen til de er kalde.",
+      "Rør kvarg og honning, fyll nestene og topp med bringebær."
+    ]
+  },
+  {
+    "id": "skyrbark-mork-sjokolade-peanott",
+    "title": "Frossen skyrbark med mørk sjokolade og peanøtter",
+    "category": "snacks",
+    "mainProtein": "meieri",
+    "minutes": 15,
+    "servings": 4,
+    "tags": [
+      "uten koking",
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "x.001",
+        "qty": 5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "09.133",
+        "qty": 40,
+        "unit": "g",
+        "note": "smeltet"
+      },
+      {
+        "foodId": "06.557",
+        "qty": 0.5,
+        "unit": "dl",
+        "note": "grovhakket"
+      }
+    ],
+    "steps": [
+      "Kle et brett med bakepapir.",
+      "Rør skyr og honning glatt og stryk ut tynt på brettet.",
+      "Dryss over hakkede peanøtter og drypp med smeltet sjokolade.",
+      "Frys i tre timer og bryt i biter."
+    ]
+  },
+  {
+    "id": "kanel-skyrdip-epleskiver",
+    "title": "Kanel-skyrdip med epleskiver",
+    "category": "snacks",
+    "mainProtein": "meieri",
+    "minutes": 10,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "uten koking"
+    ],
+    "ingredients": [
+      {
+        "foodId": "x.001",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "x.002",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.156",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.758",
+        "qty": 2,
+        "unit": "stk",
+        "note": "i skiver"
+      }
+    ],
+    "steps": [
+      "Rør skyr, proteinpulver, honning og kanel til en glatt dip.",
+      "Skjær eplene i tynne skiver.",
+      "Server dippen i en skål med epleskivene ved siden av."
+    ]
+  },
+  {
+    "id": "sjokoladeshake-banan-peanottsmor",
+    "title": "Sjokoladeshake med banan og peanøttsmør",
+    "category": "snacks",
+    "mainProtein": "meieri",
+    "minutes": 5,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "uten koking"
+    ],
+    "ingredients": [
+      {
+        "foodId": "01.289",
+        "qty": 4,
+        "unit": "dl"
+      },
+      {
+        "foodId": "x.002",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.525",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "09.011",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.559",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Ha melk, proteinpulver, banan, kakao og peanøttsmør i en blender.",
+      "Kjør i ett minutt til shaken er helt glatt.",
+      "Hell i to glass og server kald."
+    ]
+  }
+]

@@ -1,0 +1,1444 @@
+[
+  {
+    "id": "salte-ovnskikerter-med-parmesan",
+    "title": "Sprø ovnskikerter med paprika og parmesan",
+    "category": "snacks",
+    "mainProtein": "belgvekster",
+    "minutes": 35,
+    "servings": 2,
+    "tags": [
+      "ovn",
+      "uten gluten"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.128",
+        "qty": 400,
+        "unit": "g",
+        "note": "skylt og godt tørket"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.164",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "01.200",
+        "qty": 30,
+        "unit": "g",
+        "note": "finrevet"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "klype"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 220 °C og tørk kikertene godt med kjøkkenpapir.",
+      "Bland kikerter, olivenolje, paprikapulver og salt på en bakeplate.",
+      "Stek i 25 minutter og rist plata et par ganger underveis.",
+      "Strø over parmesan de siste 3 minuttene.",
+      "La kikertene kjølne litt, så blir de sprøere."
+    ]
+  },
+  {
+    "id": "parmesanchips-med-sesam",
+    "title": "Parmesanchips med sesam",
+    "category": "snacks",
+    "mainProtein": "meieri",
+    "minutes": 15,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "ovn",
+      "uten gluten"
+    ],
+    "ingredients": [
+      {
+        "foodId": "01.200",
+        "qty": 100,
+        "unit": "g",
+        "note": "finrevet"
+      },
+      {
+        "foodId": "05.147",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.164",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 200 °C og legg bakepapir på en plate.",
+      "Fordel parmesan i små hauger med god avstand og flat dem litt ut.",
+      "Strø over sesamfrø og paprikapulver.",
+      "Stek i 5–7 minutter til de er gyllne.",
+      "La chipsene stivne på plata før du tar dem av."
+    ]
+  },
+  {
+    "id": "edamame-med-chili-og-havsalt",
+    "title": "Edamame med chili og havsalt",
+    "category": "snacks",
+    "mainProtein": "belgvekster",
+    "minutes": 10,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "uten gluten"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.197",
+        "qty": 300,
+        "unit": "g",
+        "note": "fryst, tint"
+      },
+      {
+        "foodId": "08.105",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.152",
+        "qty": 0.5,
+        "unit": "ts"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.729",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Kok edamamebønnene i lettsaltet vann i 3 minutter.",
+      "Hell av vannet og la dem dampe tørre i et minutt.",
+      "Vend dem med sesamolje, chilipulver og sitronsaft.",
+      "Dryss over salt og server varme."
+    ]
+  },
+  {
+    "id": "kyllingchips-med-paprikakrydder",
+    "title": "Kyllingchips med paprikakrydder",
+    "category": "snacks",
+    "mainProtein": "kylling",
+    "minutes": 40,
+    "servings": 3,
+    "tags": [
+      "ovn",
+      "uten gluten"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.205",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.164",
+        "qty": 2,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.154",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 160 °C og legg bakepapir på to plater.",
+      "Skjær kyllingfileten i helt tynne skiver.",
+      "Vend skivene med olje, paprikapulver, hvitløkspulver og salt.",
+      "Legg dem i ett lag uten at de overlapper.",
+      "Bak i 25–30 minutter og snu én gang til de er tørre og sprø."
+    ]
+  },
+  {
+    "id": "ovnstorket-biffjerky-med-soya",
+    "title": "Ovnstørket biffjerky med soya og pepper",
+    "category": "snacks",
+    "mainProtein": "storfe",
+    "minutes": 200,
+    "servings": 3,
+    "tags": [
+      "ovn",
+      "langkok",
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.066",
+        "qty": 300,
+        "unit": "g",
+        "note": "i tynne skiver"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "10.218",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "foodId": "12.111",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.154",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.164",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Frys kjøttet i 30 minutter så det blir lettere å skjære tynt.",
+      "Skjær i tynne skiver på tvers av fibrene.",
+      "Bland soyasaus, worcestersaus og krydder, og vend inn kjøttet.",
+      "La det marinere i kjøleskapet i minst 2 timer.",
+      "Legg skivene på rist og tørk dem i ovnen på 80 °C i 2–3 timer.",
+      "La jerkyen kjølne helt før du pakker den."
+    ]
+  },
+  {
+    "id": "kalkunruller-med-kremost-og-agurk",
+    "title": "Kalkunruller med kremost og agurk",
+    "category": "snacks",
+    "mainProtein": "kalkun",
+    "minutes": 10,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "uten koking",
+      "uten gluten"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.323",
+        "qty": 12,
+        "unit": "skive"
+      },
+      {
+        "foodId": "01.150",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.010",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "i tynne staver"
+      },
+      {
+        "foodId": "06.034",
+        "qty": 1,
+        "unit": "ss",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "12.111",
+        "qty": 1,
+        "unit": "klype"
+      }
+    ],
+    "steps": [
+      "Rør kremost sammen med gressløk og pepper.",
+      "Smør et tynt lag på hver kalkunskive.",
+      "Legg en agurkstav på kanten av hver skive.",
+      "Rull sammen stramt og skjær gjerne i to."
+    ]
+  },
+  {
+    "id": "fylte-egg-med-sennep-og-paprika",
+    "title": "Fylte egg med sennep og paprika",
+    "category": "snacks",
+    "mainProtein": "egg",
+    "minutes": 20,
+    "servings": 3,
+    "tags": [
+      "meal prep",
+      "uten gluten"
+    ],
+    "ingredients": [
+      {
+        "foodId": "02.001",
+        "qty": 6,
+        "unit": "stk"
+      },
+      {
+        "foodId": "08.022",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.008",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.164",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.034",
+        "qty": 1,
+        "unit": "ss",
+        "note": "finhakket"
+      }
+    ],
+    "steps": [
+      "Kok eggene i 9 minutter, avkjøl dem i kaldt vann og skall dem.",
+      "Del eggene på langs og ta ut plommene.",
+      "Mos plommene med majones, sennep og salt.",
+      "Sprøyt eller skje plommemassen tilbake i hvitene.",
+      "Pynt med paprikapulver og gressløk."
+    ]
+  },
+  {
+    "id": "tunfisk-fylte-cherrytomater",
+    "title": "Tunfiskfylte cherrytomater",
+    "category": "snacks",
+    "mainProtein": "hvitfisk",
+    "minutes": 15,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "uten koking",
+      "uten gluten"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.752",
+        "qty": 20,
+        "unit": "stk"
+      },
+      {
+        "foodId": "04.108",
+        "qty": 150,
+        "unit": "g",
+        "note": "godt avrent"
+      },
+      {
+        "foodId": "01.150",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.113",
+        "qty": 1,
+        "unit": "stk",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.729",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "12.111",
+        "qty": 1,
+        "unit": "klype"
+      }
+    ],
+    "steps": [
+      "Skjær lokk av cherrytomatene og skjær ut litt av innmaten.",
+      "Bland tunfisk, kremost, vårløk, sitronsaft og pepper.",
+      "Fyll tomatene med blandingen.",
+      "Sett kaldt i 10 minutter før servering."
+    ]
+  },
+  {
+    "id": "ostestenger-av-mozzarella",
+    "title": "Sprø ostestenger av mozzarella",
+    "category": "snacks",
+    "mainProtein": "meieri",
+    "minutes": 25,
+    "servings": 2,
+    "tags": [
+      "ovn"
+    ],
+    "ingredients": [
+      {
+        "foodId": "01.066",
+        "qty": 150,
+        "unit": "g",
+        "note": "i staver"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "05.122",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "01.200",
+        "qty": 2,
+        "unit": "ss",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.164",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Frys mozzarellastavene i 30 minutter så de holder formen.",
+      "Pisk egget i en dyp tallerken, og bland havrekli, parmesan og paprika i en annen.",
+      "Trill stavene i egg og deretter i kliblandingen.",
+      "Legg på bakepapir og stek ved 220 °C i 8–10 minutter.",
+      "Server mens osten er myk."
+    ]
+  },
+  {
+    "id": "pultostdip-med-proteinknekkebrod",
+    "title": "Pultostdip med gressløk og proteinknekkebrød",
+    "category": "snacks",
+    "mainProtein": "meieri",
+    "minutes": 10,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "uten koking"
+    ],
+    "ingredients": [
+      {
+        "foodId": "01.341",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "x.001",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.034",
+        "qty": 2,
+        "unit": "ss",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.729",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "05.397",
+        "qty": 6,
+        "unit": "stk"
+      }
+    ],
+    "steps": [
+      "Rør pultost og skyr glatt sammen.",
+      "Bland inn gressløk, sitronsaft og pepper.",
+      "Server dippen med knekkebrød til."
+    ]
+  },
+  {
+    "id": "laksruller-med-kremost-og-dill",
+    "title": "Røkt laks-ruller med kremost og dill",
+    "category": "snacks",
+    "mainProtein": "laks",
+    "minutes": 10,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "uten koking",
+      "uten gluten"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.018",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.150",
+        "qty": 80,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.120",
+        "qty": 1,
+        "unit": "ss",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.010",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "i staver"
+      },
+      {
+        "foodId": "06.729",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Bland kremost, dill og sitronsaft.",
+      "Legg laksen utover og smør på kremost.",
+      "Legg en agurkstav i enden av hver skive.",
+      "Rull sammen og skjær i biter."
+    ]
+  },
+  {
+    "id": "hvitloksscampi-som-tapas",
+    "title": "Hvitløksscampi som tapas",
+    "category": "snacks",
+    "mainProtein": "skalldyr",
+    "minutes": 12,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "uten gluten"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.340",
+        "qty": 250,
+        "unit": "g",
+        "note": "tint og tørket"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 3,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.115",
+        "qty": 1,
+        "unit": "stk",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.729",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.050",
+        "qty": 1,
+        "unit": "ss",
+        "note": "hakket"
+      }
+    ],
+    "steps": [
+      "Varm olje i en panne og stek hvitløk og chili i 30 sekunder.",
+      "Tilsett scampi og stek 2 minutter på hver side.",
+      "Skru av varmen og ha i sitronsaft og persille.",
+      "Server rett fra pannen med tannpirkere."
+    ]
+  },
+  {
+    "id": "salamispyd-med-mozzarella-og-basilikum",
+    "title": "Salamispyd med mozzarella og basilikum",
+    "category": "snacks",
+    "mainProtein": "blandet",
+    "minutes": 10,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "uten koking",
+      "uten gluten"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.426",
+        "qty": 80,
+        "unit": "g",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "01.066",
+        "qty": 125,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.752",
+        "qty": 10,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.111",
+        "qty": 1,
+        "unit": "ss",
+        "note": "hakket"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Skjær mozzarella i terninger.",
+      "Træ salami, mozzarella og cherrytomat på spyd.",
+      "Drypp over olivenolje og strø på basilikum.",
+      "Server kalde."
+    ]
+  },
+  {
+    "id": "ostecrackers-med-mandelmel",
+    "title": "Ostecrackers med mandelmel",
+    "category": "snacks",
+    "mainProtein": "meieri",
+    "minutes": 30,
+    "servings": 2,
+    "tags": [
+      "ovn",
+      "uten gluten"
+    ],
+    "ingredients": [
+      {
+        "foodId": "01.219",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "05.420",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.164",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "klype"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 180 °C.",
+      "Bland ost, mandelmel, egg, paprikapulver og salt til en deig.",
+      "Kjevle tynt ut mellom to ark bakepapir.",
+      "Skjær i firkanter og stek i 12–15 minutter til de er gylne.",
+      "La dem kjølne og bli sprø."
+    ]
+  },
+  {
+    "id": "sprostekt-tofu-med-sesam",
+    "title": "Sprøstekt tofu med sesam og soya",
+    "category": "snacks",
+    "mainProtein": "tofu",
+    "minutes": 20,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "uten gluten"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.704",
+        "qty": 400,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "05.015",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "05.147",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.113",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i ringer"
+      }
+    ],
+    "steps": [
+      "Klem vannet ut av tofuen og skjær den i terninger.",
+      "Vend tofuen i maisenna.",
+      "Stek i rapsolje på middels høy varme til alle sider er sprø.",
+      "Ha i soyasaus og sesamfrø og vend rundt.",
+      "Strø over vårløk og server."
+    ]
+  },
+  {
+    "id": "makrellpate-pa-knekkebrod",
+    "title": "Makrellpaté på knekkebrød",
+    "category": "snacks",
+    "mainProtein": "hvitfisk",
+    "minutes": 10,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "uten koking"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.024",
+        "qty": 150,
+        "unit": "g",
+        "note": "uten skinn og bein"
+      },
+      {
+        "foodId": "01.150",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.729",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.050",
+        "qty": 1,
+        "unit": "ss",
+        "note": "hakket"
+      },
+      {
+        "foodId": "05.148",
+        "qty": 6,
+        "unit": "stk"
+      }
+    ],
+    "steps": [
+      "Mos makrell med kremost og sitronsaft til en grov paté.",
+      "Smak til med pepper og persille.",
+      "Smør patéen på knekkebrød og server."
+    ]
+  },
+  {
+    "id": "eggebites-med-cheddar-og-varlok",
+    "title": "Eggebites med cheddar og vårløk",
+    "category": "snacks",
+    "mainProtein": "egg",
+    "minutes": 25,
+    "servings": 3,
+    "tags": [
+      "ovn",
+      "meal prep",
+      "uten gluten"
+    ],
+    "ingredients": [
+      {
+        "foodId": "02.001",
+        "qty": 6,
+        "unit": "stk"
+      },
+      {
+        "foodId": "01.027",
+        "qty": 60,
+        "unit": "g",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.113",
+        "qty": 2,
+        "unit": "stk",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 0.5,
+        "unit": "ts"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 1,
+        "unit": "ts",
+        "note": "til å smøre formen"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 180 °C og smør en muffinsform med smør.",
+      "Visp egg med salt.",
+      "Fordel ost og vårløk i formene og hell over eggemassen.",
+      "Stek i 15 minutter til de har stivnet.",
+      "Server varme eller kalde."
+    ]
+  },
+  {
+    "id": "tacokyllingbiter-med-salsa",
+    "title": "Tacokyllingbiter med salsa",
+    "category": "snacks",
+    "mainProtein": "kylling",
+    "minutes": 20,
+    "servings": 3,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.205",
+        "qty": 300,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "x.009",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.603",
+        "qty": 1,
+        "unit": "stk",
+        "note": "saft"
+      },
+      {
+        "foodId": "06.202",
+        "qty": 100,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Vend kyllingbitene med tacokrydder og olje.",
+      "Stek i varm panne i 6–8 minutter til de er gjennomstekt.",
+      "Press over limesaft.",
+      "Server med salsa til dipping."
+    ]
+  },
+  {
+    "id": "halloumifries-med-sriracha-dipp",
+    "title": "Halloumifries med srirachadipp",
+    "category": "snacks",
+    "mainProtein": "meieri",
+    "minutes": 20,
+    "servings": 2,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "01.270",
+        "qty": 250,
+        "unit": "g",
+        "note": "i staver"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "01.334",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "x.006",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.729",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Skjær halloumi i staver.",
+      "Stek stavene i olje til de er gyldne på alle sider.",
+      "Rør sammen yoghurt, sriracha og sitronsaft til en dipp.",
+      "Server fries varme med dippen."
+    ]
+  },
+  {
+    "id": "spekeskinke-rullet-asparges",
+    "title": "Spekeskinkerullet asparges",
+    "category": "snacks",
+    "mainProtein": "svin",
+    "minutes": 20,
+    "servings": 2,
+    "tags": [
+      "ovn",
+      "uten gluten"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.012",
+        "qty": 250,
+        "unit": "g",
+        "note": "endene brutt av"
+      },
+      {
+        "foodId": "03.111",
+        "qty": 80,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.150",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "12.111",
+        "qty": 1,
+        "unit": "klype"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 200 °C.",
+      "Smør litt kremost på hver skive spekeskinke.",
+      "Rull skinken rundt 2–3 aspargesstenger.",
+      "Legg på plate, drypp over olje og pepper.",
+      "Stek i 10–12 minutter."
+    ]
+  },
+  {
+    "id": "salt-notte-og-fromiks-med-parmesan",
+    "title": "Salt nøtte- og frømiks med parmesan",
+    "category": "snacks",
+    "mainProtein": "blandet",
+    "minutes": 15,
+    "servings": 4,
+    "tags": [
+      "ovn",
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.558",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "05.170",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.200",
+        "qty": 40,
+        "unit": "g",
+        "note": "finrevet"
+      },
+      {
+        "foodId": "06.164",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 180 °C.",
+      "Bland nøtter, gresskarkjerner, olje og paprikapulver.",
+      "Rist på plate i 8 minutter.",
+      "Strø over parmesan og stek 2 minutter til.",
+      "La blandingen kjølne før du oppbevarer den."
+    ]
+  },
+  {
+    "id": "skyrdipp-med-agurk-og-mynte",
+    "title": "Skyrdipp med agurk og mynte",
+    "category": "snacks",
+    "mainProtein": "meieri",
+    "minutes": 10,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "uten koking",
+      "uten gluten"
+    ],
+    "ingredients": [
+      {
+        "foodId": "x.001",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.010",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "revet og presset tørr"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 1,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.259",
+        "qty": 1,
+        "unit": "klype",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.036",
+        "qty": 2,
+        "unit": "stk",
+        "note": "i staver"
+      },
+      {
+        "foodId": "06.729",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Riv agurk og press ut vannet.",
+      "Bland skyr, agurk, hvitløk, mynte og sitronsaft.",
+      "Smak til med salt.",
+      "Server med gulrotstaver til."
+    ]
+  },
+  {
+    "id": "kyllinglarklubber-med-sitron-og-pepper",
+    "title": "Kyllinglårklubber med sitron og pepper",
+    "category": "snacks",
+    "mainProtein": "kylling",
+    "minutes": 45,
+    "servings": 4,
+    "tags": [
+      "ovn",
+      "uten gluten"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.331",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.550",
+        "qty": 1,
+        "unit": "stk",
+        "note": "saft og skall"
+      },
+      {
+        "foodId": "12.111",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.154",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 220 °C.",
+      "Vend klubbene med olje, sitronsaft, skall, pepper, salt og hvitløkspulver.",
+      "Legg dem på rist over en plate.",
+      "Stek i 35–40 minutter og snu halvveis.",
+      "La hvile 5 minutter."
+    ]
+  },
+  {
+    "id": "sesamlaks-i-biter",
+    "title": "Sesamlaks i biter",
+    "category": "snacks",
+    "mainProtein": "laks",
+    "minutes": 20,
+    "servings": 3,
+    "tags": [
+      "rask",
+      "ovn"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.220",
+        "qty": 300,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "05.147",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.105",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 220 °C.",
+      "Bland soyasaus, honning og sesamolje.",
+      "Vend laksbitene i marinaden og deretter i sesamfrø.",
+      "Stek på bakepapir i 8–10 minutter.",
+      "Server med tannpirkere."
+    ]
+  },
+  {
+    "id": "rokt-orret-dipp-pa-riskaker",
+    "title": "Røkt ørret-dipp på riskaker",
+    "category": "snacks",
+    "mainProtein": "laks",
+    "minutes": 10,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "uten koking"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.260",
+        "qty": 120,
+        "unit": "g",
+        "note": "grovhakket"
+      },
+      {
+        "foodId": "x.011",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.729",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.120",
+        "qty": 1,
+        "unit": "ss",
+        "note": "hakket"
+      },
+      {
+        "foodId": "05.194",
+        "qty": 6,
+        "unit": "stk"
+      }
+    ],
+    "steps": [
+      "Bland ørret, cottage cheese, sitronsaft og dill.",
+      "Smak til med salt og pepper.",
+      "Fordel dippen på riskakene og server."
+    ]
+  },
+  {
+    "id": "tunfisk-pa-riskaker-med-sennep",
+    "title": "Tunfisk på riskaker med sennep",
+    "category": "snacks",
+    "mainProtein": "hvitfisk",
+    "minutes": 10,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "uten koking"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.108",
+        "qty": 185,
+        "unit": "g",
+        "note": "godt avrent"
+      },
+      {
+        "foodId": "08.022",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.008",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.113",
+        "qty": 1,
+        "unit": "stk",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "05.194",
+        "qty": 8,
+        "unit": "stk"
+      }
+    ],
+    "steps": [
+      "Bland tunfisk, majones, sennep og vårløk.",
+      "Smak til med salt og pepper.",
+      "Fordel på riskakene rett før servering."
+    ]
+  },
+  {
+    "id": "kalkunboller-med-sennepsdipp",
+    "title": "Kalkunboller med sennepsdipp",
+    "category": "snacks",
+    "mainProtein": "kalkun",
+    "minutes": 30,
+    "servings": 4,
+    "tags": [
+      "ovn",
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.239",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "05.122",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "revet"
+      },
+      {
+        "foodId": "12.008",
+        "qty": 2,
+        "unit": "ts"
+      },
+      {
+        "foodId": "01.334",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 200 °C.",
+      "Bland kalkunkjøtt, egg, havrekli, løk og salt.",
+      "Form små boller og legg dem på bakepapir.",
+      "Stek i 15–18 minutter.",
+      "Rør sammen yoghurt og sennep til dipp, og server bollene til."
+    ]
+  },
+  {
+    "id": "svartbonnedipp-med-cheddar",
+    "title": "Varm svartbønnedipp med cheddar",
+    "category": "snacks",
+    "mainProtein": "belgvekster",
+    "minutes": 25,
+    "servings": 3,
+    "tags": [
+      "ovn"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.132",
+        "qty": 250,
+        "unit": "g",
+        "note": "avrent"
+      },
+      {
+        "foodId": "01.027",
+        "qty": 100,
+        "unit": "g",
+        "note": "revet"
+      },
+      {
+        "foodId": "x.009",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.202",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "05.382",
+        "qty": 100,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 200 °C.",
+      "Mos bønnene grovt med tacokrydder og salsa.",
+      "Ha blandingen i en ildfast form og strø over cheddar.",
+      "Stek i 12 minutter til osten er gyllen.",
+      "Server med tacoskjell brutt i biter."
+    ]
+  },
+  {
+    "id": "baconsvopte-kyllingbiter",
+    "title": "Baconsvøpte kyllingbiter",
+    "category": "snacks",
+    "mainProtein": "kylling",
+    "minutes": 30,
+    "servings": 3,
+    "tags": [
+      "ovn",
+      "uten gluten"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.205",
+        "qty": 300,
+        "unit": "g",
+        "note": "i biter"
+      },
+      {
+        "foodId": "x.008",
+        "qty": 8,
+        "unit": "skive"
+      },
+      {
+        "foodId": "06.164",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "12.111",
+        "qty": 1,
+        "unit": "klype"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 200 °C.",
+      "Del baconskivene i to og krydre kyllingen.",
+      "Rull en bit bacon rundt hver kyllingbit.",
+      "Legg med skjøten ned på rist over en plate.",
+      "Stek i 18–20 minutter til baconen er sprø."
+    ]
+  },
+  {
+    "id": "soyamarinerte-egg-med-ingefar",
+    "title": "Soyamarinerte egg med ingefær",
+    "category": "snacks",
+    "mainProtein": "egg",
+    "minutes": 20,
+    "servings": 3,
+    "tags": [
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "02.001",
+        "qty": 6,
+        "unit": "stk"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.108",
+        "qty": 1,
+        "unit": "ts",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.113",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i ringer"
+      },
+      {
+        "foodId": "08.105",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Kok eggene i 7 minutter og avkjøl dem i isvann.",
+      "Skall eggene.",
+      "Bland soyasaus, 1 dl vann, ingefær og sesamolje.",
+      "Legg eggene i marinaden i minst 2 timer.",
+      "Del i to og strø over vårløk."
+    ]
+  }
+]

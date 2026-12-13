@@ -1,0 +1,1825 @@
+[
+  {
+    "id": "lammebog-rotgronnsaker-rosmarin",
+    "title": "Møre lammebog med rotgrønnsaker og rosmarin",
+    "category": "middag",
+    "mainProtein": "lam",
+    "minutes": 150,
+    "servings": 4,
+    "tags": [
+      "langkok",
+      "ovn",
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.215",
+        "qty": 900,
+        "unit": "g",
+        "note": "i store biter"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 2,
+        "unit": "stk",
+        "note": "i båter"
+      },
+      {
+        "foodId": "06.036",
+        "qty": 300,
+        "unit": "g",
+        "note": "i staver"
+      },
+      {
+        "foodId": "06.049",
+        "qty": 200,
+        "unit": "g",
+        "note": "i biter"
+      },
+      {
+        "foodId": "06.080",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 4,
+        "unit": "fedd",
+        "note": "knust"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.169",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Varm ovnen til 160 grader.",
+      "Brun lammekjøttet i olivenolje i en gryte og ta det opp igjen.",
+      "Fres løk og hvitløk, rør inn tomatpuré og la den steke et minutt.",
+      "Ha i kjøtt, gulrot, pastinakk, rosmarin, salt og kraft.",
+      "Legg lokk på og stek i ovnen i 2 timer til kjøttet faller fra hverandre.",
+      "Smak til og server rett fra gryten."
+    ]
+  },
+  {
+    "id": "ungarsk-storfegulasj-med-potet",
+    "title": "Ungarsk storfegulasj med paprika og potet",
+    "category": "middag",
+    "mainProtein": "storfe",
+    "minutes": 120,
+    "servings": 4,
+    "tags": [
+      "langkok",
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.476",
+        "qty": 800,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 2,
+        "unit": "stk",
+        "note": "grovhakket"
+      },
+      {
+        "foodId": "06.048",
+        "qty": 2,
+        "unit": "stk",
+        "note": "i biter"
+      },
+      {
+        "foodId": "06.164",
+        "qty": 2,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.080",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 1,
+        "unit": "boks"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.004",
+        "qty": 400,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 3,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Brun kjøttet i olivenolje i en stor gryte og ta det opp.",
+      "Fres løk og hvitløk mykt, og rør inn paprikapulver og tomatpuré.",
+      "Ha kjøttet tilbake sammen med hakkede tomater, kraft og salt.",
+      "La småkoke under lokk i 1 time.",
+      "Tilsett paprika og potet, og kok videre i 30 minutter til alt er mørt."
+    ]
+  },
+  {
+    "id": "kyllinglar-sotpotet-rodlok-ovn",
+    "title": "Ovnsbakte kyllinglår med søtpotet og rødløk",
+    "category": "middag",
+    "mainProtein": "kylling",
+    "minutes": 50,
+    "servings": 4,
+    "tags": [
+      "ovn",
+      "uten gluten"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.332",
+        "qty": 900,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.136",
+        "qty": 600,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 2,
+        "unit": "stk",
+        "note": "i båter"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.164",
+        "qty": 2,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 4,
+        "unit": "fedd",
+        "note": "hele"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.172",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Varm ovnen til 220 grader.",
+      "Bland søtpotet, løk og hvitløk med halvparten av oljen og krydderet i en ovnsform.",
+      "Gni kyllinglårene inn med resten av oljen, paprikapulver og salt.",
+      "Legg lårene oppå grønnsakene.",
+      "Stek i ovnen i 35–40 minutter til lårene er gjennomstekt og gylne."
+    ]
+  },
+  {
+    "id": "marokkansk-kalkungryte-couscous",
+    "title": "Marokkansk kalkungryte med couscous",
+    "category": "middag",
+    "mainProtein": "kalkun",
+    "minutes": 60,
+    "servings": 4,
+    "tags": [
+      "rask",
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.239",
+        "qty": 700,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.128",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.036",
+        "qty": 250,
+        "unit": "g",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 1,
+        "unit": "boks"
+      },
+      {
+        "foodId": "06.266",
+        "qty": 2,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.156",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "05.225",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Brun kalkunen i olivenolje i en gryte.",
+      "Ha i løk og gulrot og fres i 3 minutter, og tilsett spisskummen og kanel.",
+      "Hell over hakkede tomater og kraft, og tilsett kikertene.",
+      "La småkoke under lokk i 35 minutter.",
+      "Hell kokende vann over couscousen og la den stå tildekket i 5 minutter.",
+      "Server gryten over couscousen."
+    ]
+  },
+  {
+    "id": "nakkekoteletter-eple-sennep-ovn",
+    "title": "Ovnsbakte nakkekoteletter med eple og sennep",
+    "category": "middag",
+    "mainProtein": "svin",
+    "minutes": 55,
+    "servings": 4,
+    "tags": [
+      "ovn"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.083",
+        "qty": 6,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.758",
+        "qty": 2,
+        "unit": "stk",
+        "note": "i båter"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 2,
+        "unit": "stk",
+        "note": "i båter"
+      },
+      {
+        "foodId": "12.008",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.172",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.004",
+        "qty": 600,
+        "unit": "g",
+        "note": "i båter"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Varm ovnen til 200 grader.",
+      "Bland potet og løk med olje og salt i en stor ovnsform.",
+      "Smør koteletene med sennep og strø over timian.",
+      "Legg koteletter og eplebåter oppå potetene.",
+      "Stek i ovnen i 35–40 minutter til kjøttet er gjennomstekt.",
+      "La stå 5 minutter før servering."
+    ]
+  },
+  {
+    "id": "klassisk-farikal-med-poteter",
+    "title": "Klassisk fårikål med hodekål og poteter",
+    "category": "middag",
+    "mainProtein": "lam",
+    "minutes": 150,
+    "servings": 4,
+    "tags": [
+      "langkok",
+      "uten gluten"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.218",
+        "qty": 1000,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.037",
+        "qty": 800,
+        "unit": "g",
+        "note": "i store biter"
+      },
+      {
+        "foodId": "12.111",
+        "qty": 1,
+        "unit": "ts",
+        "note": "hel"
+      },
+      {
+        "foodId": "05.010",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.004",
+        "qty": 800,
+        "unit": "g"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 2,
+        "unit": "ts"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 3,
+        "unit": "dl"
+      }
+    ],
+    "steps": [
+      "Legg kjøtt og kål lagvis i en stor gryte, og dryss mel, salt og pepper mellom lagene.",
+      "Hell over kraft og litt vann så det nesten dekker.",
+      "Kok opp og la gryten småkoke under lokk i 2 timer.",
+      "Kok potetene mørke i en egen kjele.",
+      "Server fårikålen med poteter og rikelig kraft."
+    ]
+  },
+  {
+    "id": "tomatgryte-steinbit-blaskjell",
+    "title": "Tomatgryte med steinbit og blåskjell",
+    "category": "middag",
+    "mainProtein": "hvitfisk",
+    "minutes": 45,
+    "servings": 4,
+    "tags": [
+      "rask",
+      "uten gluten"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.037",
+        "qty": 600,
+        "unit": "g",
+        "note": "i biter"
+      },
+      {
+        "foodId": "04.053",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 2,
+        "unit": "boks"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.112",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i tynne skiver"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 3,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.004",
+        "qty": 400,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Fres løk, fennikel og hvitløk i olivenolje i en bred gryte.",
+      "Ha i potet, hakkede tomater og kraft, og kok i 15 minutter.",
+      "Legg ned steinbit og blåskjell.",
+      "Sett på lokk og kok i 6–8 minutter til skjellene har åpnet seg.",
+      "Kast skjell som ikke åpner seg, og server."
+    ]
+  },
+  {
+    "id": "butter-chicken-stil-kyllinggryte",
+    "title": "Kyllinggryte med yoghurt, tomat og basmatiris",
+    "category": "middag",
+    "mainProtein": "kylling",
+    "minutes": 50,
+    "servings": 4,
+    "tags": [
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.333",
+        "qty": 800,
+        "unit": "g",
+        "note": "i biter"
+      },
+      {
+        "foodId": "01.334",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "10.131",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.080",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 1,
+        "unit": "boks"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 3,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.108",
+        "qty": 1,
+        "unit": "ss",
+        "note": "revet"
+      },
+      {
+        "foodId": "01.015",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "05.305",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Mariner kyllingen i yoghurt og halvparten av karripastaen i 15 minutter.",
+      "Fres løk, hvitløk og ingefær i olje, og rør inn resten av karripastaen og tomatpuré.",
+      "Ha i kyllingen og hakkede tomater, og la småkoke i 25 minutter.",
+      "Kok risen etter anvisningen på pakken.",
+      "Rør inn fløte og salt i gryten og varm gjennom.",
+      "Server over risen."
+    ]
+  },
+  {
+    "id": "vegetarchili-svarte-bonner-sotpotet",
+    "title": "Vegetarchili med svarte bønner og søtpotet",
+    "category": "middag",
+    "mainProtein": "belgvekster",
+    "minutes": 45,
+    "servings": 4,
+    "tags": [
+      "vegetar",
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.837",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.132",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.133",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.136",
+        "qty": 400,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 1,
+        "unit": "boks"
+      },
+      {
+        "foodId": "x.009",
+        "qty": 1,
+        "unit": "pakke"
+      },
+      {
+        "foodId": "06.080",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 3,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.745",
+        "qty": 100,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Fres løk og hvitløk i olje i en gryte.",
+      "Ha i vegetarisk kjøttdeig og tacokrydder og stek i 5 minutter.",
+      "Tilsett søtpotet, tomatpuré, hakkede tomater og 2 dl vann.",
+      "La småkoke i 15 minutter.",
+      "Ha i bønner og mais og kok i 10 minutter til søtpoteten er mør."
+    ]
+  },
+  {
+    "id": "pastaform-karbonadedeig-mozzarella",
+    "title": "Ovnsbakt pastaform med karbonadedeig og mozzarella",
+    "category": "middag",
+    "mainProtein": "storfe",
+    "minutes": 50,
+    "servings": 4,
+    "tags": [
+      "ovn",
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.126",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "foodId": "05.016",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 2,
+        "unit": "boks"
+      },
+      {
+        "foodId": "01.066",
+        "qty": 2,
+        "unit": "stk",
+        "note": "revet eller i skiver"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 3,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.163",
+        "qty": 2,
+        "unit": "ts"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Varm ovnen til 200 grader og kok pastaen 2 minutter kortere enn anvisningen.",
+      "Brun deigen med løk og hvitløk i olje.",
+      "Tilsett hakkede tomater, oregano og salt, og la småkoke i 10 minutter.",
+      "Bland saus og pasta i en ovnsform og dekk med mozzarella.",
+      "Stek i ovnen i 20 minutter til osten er gyllen."
+    ]
+  },
+  {
+    "id": "gresk-pastaform-lamme-feta",
+    "title": "Gresk pastaform med lammekjøttdeig og feta",
+    "category": "middag",
+    "mainProtein": "lam",
+    "minutes": 60,
+    "servings": 4,
+    "tags": [
+      "ovn"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.479",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "foodId": "05.016",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 1,
+        "unit": "boks"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.156",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "01.188",
+        "qty": 150,
+        "unit": "g",
+        "note": "smuldret"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 3,
+        "unit": "stk"
+      },
+      {
+        "foodId": "01.236",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Varm ovnen til 200 grader og kok pastaen mør.",
+      "Brun lammedeigen med løk og hvitløk, og tilsett tomater, kanel og salt.",
+      "La kjøttsausen småkoke i 15 minutter.",
+      "Pisk sammen egg og melk.",
+      "Legg pasta og kjøttsaus lagvis i en form, strø på feta og hell over eggeblandingen.",
+      "Stek i ovnen i 25 minutter til toppen har stivnet."
+    ]
+  },
+  {
+    "id": "linsegryte-salsiccia-gronnkal",
+    "title": "Linsegryte med salsiccia og grønnkål",
+    "category": "middag",
+    "mainProtein": "blandet",
+    "minutes": 50,
+    "servings": 4,
+    "tags": [
+      "meal prep",
+      "uten gluten"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.364",
+        "qty": 400,
+        "unit": "g",
+        "note": "i biter"
+      },
+      {
+        "foodId": "06.104",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.035",
+        "qty": 200,
+        "unit": "g",
+        "note": "grovhakket"
+      },
+      {
+        "foodId": "06.036",
+        "qty": 200,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 1,
+        "unit": "boks"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 6,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 3,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.172",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Brun salsiccia i olje i en gryte og ta den opp.",
+      "Fres løk, gulrot og hvitløk i samme gryte.",
+      "Ha i linser, tomater, kraft og timian, og kok i 25 minutter.",
+      "Legg salsiccia og grønnkål i gryten og kok videre i 10 minutter til linsene er møre.",
+      "Smak til med salt og pepper."
+    ]
+  },
+  {
+    "id": "toscansk-kyllinggryte-hvite-bonner",
+    "title": "Toscansk kyllinggryte med hvite bønner",
+    "category": "middag",
+    "mainProtein": "kylling",
+    "minutes": 50,
+    "servings": 4,
+    "tags": [
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.332",
+        "qty": 800,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.134",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.103",
+        "qty": 50,
+        "unit": "g",
+        "note": "i strimler"
+      },
+      {
+        "foodId": "06.064",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 4,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.168",
+        "qty": 1,
+        "unit": "ts",
+        "note": "hakket"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Brun kyllinglårene i olje i en gryte og ta dem opp.",
+      "Fres løk og hvitløk, og ha i rosmarin og soltørkede tomater.",
+      "Legg kyllingen tilbake, hell over kraft og la småkoke i 20 minutter.",
+      "Tilsett bønnene og kok i 5 minutter.",
+      "Rør inn spinaten til den faller sammen og smak til med salt."
+    ]
+  },
+  {
+    "id": "svinegryte-paprika-kikerter-ris",
+    "title": "Svinegryte med paprika og kikerter",
+    "category": "middag",
+    "mainProtein": "svin",
+    "minutes": 60,
+    "servings": 4,
+    "tags": [
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.209",
+        "qty": 700,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.128",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.048",
+        "qty": 2,
+        "unit": "stk",
+        "note": "i biter"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 1,
+        "unit": "boks"
+      },
+      {
+        "foodId": "06.164",
+        "qty": 2,
+        "unit": "ts"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "05.212",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 3,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Brun svinekjøttet i olje i en gryte og ta det opp.",
+      "Fres løk, paprika og hvitløk med paprikapulver.",
+      "Ha kjøttet tilbake sammen med tomater, kraft og kikerter.",
+      "La småkoke under lokk i 30 minutter.",
+      "Kok risen etter anvisningen på pakken og server til gryten."
+    ]
+  },
+  {
+    "id": "fransk-storfegryte-sopp-timian",
+    "title": "Fransk storfegryte med sopp og timian",
+    "category": "middag",
+    "mainProtein": "storfe",
+    "minutes": 150,
+    "servings": 4,
+    "tags": [
+      "langkok"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.476",
+        "qty": 800,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.062",
+        "qty": 300,
+        "unit": "g",
+        "note": "halverte"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 2,
+        "unit": "stk",
+        "note": "i båter"
+      },
+      {
+        "foodId": "06.036",
+        "qty": 300,
+        "unit": "g",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.080",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.172",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.177",
+        "qty": 1,
+        "unit": "klype"
+      },
+      {
+        "foodId": "05.010",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 4,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.004",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Vend kjøttet i mel og brun det i olje i en gryte.",
+      "Fres løk og sopp i samme gryte og rør inn tomatpuré.",
+      "Ha kjøttet tilbake med gulrot, timian, laurbær og kraft.",
+      "La småkoke under lokk i 2 timer.",
+      "Kok potetene og server dem med gryten."
+    ]
+  },
+  {
+    "id": "bogstek-i-ovn-sennep-lok",
+    "title": "Bogstek i ovn med sennep og løk",
+    "category": "middag",
+    "mainProtein": "storfe",
+    "minutes": 200,
+    "servings": 4,
+    "tags": [
+      "langkok",
+      "ovn"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.221",
+        "qty": 1000,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 3,
+        "unit": "stk",
+        "note": "i båter"
+      },
+      {
+        "foodId": "12.008",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.036",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.177",
+        "qty": 1,
+        "unit": "klype"
+      },
+      {
+        "foodId": "06.169",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 2,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Varm ovnen til 150 grader.",
+      "Brun steken på alle sider i olje og salt den.",
+      "Legg løk og gulrot i en gryte, og legg steken oppå.",
+      "Smør steken med sennep, og tilsett kraft, laurbær og rosmarin.",
+      "Stek tildekket i ovnen i 3 timer til kjøttet er mørt.",
+      "Skjær opp og server med kraften fra gryten."
+    ]
+  },
+  {
+    "id": "helstekt-kylling-sitron-timian-poteter",
+    "title": "Helstekt kylling med sitron, timian og poteter",
+    "category": "middag",
+    "mainProtein": "kylling",
+    "minutes": 100,
+    "servings": 4,
+    "tags": [
+      "ovn",
+      "uten gluten"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.006",
+        "qty": 1400,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.550",
+        "qty": 1,
+        "unit": "stk",
+        "note": "delt"
+      },
+      {
+        "foodId": "06.171",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.004",
+        "qty": 800,
+        "unit": "g",
+        "note": "delt"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 1,
+        "unit": "stk",
+        "note": "delt i to"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 2,
+        "unit": "ts"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 30,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Varm ovnen til 200 grader.",
+      "Gni kyllingen med smør, salt og timian og legg sitron og hvitløk i buken.",
+      "Legg kyllingen i en ovnsform og potetene rundt, og drypp olje over potetene.",
+      "Stek i ovnen i 75–90 minutter til kjøttet er gjennomstekt.",
+      "La kyllingen hvile 10 minutter før du skjærer den."
+    ]
+  },
+  {
+    "id": "hyseform-purre-potet",
+    "title": "Hyseform med purre og potet",
+    "category": "middag",
+    "mainProtein": "hvitfisk",
+    "minutes": 55,
+    "servings": 4,
+    "tags": [
+      "ovn"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.110",
+        "qty": 700,
+        "unit": "g",
+        "note": "i biter"
+      },
+      {
+        "foodId": "06.284",
+        "qty": 300,
+        "unit": "g",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.004",
+        "qty": 600,
+        "unit": "g",
+        "note": "i tynne skiver"
+      },
+      {
+        "foodId": "01.015",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "01.219",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "12.008",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.120",
+        "qty": 2,
+        "unit": "ss",
+        "note": "hakket"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Varm ovnen til 200 grader.",
+      "Legg potetskiver og purre lagvis i en smurt form.",
+      "Bland fløte, sennep, dill og salt, og hell halvparten over.",
+      "Legg hysen oppå, hell over resten av fløtesausen og strø på ost.",
+      "Stek i ovnen i 35–40 minutter til potetene er møre."
+    ]
+  },
+  {
+    "id": "rekegryte-kokos-tomat-karri",
+    "title": "Rekegryte med kokos, tomat og karri",
+    "category": "middag",
+    "mainProtein": "skalldyr",
+    "minutes": 35,
+    "servings": 4,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.387",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.780",
+        "qty": 4,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 1,
+        "unit": "boks"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 3,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.108",
+        "qty": 1,
+        "unit": "ss",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.158",
+        "qty": 2,
+        "unit": "ts"
+      },
+      {
+        "foodId": "05.305",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.121",
+        "qty": 2,
+        "unit": "ss",
+        "note": "hakket"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Kok risen etter anvisningen på pakken.",
+      "Fres løk, hvitløk og ingefær i olje i en gryte, og ha i karri.",
+      "Hell over tomater og kokosmelk og la småkoke i 15 minutter.",
+      "Legg i rekene og varm dem i 3 minutter.",
+      "Strø over koriander og server med risen."
+    ]
+  },
+  {
+    "id": "rod-linsegryte-kikerter-feta",
+    "title": "Krydret linsegryte med kikerter og feta",
+    "category": "middag",
+    "mainProtein": "belgvekster",
+    "minutes": 40,
+    "servings": 3,
+    "tags": [
+      "vegetar",
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.184",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.128",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.188",
+        "qty": 150,
+        "unit": "g",
+        "note": "smuldret"
+      },
+      {
+        "foodId": "01.334",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.036",
+        "qty": 200,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 1,
+        "unit": "boks"
+      },
+      {
+        "foodId": "06.266",
+        "qty": 2,
+        "unit": "ts"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 6,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 3,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Fres løk, gulrot og hvitløk i olje og tilsett spisskummen.",
+      "Ha i linser, tomater og kraft og kok i 20 minutter.",
+      "Tilsett kikertene og kok i 5 minutter til linsene er møre.",
+      "Server med smuldret feta og en klatt yoghurt."
+    ]
+  },
+  {
+    "id": "koreansk-tofugryte-gochujang-sopp",
+    "title": "Koreansk tofugryte med gochujang og sopp",
+    "category": "middag",
+    "mainProtein": "tofu",
+    "minutes": 30,
+    "servings": 3,
+    "tags": [
+      "rask",
+      "vegetar"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.704",
+        "qty": 800,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "x.005",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.062",
+        "qty": 200,
+        "unit": "g",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.113",
+        "qty": 3,
+        "unit": "stk",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 6,
+        "unit": "dl"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 3,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "05.306",
+        "qty": 3,
+        "unit": "dl"
+      }
+    ],
+    "steps": [
+      "Kok risen etter anvisningen på pakken.",
+      "Kok opp kraft med gochujang, soyasaus og hvitløk i en gryte.",
+      "Ha i sopp og tofu og la småkoke i 10 minutter.",
+      "Knekk eggene oppi og la dem stivne i 3 minutter.",
+      "Strø over vårløk og server med risen."
+    ]
+  },
+  {
+    "id": "ovnsform-halloumi-blomkal-kikerter",
+    "title": "Ovnsform med halloumi, blomkål og kikerter",
+    "category": "middag",
+    "mainProtein": "meieri",
+    "minutes": 40,
+    "servings": 3,
+    "tags": [
+      "ovn",
+      "vegetar",
+      "uten gluten"
+    ],
+    "ingredients": [
+      {
+        "foodId": "01.270",
+        "qty": 400,
+        "unit": "g",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.016",
+        "qty": 700,
+        "unit": "g",
+        "note": "i buketter"
+      },
+      {
+        "foodId": "06.128",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.752",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i båter"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.266",
+        "qty": 2,
+        "unit": "ts"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Varm ovnen til 220 grader.",
+      "Bland blomkål, kikerter, løk, tomater, olje og krydder i en stor form.",
+      "Stek i 20 minutter.",
+      "Legg halloumiskivene oppå og stek i 12–15 minutter til de er gylne.",
+      "Server rett fra formen."
+    ]
+  },
+  {
+    "id": "soyabrasert-svinemorbrad-pak-choi",
+    "title": "Soyabrasert svinemørbrad med ingefær og pak choi",
+    "category": "middag",
+    "mainProtein": "svin",
+    "minutes": 90,
+    "servings": 4,
+    "tags": [
+      "langkok"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.086",
+        "qty": 800,
+        "unit": "g"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "09.001",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.108",
+        "qty": 1,
+        "unit": "ss",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 4,
+        "unit": "fedd",
+        "note": "knust"
+      },
+      {
+        "foodId": "06.113",
+        "qty": 3,
+        "unit": "stk",
+        "note": "i biter"
+      },
+      {
+        "foodId": "06.175",
+        "qty": 300,
+        "unit": "g",
+        "note": "delt"
+      },
+      {
+        "foodId": "05.306",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "08.105",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Brun svinemørbraden på alle sider i en gryte.",
+      "Tilsett soyasaus, sukker, ingefær, hvitløk, vårløk og 4 dl vann.",
+      "Kok opp og la småkoke under lokk i 60 minutter.",
+      "Kok risen etter anvisningen på pakken.",
+      "Ha pak choi i gryten de siste 3 minuttene.",
+      "Skjær kjøttet i skiver og server med ris, pak choi og kraft."
+    ]
+  },
+  {
+    "id": "ovnsbakt-kyllingris-paprika-erter",
+    "title": "Ovnsbakt kyllingris med paprika og erter",
+    "category": "middag",
+    "mainProtein": "kylling",
+    "minutes": 55,
+    "servings": 4,
+    "tags": [
+      "ovn",
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.205",
+        "qty": 600,
+        "unit": "g",
+        "note": "i biter"
+      },
+      {
+        "foodId": "05.212",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.027",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.048",
+        "qty": 2,
+        "unit": "stk",
+        "note": "i strimler"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "hakket"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 6,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.164",
+        "qty": 2,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Varm ovnen til 200 grader.",
+      "Bland ris, løk, hvitløk, paprika, paprikapulver og salt i en stor form.",
+      "Hell over kokende kraft og legg kyllingbitene oppå.",
+      "Dekk med folie og stek i 35 minutter.",
+      "Rør inn erter og stek uten folie i 10 minutter til risen har sugd opp væsken."
+    ]
+  },
+  {
+    "id": "svartbonnegryte-chorizo-svinefilet",
+    "title": "Svartbønnegryte med chorizo og svinefilet",
+    "category": "middag",
+    "mainProtein": "blandet",
+    "minutes": 60,
+    "servings": 4,
+    "tags": [
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.132",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "foodId": "03.363",
+        "qty": 200,
+        "unit": "g",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "03.209",
+        "qty": 400,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.088",
+        "qty": 2,
+        "unit": "stk",
+        "note": "i biter"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 3,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.266",
+        "qty": 2,
+        "unit": "ts"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 4,
+        "unit": "dl"
+      },
+      {
+        "foodId": "05.212",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Stek chorizo og svinekjøtt i olje i en gryte til de har fått farge.",
+      "Ha i løk, paprika, hvitløk og spisskummen og fres i 3 minutter.",
+      "Tilsett bønner og kraft, og la småkoke under lokk i 30 minutter.",
+      "Kok risen etter anvisningen på pakken.",
+      "Server gryten over risen."
+    ]
+  }
+]

@@ -1,0 +1,1535 @@
+[
+  {
+    "id": "tofuwok-med-brokkoli-og-cashew",
+    "title": "Tofuwok med brokkoli og cashew",
+    "category": "middag",
+    "mainProtein": "tofu",
+    "minutes": 25,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "vegetar"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.704",
+        "qty": 400,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.018",
+        "qty": 300,
+        "unit": "g",
+        "note": "i buketter"
+      },
+      {
+        "foodId": "06.582",
+        "qty": 0.7,
+        "unit": "dl"
+      },
+      {
+        "foodId": "05.306",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.108",
+        "qty": 1,
+        "unit": "ss",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 3,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "08.105",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Kok jasminrisen etter anvisningen på pakken.",
+      "Tørk tofuen godt og stek den gyllen i sesamolje på høy varme i 6–8 minutter.",
+      "Tilsett brokkoli, ingefær og hvitløk, og wok i 4 minutter.",
+      "Hell over soyasaus og cashewnøtter, og rør godt.",
+      "Server wokken over risen."
+    ]
+  },
+  {
+    "id": "roed-linsedal-med-paneer",
+    "title": "Rød linsedal med paneer",
+    "category": "middag",
+    "mainProtein": "belgvekster",
+    "minutes": 35,
+    "servings": 2,
+    "tags": [
+      "vegetar",
+      "indisk"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.184",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "01.301",
+        "qty": 200,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 1,
+        "unit": "boks"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 3,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.158",
+        "qty": 2,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.780",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.064",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Fres løk og hvitløk i rapsolje i 4 minutter, og rør inn karri.",
+      "Tilsett linser, hakkede tomater, kokosmelk og 2 dl vann.",
+      "Kok under lokk i 18–20 minutter til linsene er møre.",
+      "Stek paneeren gyllen i en tørr panne.",
+      "Rør spinat og paneer inn i dalen og la den trekke i 2 minutter."
+    ]
+  },
+  {
+    "id": "eggerore-burritoer-med-svarte-bonner",
+    "title": "Burritoer med eggerøre og svarte bønner",
+    "category": "middag",
+    "mainProtein": "egg",
+    "minutes": 20,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "meksikansk",
+      "vegetar"
+    ],
+    "ingredients": [
+      {
+        "foodId": "x.007",
+        "qty": 4,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.132",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 4,
+        "unit": "stk"
+      },
+      {
+        "foodId": "01.219",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.202",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "x.009",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Varm bønnene i en kjele med tacokrydder og litt vann i 5 minutter.",
+      "Pisk eggene og lag eggerøre i rapsolje på middels varme.",
+      "Varm tortillaene kort i en tørr panne.",
+      "Fyll med bønner, eggerøre, revet ost og salsa.",
+      "Rull sammen og server."
+    ]
+  },
+  {
+    "id": "halloumi-med-kikertsalat",
+    "title": "Halloumi med kikertsalat og sitron",
+    "category": "middag",
+    "mainProtein": "meieri",
+    "minutes": 20,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "uten gluten",
+      "vegetar"
+    ],
+    "ingredients": [
+      {
+        "foodId": "01.270",
+        "qty": 250,
+        "unit": "g",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.128",
+        "qty": 2.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.010",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.069",
+        "qty": 2,
+        "unit": "stk",
+        "note": "i båter"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "tynt skåret"
+      },
+      {
+        "foodId": "06.050",
+        "qty": 0.5,
+        "unit": "dl",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.729",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Bland kikerter, agurk, tomat, løk og persille i en bolle.",
+      "Rør sammen sitronsaft og olivenolje, og vend inn i salaten.",
+      "Stek halloumiskivene gyllene i en tørr panne, 2 minutter på hver side.",
+      "Server den varme halloumien på salaten."
+    ]
+  },
+  {
+    "id": "ovnsbakte-egg-med-spinat-og-ricotta",
+    "title": "Ovnsbakte egg med spinat og ricotta",
+    "category": "middag",
+    "mainProtein": "egg",
+    "minutes": 30,
+    "servings": 2,
+    "tags": [
+      "ovn",
+      "vegetar"
+    ],
+    "ingredients": [
+      {
+        "foodId": "02.001",
+        "qty": 6,
+        "unit": "stk"
+      },
+      {
+        "foodId": "01.266",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.065",
+        "qty": 300,
+        "unit": "g",
+        "note": "tint og presset tørr"
+      },
+      {
+        "foodId": "01.200",
+        "qty": 40,
+        "unit": "g",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.161",
+        "qty": 1,
+        "unit": "klype"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 200 grader.",
+      "Bland spinat, ricotta, hvitløk, muskat og halvparten av parmesanen.",
+      "Fordel blandingen i en smurt ildfast form og lag seks hull.",
+      "Knekk et egg i hvert hull og strø over resten av parmesanen.",
+      "Stek i 12–15 minutter til eggehvitene er stivnet."
+    ]
+  },
+  {
+    "id": "linsebolognese-med-proteinpasta-og-parmesan",
+    "title": "Linsebolognese med proteinpasta",
+    "category": "middag",
+    "mainProtein": "belgvekster",
+    "minutes": 40,
+    "servings": 2,
+    "tags": [
+      "vegetar",
+      "italiensk"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.104",
+        "qty": 1.8,
+        "unit": "dl"
+      },
+      {
+        "foodId": "x.003",
+        "qty": 160,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 1,
+        "unit": "boks"
+      },
+      {
+        "foodId": "06.036",
+        "qty": 1,
+        "unit": "stk",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.163",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "01.200",
+        "qty": 40,
+        "unit": "g",
+        "note": "revet"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Kok linsene i usaltet vann i 20 minutter, og hell av vannet.",
+      "Fres løk, gulrot og hvitløk i olivenolje i 5 minutter.",
+      "Tilsett linser, tomater og oregano, og la det putre i 10 minutter.",
+      "Kok proteinpastaen etter anvisningen.",
+      "Vend pastaen i sausen og server med parmesan."
+    ]
+  },
+  {
+    "id": "tempeh-tacos-med-avokado",
+    "title": "Tempeh-tacos med avokado og lime",
+    "category": "middag",
+    "mainProtein": "tofu",
+    "minutes": 25,
+    "servings": 2,
+    "tags": [
+      "meksikansk",
+      "vegetar"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.685",
+        "qty": 300,
+        "unit": "g",
+        "note": "smuldret"
+      },
+      {
+        "foodId": "05.382",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.524",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "x.009",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "01.219",
+        "qty": 0.8,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.202",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.603",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Smuldre tempehen og stek den sprø i rapsolje i 6–8 minutter.",
+      "Rør inn tacokrydder og 1 dl vann, og la det koke inn.",
+      "Mos avokadoen med limesaft.",
+      "Varm tacoskjellene i ovnen.",
+      "Fyll skjellene med tempeh, avokado, ost og salsa."
+    ]
+  },
+  {
+    "id": "gul-tofuscramble-med-svarte-bonner",
+    "title": "Gul tofuscramble med svarte bønner og ris",
+    "category": "middag",
+    "mainProtein": "tofu",
+    "minutes": 20,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "vegetar"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.704",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.132",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "05.212",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.153",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.048",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "hakket"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Kok risen etter anvisningen.",
+      "Fres løk og paprika i rapsolje i 4 minutter.",
+      "Smuldre tofuen i pannen og rør inn gurkemeie og soyasaus.",
+      "Stek i 5 minutter og tilsett bønnene.",
+      "Server scrambleen over risen."
+    ]
+  },
+  {
+    "id": "paneer-tikka-med-basmatiris-og-raita",
+    "title": "Paneer tikka med basmatiris og raita",
+    "category": "middag",
+    "mainProtein": "meieri",
+    "minutes": 35,
+    "servings": 3,
+    "tags": [
+      "indisk",
+      "vegetar"
+    ],
+    "ingredients": [
+      {
+        "foodId": "01.301",
+        "qty": 300,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "01.334",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.158",
+        "qty": 2,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.164",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 3,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "05.305",
+        "qty": 2.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.010",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.729",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Bland halvparten av yoghurten med karri, paprikapulver, hvitløk og sitronsaft.",
+      "Vend paneerterningene i marinaden og la dem stå i 15 minutter.",
+      "Kok basmatirisen etter anvisningen.",
+      "Bland resten av yoghurten med revet agurk til raita.",
+      "Stek paneeren gyllen i rapsolje, eller grill den i ovnen i 10 minutter.",
+      "Server med ris og raita."
+    ]
+  },
+  {
+    "id": "kikertpannekake-med-feta-og-spinat",
+    "title": "Kikertpannekake med feta og spinat",
+    "category": "middag",
+    "mainProtein": "belgvekster",
+    "minutes": 25,
+    "servings": 2,
+    "tags": [
+      "uten gluten",
+      "vegetar"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.383",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "01.188",
+        "qty": 150,
+        "unit": "g",
+        "note": "smuldret"
+      },
+      {
+        "foodId": "06.064",
+        "qty": 80,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.069",
+        "qty": 2,
+        "unit": "stk",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.163",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 2,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Rør kikertmel, egg, oregano og 4 dl vann til en jevn røre.",
+      "Stek tynne pannekaker i olivenolje, 2–3 minutter på hver side.",
+      "Legg spinat, tomat og feta på pannekakene.",
+      "Brett sammen og server med en gang."
+    ]
+  },
+  {
+    "id": "linsesuppe-med-stekt-halloumi",
+    "title": "Krydret linsesuppe med stekt halloumi",
+    "category": "middag",
+    "mainProtein": "belgvekster",
+    "minutes": 35,
+    "servings": 2,
+    "tags": [
+      "vegetar",
+      "langkok"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.184",
+        "qty": 2.3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "01.270",
+        "qty": 150,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.036",
+        "qty": 2,
+        "unit": "stk",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.080",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.266",
+        "qty": 2,
+        "unit": "ts"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 6,
+        "unit": "dl"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Fres løk og gulrot i olivenolje i 4 minutter.",
+      "Rør inn tomatpuré og spisskummen.",
+      "Tilsett linser og kraft, og kok i 20 minutter.",
+      "Stek halloumien sprø i en tørr panne.",
+      "Server suppen med halloumi på toppen."
+    ]
+  },
+  {
+    "id": "stekt-ris-med-tofu-og-egg",
+    "title": "Stekt ris med tofu og egg",
+    "category": "middag",
+    "mainProtein": "tofu",
+    "minutes": 20,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "vegetar"
+    ],
+    "ingredients": [
+      {
+        "foodId": "05.254",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.704",
+        "qty": 200,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 4,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.027",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.036",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.105",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Stek tofuen gyllen i sesamolje, og ta den ut.",
+      "Stek gulrot og erter i 3 minutter.",
+      "Ha i risen og stek på høy varme i 4 minutter.",
+      "Skyv risen til siden og lag eggerøre i pannen.",
+      "Bland alt sammen med tofu og soyasaus."
+    ]
+  },
+  {
+    "id": "svartbonneburger-med-cheddar",
+    "title": "Svartbønneburger med cheddar",
+    "category": "middag",
+    "mainProtein": "belgvekster",
+    "minutes": 30,
+    "servings": 2,
+    "tags": [
+      "vegetar",
+      "ovn"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.132",
+        "qty": 400,
+        "unit": "g",
+        "note": "avrent og moset"
+      },
+      {
+        "foodId": "05.003",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "01.027",
+        "qty": 80,
+        "unit": "g",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "05.061",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.059",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.069",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "x.009",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Mos bønnene grovt og bland med havregryn, egg og tacokrydder.",
+      "Form to store burgere og la dem hvile i 10 minutter.",
+      "Stek burgerne i rapsolje i 4 minutter på hver side.",
+      "Legg på cheddar mot slutten så den smelter.",
+      "Server i brød med salat og tomat."
+    ]
+  },
+  {
+    "id": "spinatpai-med-feta-og-egg",
+    "title": "Spinatpai med feta og egg",
+    "category": "middag",
+    "mainProtein": "egg",
+    "minutes": 45,
+    "servings": 3,
+    "tags": [
+      "ovn",
+      "vegetar"
+    ],
+    "ingredients": [
+      {
+        "foodId": "10.132",
+        "qty": 4,
+        "unit": "stk"
+      },
+      {
+        "foodId": "01.188",
+        "qty": 200,
+        "unit": "g",
+        "note": "smuldret"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 4,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.065",
+        "qty": 400,
+        "unit": "g",
+        "note": "tint og presset tørr"
+      },
+      {
+        "foodId": "01.028",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "hakket"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 2,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 190 grader.",
+      "Pensle filodeigen med olivenolje og legg lagvis i en form.",
+      "Fres løken og bland med spinat, feta og cottage cheese.",
+      "Pisk inn eggene og hell fyllet over deigen.",
+      "Stek i 25–30 minutter til pien er gylden og fast."
+    ]
+  },
+  {
+    "id": "proteinpasta-med-pesto-hvite-bonner-og-mozzarella",
+    "title": "Proteinpasta med pesto, hvite bønner og mozzarella",
+    "category": "middag",
+    "mainProtein": "blandet",
+    "minutes": 20,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "italiensk",
+      "vegetar"
+    ],
+    "ingredients": [
+      {
+        "foodId": "x.003",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.134",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.144",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.752",
+        "qty": 150,
+        "unit": "g",
+        "note": "halverte"
+      },
+      {
+        "foodId": "01.138",
+        "qty": 100,
+        "unit": "g",
+        "note": "i biter"
+      }
+    ],
+    "steps": [
+      "Kok pastaen etter anvisningen, og spar litt kokevann.",
+      "Varm bønner og cherrytomater i en panne i 4 minutter.",
+      "Vend pastaen i pannen sammen med pesto og litt kokevann.",
+      "Rør inn mozzarellaen like før servering."
+    ]
+  },
+  {
+    "id": "eggekarri-med-roede-linser",
+    "title": "Eggekarri med røde linser",
+    "category": "middag",
+    "mainProtein": "egg",
+    "minutes": 30,
+    "servings": 2,
+    "tags": [
+      "indisk",
+      "vegetar"
+    ],
+    "ingredients": [
+      {
+        "foodId": "02.001",
+        "qty": 6,
+        "unit": "stk",
+        "note": "hardkokt"
+      },
+      {
+        "foodId": "06.184",
+        "qty": 1.8,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 1,
+        "unit": "boks"
+      },
+      {
+        "foodId": "06.158",
+        "qty": 2,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.780",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Hardkok eggene i 9 minutter, kjøl dem og del dem i to.",
+      "Fres løk og hvitløk med karri i rapsolje.",
+      "Tilsett linser, tomater, kokosmelk og 2 dl vann, og kok i 15 minutter.",
+      "Legg eggene i karrien og varm dem i 3 minutter."
+    ]
+  },
+  {
+    "id": "tofu-satay-med-hvetenudler-og-kinakal",
+    "title": "Tofu-satay med hvetenudler og kinakål",
+    "category": "middag",
+    "mainProtein": "tofu",
+    "minutes": 30,
+    "servings": 2,
+    "tags": [
+      "asiatisk",
+      "vegetar"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.704",
+        "qty": 400,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.559",
+        "qty": 4,
+        "unit": "ss"
+      },
+      {
+        "foodId": "05.222",
+        "qty": 2,
+        "unit": "pakke"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.603",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.040",
+        "qty": 150,
+        "unit": "g",
+        "note": "strimlet"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Rør peanøttsmør, soyasaus, limesaft og 1 dl varmt vann til en saus.",
+      "Stek tofuen gyllen i rapsolje i 8 minutter.",
+      "Kok nudlene etter anvisningen.",
+      "Vend nudler og kinakål med halvparten av sausen.",
+      "Server med tofu og resten av sausen over."
+    ]
+  },
+  {
+    "id": "hvite-bonner-i-ovn-med-feta-og-tomat",
+    "title": "Hvite bønner i ovn med feta og tomat",
+    "category": "middag",
+    "mainProtein": "belgvekster",
+    "minutes": 40,
+    "servings": 2,
+    "tags": [
+      "ovn",
+      "vegetar"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.134",
+        "qty": 7,
+        "unit": "dl"
+      },
+      {
+        "foodId": "01.188",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 1,
+        "unit": "boks"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 3,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.163",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 2,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 200 grader.",
+      "Bland bønner, tomater, løk, hvitløk, oregano og olivenolje i en form.",
+      "Legg fetaen i biter over toppen.",
+      "Stek i 25 minutter til det bobler og fetaen er gyllen."
+    ]
+  },
+  {
+    "id": "quinoagryte-med-kidneybonner-og-cheddar",
+    "title": "Quinoagryte med kidneybønner og cheddar",
+    "category": "middag",
+    "mainProtein": "belgvekster",
+    "minutes": 30,
+    "servings": 2,
+    "tags": [
+      "vegetar"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.663",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.133",
+        "qty": 4.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "01.027",
+        "qty": 120,
+        "unit": "g",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.736",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.048",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 1,
+        "unit": "boks"
+      },
+      {
+        "foodId": "x.009",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "hakket"
+      }
+    ],
+    "steps": [
+      "Skyll quinoaen og kok den i 2,5 dl vann i 12 minutter.",
+      "Fres løk og paprika i en gryte.",
+      "Tilsett tomater, bønner, mais og tacokrydder, og la det putre i 10 minutter.",
+      "Rør inn quinoaen.",
+      "Strø over cheddar og la den smelte under lokk."
+    ]
+  },
+  {
+    "id": "ovnsbakt-aubergine-med-linser-og-mozzarella",
+    "title": "Ovnsbakt aubergine med linser og mozzarella",
+    "category": "middag",
+    "mainProtein": "belgvekster",
+    "minutes": 45,
+    "servings": 2,
+    "tags": [
+      "ovn",
+      "vegetar"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.015",
+        "qty": 2,
+        "unit": "stk",
+        "note": "halvert på langs"
+      },
+      {
+        "foodId": "06.130",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.138",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 1,
+        "unit": "boks"
+      },
+      {
+        "foodId": "01.200",
+        "qty": 30,
+        "unit": "g",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 2,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 200 grader.",
+      "Pensle aubergine med olivenolje og stek i 20 minutter.",
+      "Varm linser, tomater og hvitløk i en kjele i 8 minutter.",
+      "Fordel linsefyllet i aubergineskålene.",
+      "Legg mozzarella og parmesan på toppen og stek i 10 minutter."
+    ]
+  },
+  {
+    "id": "grillet-halloumi-med-bulgur-og-linser",
+    "title": "Grillet halloumi med bulgur og linser",
+    "category": "middag",
+    "mainProtein": "meieri",
+    "minutes": 25,
+    "servings": 2,
+    "tags": [
+      "vegetar"
+    ],
+    "ingredients": [
+      {
+        "foodId": "01.270",
+        "qty": 200,
+        "unit": "g",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "05.233",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.130",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.010",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.050",
+        "qty": 0.5,
+        "unit": "dl",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.729",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Kok bulguren etter anvisningen og la den avkjøles litt.",
+      "Bland bulgur, linser, agurk og persille.",
+      "Vend inn sitronsaft og olivenolje.",
+      "Grill eller stek halloumien gyllen i 2 minutter på hver side.",
+      "Server halloumien over bulgursalaten."
+    ]
+  },
+  {
+    "id": "vegetarchili-med-veggiedeig-og-svarte-bonner",
+    "title": "Vegetarchili med veggiedeig og svarte bønner",
+    "category": "middag",
+    "mainProtein": "belgvekster",
+    "minutes": 35,
+    "servings": 3,
+    "tags": [
+      "meal prep",
+      "vegetar"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.837",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.132",
+        "qty": 2.8,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 1,
+        "unit": "boks"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "hakket"
+      },
+      {
+        "foodId": "x.009",
+        "qty": 1.5,
+        "unit": "ss"
+      },
+      {
+        "foodId": "05.212",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Fres løken i rapsolje og brun veggiedeigen i 5 minutter.",
+      "Rør inn tacokrydder, tomater og bønner.",
+      "La chilien putre i 20 minutter, og tilsett vann ved behov.",
+      "Kok risen etter anvisningen og server."
+    ]
+  },
+  {
+    "id": "masala-omelett-med-paneer-og-erter",
+    "title": "Masala-omelett med paneer og erter",
+    "category": "middag",
+    "mainProtein": "egg",
+    "minutes": 20,
+    "servings": 2,
+    "tags": [
+      "rask",
+      "indisk",
+      "vegetar"
+    ],
+    "ingredients": [
+      {
+        "foodId": "02.001",
+        "qty": 6,
+        "unit": "stk"
+      },
+      {
+        "foodId": "01.301",
+        "qty": 150,
+        "unit": "g",
+        "note": "smuldret"
+      },
+      {
+        "foodId": "06.027",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.158",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.115",
+        "qty": 1,
+        "unit": "stk",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "05.188",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Fres løk og chili i rapsolje i 3 minutter.",
+      "Pisk eggene med karri og hell dem i pannen.",
+      "Strø paneer og erter over, og stek under lokk på lav varme i 6 minutter.",
+      "Varm pitabrødet og server omeletten i skiver."
+    ]
+  },
+  {
+    "id": "tempeh-i-hoisin-med-pak-choi-og-ris",
+    "title": "Tempeh i hoisin med pak choi og ris",
+    "category": "middag",
+    "mainProtein": "tofu",
+    "minutes": 25,
+    "servings": 2,
+    "tags": [
+      "asiatisk",
+      "vegetar"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.685",
+        "qty": 300,
+        "unit": "g",
+        "note": "i strimler"
+      },
+      {
+        "foodId": "06.175",
+        "qty": 300,
+        "unit": "g",
+        "note": "delt"
+      },
+      {
+        "foodId": "10.197",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "05.212",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.108",
+        "qty": 1,
+        "unit": "ss",
+        "note": "revet"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Kok risen etter anvisningen.",
+      "Stek tempehen gyllen i rapsolje i 6 minutter.",
+      "Tilsett pak choi og ingefær, og stek i 3 minutter.",
+      "Hell over hoisin og soyasaus og rør godt.",
+      "Server over risen."
+    ]
+  },
+  {
+    "id": "blomkalgrateng-med-kikerter-og-ost",
+    "title": "Blomkålgrateng med kikerter og ost",
+    "category": "middag",
+    "mainProtein": "meieri",
+    "minutes": 45,
+    "servings": 3,
+    "tags": [
+      "ovn",
+      "vegetar"
+    ],
+    "ingredients": [
+      {
+        "foodId": "06.016",
+        "qty": 600,
+        "unit": "g",
+        "note": "i buketter"
+      },
+      {
+        "foodId": "06.128",
+        "qty": 4,
+        "unit": "dl"
+      },
+      {
+        "foodId": "01.219",
+        "qty": 150,
+        "unit": "g",
+        "note": "revet"
+      },
+      {
+        "foodId": "01.028",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.164",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 200 grader.",
+      "Kok blomkålen i 5 minutter og la den dryppe av.",
+      "Bland cottage cheese, egg, hvitløk, paprikapulver og halvparten av osten.",
+      "Legg blomkål og kikerter i en form og hell blandingen over.",
+      "Strø over resten av osten og stek i 25 minutter."
+    ]
+  }
+]
