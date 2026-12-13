@@ -1,0 +1,413 @@
+@import '@fontsource-variable/schibsted-grotesk';
+
+/*
+ * Matapp – emaljekjøkken.
+ * Fargene er hentet fra norsk emaljeservise: kjølig hvit emalje, blekkblå kant,
+ * og klare emaljefarger som bare brukes til å merke hovedproteinet.
+ * Det ene dristige elementet er proteinbåndet per dag.
+ */
+:root {
+  --font: 'Schibsted Grotesk Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --paper: #f2f4f3;
+  --surface: #ffffff;
+  --ink: #1b2a47;
+  --ink-soft: #4a5672;
+  --muted: #6b7489;
+  --line: #d9dee3;
+  --cobalt: #2a4fd6;
+  --cobalt-press: #1f3eb0;
+  --saffron: #f2a814;
+  --ok: #2e8a57;
+  --danger: #b8382a;
+
+  /* Emaljefarger per hovedprotein */
+  --p-kylling: #f2c230;
+  --p-kalkun: #e9a23b;
+  --p-storfe: #b8382a;
+  --p-svin: #e27d86;
+  --p-lam: #8a5a44;
+  --p-laks: #f07a4f;
+  --p-hvitfisk: #2a9d9b;
+  --p-skalldyr: #3c7dc4;
+  --p-egg: #f5d76e;
+  --p-meieri: #a9c6e8;
+  --p-belgvekster: #6f9a3e;
+  --p-tofu: #a6c48a;
+  --p-blandet: #8e97ab;
+
+  --radius-s: 8px;
+  --radius-m: 14px;
+  --radius-l: 22px;
+
+  --step--1: 0.8125rem;
+  --step-0: 1rem;
+  --step-1: 1.1875rem;
+  --step-2: 1.5rem;
+  --step-3: 2.125rem;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+
+  --tabbar-h: 56px;
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-top: env(safe-area-inset-top, 0px);
+
+  color-scheme: light;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: var(--step-0);
+  line-height: 1.45;
+  font-variant-numeric: tabular-nums;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  line-height: 1.15;
+  font-weight: 700;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid var(--cobalt);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+/* ---------- Skall ---------- */
+
+.app {
+  min-height: 100dvh;
+  padding-top: var(--safe-top);
+  padding-bottom: calc(var(--tabbar-h) + var(--safe-bottom) + var(--space-5));
+}
+
+.screen {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 0 var(--space-4);
+}
+
+.screen-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-5) 0 var(--space-4);
+}
+
+.screen-head h1 {
+  font-size: var(--step-3);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.screen-head .sub {
+  color: var(--muted);
+  font-size: var(--step--1);
+}
+
+/* ---------- Fanefelt ---------- */
+
+.tabbar {
+  position: fixed;
+  inset: auto 0 0 0;
+  z-index: 10;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  height: calc(var(--tabbar-h) + var(--safe-bottom));
+  padding-bottom: var(--safe-bottom);
+  background: var(--surface);
+  border-top: 2px solid var(--ink);
+}
+
+.tabbar a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 0.6875rem;
+  font-weight: 600;
+}
+
+.tabbar a svg {
+  width: 24px;
+  height: 24px;
+}
+
+.tabbar a[aria-current='page'] {
+  color: var(--cobalt);
+}
+
+/* ---------- Byggeklosser ---------- */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: 44px;
+  padding: 0 var(--space-4);
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  background: var(--surface);
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.btn-primary {
+  background: var(--cobalt);
+  border-color: var(--cobalt);
+  color: #fff;
+}
+
+.btn-primary:active {
+  background: var(--cobalt-press);
+}
+
+.btn-quiet {
+  border-color: transparent;
+  background: transparent;
+  color: var(--cobalt);
+  padding: 0 var(--space-2);
+}
+
+.btn-danger {
+  border-color: var(--danger);
+  color: var(--danger);
+}
+
+.icon-btn {
+  display: inline-grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 2px solid var(--ink);
+  border-radius: 50%;
+  background: var(--surface);
+  font-size: var(--step-1);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.icon-btn:disabled {
+  opacity: 0.35;
+}
+
+.stepper {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.stepper output {
+  min-width: 3ch;
+  text-align: center;
+  font-size: var(--step-1);
+  font-weight: 700;
+}
+
+.field {
+  display: grid;
+  gap: var(--space-1);
+}
+
+.field label {
+  font-size: var(--step--1);
+  font-weight: 600;
+  color: var(--ink-soft);
+}
+
+.field input,
+.field select {
+  min-height: 44px;
+  padding: 0 var(--space-3);
+  border: 2px solid var(--line);
+  border-radius: var(--radius-s);
+  background: var(--surface);
+  font-size: 1rem; /* hindrer zoom i iOS */
+}
+
+.field input:focus {
+  border-color: var(--cobalt);
+  outline: none;
+}
+
+.search {
+  width: 100%;
+  min-height: 44px;
+  padding: 0 var(--space-4);
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  background: var(--surface);
+  font-size: 1rem;
+}
+
+.chips {
+  display: flex;
+  gap: var(--space-2);
+  overflow-x: auto;
+  padding: var(--space-1) 0 var(--space-2);
+  scrollbar-width: none;
+}
+
+.chip {
+  flex: none;
+  min-height: 36px;
+  padding: 0 var(--space-3);
+  border: 2px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  font-size: var(--step--1);
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.chip[aria-pressed='true'] {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: #fff;
+}
+
+.panel {
+  background: var(--surface);
+  border-radius: var(--radius-m);
+  padding: var(--space-4);
+}
+
+.section-title {
+  font-size: var(--step-1);
+  font-weight: 750;
+  margin: var(--space-5) 0 var(--space-3);
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.empty {
+  padding: var(--space-6) var(--space-4);
+  text-align: center;
+  color: var(--ink-soft);
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.notice {
+  padding: var(--space-3) var(--space-4);
+  border-left: 4px solid var(--saffron);
+  background: #fff8e6;
+  border-radius: var(--radius-s);
+}
+
+.notice.error {
+  border-left-color: var(--danger);
+  background: #fbeceb;
+}
+
+/* ---------- Fargekort for hovedprotein ---------- */
+
+.swatch {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 48px;
+  height: 48px;
+  border: 2px solid var(--ink);
+  border-radius: var(--radius-s);
+  font-size: 1.5rem;
+  line-height: 1;
+  background: var(--swatch, var(--p-blandet));
+  overflow: hidden;
+}
+
+.swatch img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ---------- Proteinbåndet ---------- */
+
+.band {
+  position: relative;
+  height: 14px;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  background: var(--surface);
+  overflow: hidden;
+}
+
+.band > span {
+  position: absolute;
+  inset: 0 auto 0 0;
+  background: var(--saffron);
+  border-right: 2px solid var(--ink);
+  transition: width 0.35s ease;
+}
+
+.band.done > span {
+  background: var(--ok);
+}
+
+.band.empty > span {
+  border-right: none;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
