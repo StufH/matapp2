@@ -1,0 +1,1153 @@
+[
+  {
+    "id": "ovnsbakt-laks-med-sitron-og-dill",
+    "title": "Ovnsbakt laks med sitron og dill",
+    "category": "middag",
+    "mainProtein": "laks",
+    "minutes": 30,
+    "servings": 2,
+    "tags": [
+      "ovn",
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.220",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.004",
+        "qty": 500,
+        "unit": "g",
+        "note": "i båter"
+      },
+      {
+        "foodId": "06.550",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.120",
+        "qty": 2,
+        "unit": "ss",
+        "note": "hakket"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 200 grader og legg potetbåtene på en plate med halvparten av oljen og salt.",
+      "Stek potetene i 15 minutter.",
+      "Legg laksen på platen, drypp over resten av oljen og legg på sitronskiver.",
+      "Stek i 12–15 minutter til laksen er akkurat gjennomstekt.",
+      "Strø over dill og server med presset sitron."
+    ]
+  },
+  {
+    "id": "laks-teriyaki-med-jasminris",
+    "title": "Laks teriyaki med jasminris",
+    "category": "middag",
+    "mainProtein": "laks",
+    "minutes": 25,
+    "servings": 2,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.220",
+        "qty": 400,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "05.306",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.108",
+        "qty": 1,
+        "unit": "ss",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.018",
+        "qty": 250,
+        "unit": "g",
+        "note": "i buketter"
+      },
+      {
+        "foodId": "05.147",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Kok risen etter anvisningen på pakken.",
+      "Bland soyasaus, honning, ingefær og hvitløk i en skål.",
+      "Stek laksen i en tørr, varm panne i 3 minutter og damp brokkolien i en kjele.",
+      "Hell over sausen og la den koke inn i 2 minutter.",
+      "Server laksen med ris og brokkoli, og strø over sesamfrø."
+    ]
+  },
+  {
+    "id": "kremet-lakse-pasta-med-spinat",
+    "title": "Kremet lakse-pasta med spinat",
+    "category": "middag",
+    "mainProtein": "laks",
+    "minutes": 25,
+    "servings": 3,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.220",
+        "qty": 500,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "x.003",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.064",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.175",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.550",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "saft og skall"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Kok pastaen etter anvisningen på pakken.",
+      "Stek hvitløk og laksebiter i olje i 3–4 minutter.",
+      "Tilsett matfløte og sitron, og la det småkoke i 3 minutter.",
+      "Vend inn spinat og pasta til spinaten faller sammen.",
+      "Smak til med salt og pepper."
+    ]
+  },
+  {
+    "id": "lakseburger-med-agurksalat",
+    "title": "Lakseburger med agurksalat",
+    "category": "middag",
+    "mainProtein": "laks",
+    "minutes": 30,
+    "servings": 3,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.220",
+        "qty": 500,
+        "unit": "g",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "05.004",
+        "qty": 0.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.034",
+        "qty": 2,
+        "unit": "ss",
+        "note": "hakket"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "05.061",
+        "qty": 3,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.010",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "01.334",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "12.008",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Bland laks, egg, havremel og gressløk til en klissete masse og form tre burgere.",
+      "Stek burgerne i olje 3–4 minutter på hver side.",
+      "Rør sammen yoghurt og sennep til en saus.",
+      "Legg agurkskiver, burger og saus i brødene."
+    ]
+  },
+  {
+    "id": "laks-i-kokoskarri-med-ris",
+    "title": "Laks i kokoskarri med ris",
+    "category": "middag",
+    "mainProtein": "laks",
+    "minutes": 30,
+    "servings": 3,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.220",
+        "qty": 500,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.701",
+        "qty": 4,
+        "unit": "dl"
+      },
+      {
+        "foodId": "10.131",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.048",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i strimler"
+      },
+      {
+        "foodId": "05.212",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.121",
+        "qty": 1,
+        "unit": "ss",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.603",
+        "qty": 1,
+        "unit": "stk"
+      }
+    ],
+    "steps": [
+      "Kok risen etter anvisningen på pakken.",
+      "Fres løk og paprika i en kjele i 3 minutter, og rør inn karripasta.",
+      "Hell i kokosmelk og kok opp.",
+      "Legg i laksen og la den småkoke i 6–8 minutter.",
+      "Server med ris, koriander og limebåter."
+    ]
+  },
+  {
+    "id": "soyaglasert-laks-med-nudler",
+    "title": "Soyaglasert laks med eggnudler",
+    "category": "middag",
+    "mainProtein": "laks",
+    "minutes": 25,
+    "servings": 2,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.220",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "foodId": "05.330",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.105",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.175",
+        "qty": 200,
+        "unit": "g",
+        "note": "delt"
+      },
+      {
+        "foodId": "06.113",
+        "qty": 2,
+        "unit": "stk",
+        "note": "i ringer"
+      }
+    ],
+    "steps": [
+      "Rør sammen soyasaus, honning og sesamolje, og pensle over laksen.",
+      "Stek laksen i panne i 4 minutter på hver side.",
+      "Kok nudlene og kok pak choi de siste 2 minuttene.",
+      "Server laksen på nudler og pak choi, og dryss over vårløk."
+    ]
+  },
+  {
+    "id": "fiskegrateng-med-laks-og-brokkoli",
+    "title": "Fiskegrateng med laks og brokkoli",
+    "category": "middag",
+    "mainProtein": "laks",
+    "minutes": 50,
+    "servings": 4,
+    "tags": [
+      "ovn"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.220",
+        "qty": 500,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.018",
+        "qty": 300,
+        "unit": "g",
+        "note": "i buketter"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 3,
+        "unit": "stk"
+      },
+      {
+        "foodId": "01.229",
+        "qty": 4,
+        "unit": "dl"
+      },
+      {
+        "foodId": "05.010",
+        "qty": 0.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.120",
+        "qty": 2,
+        "unit": "ss",
+        "note": "hakket"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 200 grader og smør en ildfast form.",
+      "Ha laks og brokkoli i formen.",
+      "Pisk sammen egg, melk, mel, dill og salt, og hell over.",
+      "Stek i 35 minutter til gratengen er fast og gyllen.",
+      "La stå i 5 minutter før servering."
+    ]
+  },
+  {
+    "id": "laks-med-quinoa-og-ovnsgronnsaker",
+    "title": "Laks med quinoa og ovnsgrønnsaker",
+    "category": "middag",
+    "mainProtein": "laks",
+    "minutes": 35,
+    "servings": 2,
+    "tags": [
+      "ovn",
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.220",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.663",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.085",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.048",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i biter"
+      },
+      {
+        "foodId": "06.752",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.550",
+        "qty": 1,
+        "unit": "stk"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 200 grader og ha grønnsakene på en plate med olje og salt.",
+      "Stek i 10 minutter og legg laksen oppå.",
+      "Stek i 12 minutter til.",
+      "Kok quinoaen i 2,5 dl vann i 12 minutter.",
+      "Server med sitronbåter."
+    ]
+  },
+  {
+    "id": "pestobakt-laks-med-nypoteter",
+    "title": "Pestobakt laks med nypoteter",
+    "category": "middag",
+    "mainProtein": "laks",
+    "minutes": 35,
+    "servings": 2,
+    "tags": [
+      "ovn"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.220",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.144",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.001",
+        "qty": 500,
+        "unit": "g",
+        "note": "halvert"
+      },
+      {
+        "foodId": "06.752",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 200 grader og kok potetene i 10 minutter.",
+      "Legg potetene og tomatene på en plate med olje og stek i 10 minutter.",
+      "Smør pesto over laksen, legg den på platen og stek i 12 minutter.",
+      "Server rett fra platen."
+    ]
+  },
+  {
+    "id": "laksewok-med-risnudler-og-sukkererter",
+    "title": "Laksewok med risnudler og sukkererter",
+    "category": "middag",
+    "mainProtein": "laks",
+    "minutes": 25,
+    "servings": 2,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.220",
+        "qty": 400,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "05.331",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.031",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.036",
+        "qty": 2,
+        "unit": "stk",
+        "note": "i staver"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.108",
+        "qty": 1,
+        "unit": "ss",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Bløtlegg risnudlene i varmt vann etter anvisningen.",
+      "Stek gulrot og sukkererter i olje i 3 minutter.",
+      "Tilsett laks, hvitløk og ingefær og wok i 3 minutter.",
+      "Vend inn nudler og soyasaus, og varm gjennom."
+    ]
+  },
+  {
+    "id": "lakselasagne-med-spinat",
+    "title": "Lakselasagne med spinat",
+    "category": "middag",
+    "mainProtein": "laks",
+    "minutes": 60,
+    "servings": 4,
+    "tags": [
+      "ovn"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.220",
+        "qty": 600,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "05.226",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.064",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.175",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "01.150",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.120",
+        "qty": 2,
+        "unit": "ss",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.550",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "skall og saft"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 190 grader.",
+      "Bland fløte, kremost, dill og sitron til en saus.",
+      "Legg lag av pasta, laks, spinat og saus i en form, og avslutt med saus.",
+      "Dekk med folie og stek i 30 minutter.",
+      "Fjern folien og stek i 10 minutter til."
+    ]
+  },
+  {
+    "id": "sesambakt-laks-med-brun-ris",
+    "title": "Sesambakt laks med brun ris",
+    "category": "middag",
+    "mainProtein": "laks",
+    "minutes": 35,
+    "servings": 2,
+    "tags": [
+      "ovn"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.220",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "foodId": "05.021",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "05.147",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.197",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.108",
+        "qty": 1,
+        "unit": "ss",
+        "note": "revet"
+      },
+      {
+        "foodId": "08.105",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 200 grader og kok risen etter anvisningen.",
+      "Bland soyasaus, ingefær og sesamolje og pensle over laksen.",
+      "Strø sesamfrø over og stek i 12 minutter.",
+      "Kok edamame i 3 minutter og server alt sammen."
+    ]
+  },
+  {
+    "id": "laksesuppe-med-poteter-og-purre",
+    "title": "Laksesuppe med poteter og purre",
+    "category": "middag",
+    "mainProtein": "laks",
+    "minutes": 35,
+    "servings": 3,
+    "tags": [
+      "langkok"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.220",
+        "qty": 500,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.284",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.004",
+        "qty": 400,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 8,
+        "unit": "dl"
+      },
+      {
+        "foodId": "01.175",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.036",
+        "qty": 2,
+        "unit": "stk",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.120",
+        "qty": 2,
+        "unit": "ss",
+        "note": "hakket"
+      }
+    ],
+    "steps": [
+      "Fres purre og gulrot i en kjele i 3 minutter.",
+      "Tilsett kraft og poteter og kok i 12 minutter.",
+      "Hell i fløten og legg i laksen.",
+      "La småkoke i 4 minutter og server med dill."
+    ]
+  },
+  {
+    "id": "laks-med-sennepssaus-og-brokkoli",
+    "title": "Laks med sennepssaus og brokkoli",
+    "category": "middag",
+    "mainProtein": "laks",
+    "minutes": 25,
+    "servings": 2,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.220",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.018",
+        "qty": 350,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.089",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "12.008",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.004",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Kok potetene i 15 minutter.",
+      "Stek laksen i smør i 4 minutter på hver side.",
+      "Damp brokkolien i 4 minutter.",
+      "Rør sammen crème fraîche og sennep, og server over laksen."
+    ]
+  },
+  {
+    "id": "tacolaks-i-lompe",
+    "title": "Tacolaks i lompe",
+    "category": "middag",
+    "mainProtein": "laks",
+    "minutes": 25,
+    "servings": 3,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.220",
+        "qty": 500,
+        "unit": "g",
+        "note": "i strimler"
+      },
+      {
+        "foodId": "x.009",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "05.084",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.058",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.048",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i strimler"
+      },
+      {
+        "foodId": "01.089",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.603",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Vend laksen i tacokrydder.",
+      "Stek laksen i olje i 4–5 minutter.",
+      "Varm lompene.",
+      "Fyll lompene med salat, paprika og laks, og topp med crème fraîche og lime."
+    ]
+  },
+  {
+    "id": "laksespyd-med-couscous",
+    "title": "Laksespyd med couscous og tzatziki",
+    "category": "middag",
+    "mainProtein": "laks",
+    "minutes": 30,
+    "servings": 3,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.220",
+        "qty": 500,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "05.225",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.085",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i biter"
+      },
+      {
+        "foodId": "06.673",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.550",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 2,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Træ laks og squash på spyd og pensle med olje.",
+      "Stek spydene i panne i 8 minutter og vend underveis.",
+      "Hell 2,5 dl kokende vann over couscous og la stå i 5 minutter.",
+      "Server spydene med couscous, tzatziki og sitron."
+    ]
+  },
+  {
+    "id": "rokt-orret-salat-med-varm-potet",
+    "title": "Røkt ørret-salat med varm potet",
+    "category": "middag",
+    "mainProtein": "laks",
+    "minutes": 20,
+    "servings": 2,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.260",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.001",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.112",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i tynne skiver"
+      },
+      {
+        "foodId": "01.089",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.120",
+        "qty": 1,
+        "unit": "ss",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.550",
+        "qty": 0.5,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.100",
+        "qty": 50,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Kok potetene i 15 minutter og del dem.",
+      "Bland crème fraîche, dill og sitronsaft.",
+      "Legg potet, fennikel og ruccola på tallerkener.",
+      "Fordel røkt ørret over og topp med dressing."
+    ]
+  },
+  {
+    "id": "rokt-orret-pasta-med-erter-og-sitron",
+    "title": "Pasta med røkt ørret, erter og sitron",
+    "category": "middag",
+    "mainProtein": "laks",
+    "minutes": 20,
+    "servings": 2,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.260",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "x.003",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.027",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.150",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.550",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "skall og saft"
+      },
+      {
+        "foodId": "06.050",
+        "qty": 2,
+        "unit": "ss",
+        "note": "hakket"
+      }
+    ],
+    "steps": [
+      "Kok pastaen og ha i erter de siste 2 minuttene.",
+      "Ta vare på en kopp kokevann og sil av.",
+      "Rør kremost og sitron med litt kokevann til en saus.",
+      "Vend inn pasta og ørret og strø over persille."
+    ]
+  },
+  {
+    "id": "laks-pad-thai",
+    "title": "Laks pad thai",
+    "category": "middag",
+    "mainProtein": "laks",
+    "minutes": 30,
+    "servings": 2,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.220",
+        "qty": 400,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "05.331",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.145",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "x.004",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.557",
+        "qty": 2,
+        "unit": "ss",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.603",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Bløtlegg nudlene etter anvisningen.",
+      "Stek laksen i olje 3 minutter og skyv til siden.",
+      "Ha i egg og rør dem til de stivner.",
+      "Tilsett nudler, bønnespirer, soyasaus og fiskesaus og vend rundt.",
+      "Server med peanøtter og limebåter."
+    ]
+  },
+  {
+    "id": "lakse-og-potetgratinert-i-ovn",
+    "title": "Lakse- og potetform med kremost",
+    "category": "middag",
+    "mainProtein": "laks",
+    "minutes": 50,
+    "servings": 3,
+    "tags": [
+      "ovn"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.220",
+        "qty": 500,
+        "unit": "g",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.004",
+        "qty": 600,
+        "unit": "g",
+        "note": "i tynne skiver"
+      },
+      {
+        "foodId": "01.150",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.229",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.284",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i ringer"
+      },
+      {
+        "foodId": "06.120",
+        "qty": 1,
+        "unit": "ss",
+        "note": "hakket"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 200 grader.",
+      "Rør kremost og melk glatt.",
+      "Legg potet, purre og laks i lag i en form og hell over sausen.",
+      "Dekk med folie og stek 30 minutter.",
+      "Fjern folien, stek 10 minutter og dryss over dill."
+    ]
+  }
+]

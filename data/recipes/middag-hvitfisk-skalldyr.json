@@ -1,0 +1,1667 @@
+[
+  {
+    "id": "ovnsbakt-torsk-med-sitron-og-urtepoteter",
+    "title": "Ovnsbakt torsk med sitron og urtepoteter",
+    "category": "middag",
+    "mainProtein": "hvitfisk",
+    "minutes": 35,
+    "servings": 3,
+    "tags": [
+      "ovn",
+      "klassisk"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.038",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.001",
+        "qty": 600,
+        "unit": "g",
+        "note": "halvert"
+      },
+      {
+        "foodId": "06.550",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.050",
+        "qty": 0.5,
+        "unit": "dl",
+        "note": "hakket"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "12.111",
+        "qty": 0.5,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 200 grader. Bland potetene med olivenolje, salt og pepper og stek dem i 20 minutter.",
+      "Legg torskefiletene mellom potetene og fordel smør i terninger over fisken.",
+      "Stek i 12–15 minutter til fisken er hvit og faller i flak.",
+      "Press sitron over og strø på persille før servering."
+    ]
+  },
+  {
+    "id": "seigryte-med-tomat-og-hvitlok",
+    "title": "Seigryte med tomat, hvitløk og couscous",
+    "category": "middag",
+    "mainProtein": "hvitfisk",
+    "minutes": 30,
+    "servings": 3,
+    "tags": [
+      "rask",
+      "one pot"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.029",
+        "qty": 600,
+        "unit": "g",
+        "note": "i biter"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 1,
+        "unit": "boks"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 3,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.164",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "05.225",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.050",
+        "qty": 0.5,
+        "unit": "dl",
+        "note": "hakket"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Fres løk og hvitløk i olje i en gryte til løken er myk.",
+      "Rør inn paprikapulver og hakkede tomater, og la det småkoke i 10 minutter.",
+      "Legg i seibitene og la dem trekke i 6–8 minutter.",
+      "Ha couscousen i en bolle, hell over 2 dl kokende vann og la den svelle under lokk i 5 minutter.",
+      "Server fiskegryten over couscousen med persille."
+    ]
+  },
+  {
+    "id": "gratinert-hyse-med-spinat",
+    "title": "Gratinert hyse med spinat og revet ost",
+    "category": "middag",
+    "mainProtein": "hvitfisk",
+    "minutes": 35,
+    "servings": 3,
+    "tags": [
+      "ovn"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.110",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.064",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.175",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "01.219",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "foodId": "05.010",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "12.111",
+        "qty": 0.5,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.729",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 200 grader og smør en ildfast form.",
+      "Smelt smør i en kjele, rør inn mel og fløte og kok til en jevn saus. Smak til med salt, pepper og sitronsaft.",
+      "Legg spinat og hysefilet i formen og hell sausen over.",
+      "Strø over revet ost og gratiner i 20 minutter til toppen er gylden."
+    ]
+  },
+  {
+    "id": "kokosgryte-med-hyse-og-chili",
+    "title": "Kokosgryte med hyse og paprika",
+    "category": "middag",
+    "mainProtein": "hvitfisk",
+    "minutes": 30,
+    "servings": 3,
+    "tags": [
+      "thai",
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.110",
+        "qty": 600,
+        "unit": "g",
+        "note": "i store biter"
+      },
+      {
+        "foodId": "06.701",
+        "qty": 4,
+        "unit": "dl"
+      },
+      {
+        "foodId": "10.131",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.603",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.108",
+        "qty": 1,
+        "unit": "ss",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.048",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i strimler"
+      },
+      {
+        "foodId": "05.306",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.121",
+        "qty": 0.5,
+        "unit": "dl",
+        "note": "hakket"
+      },
+      {
+        "foodId": "x.004",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Kok jasminrisen etter anvisningen på pakken.",
+      "Surr karripasta og ingefær i en kjele i 1 minutt, og tilsett kokosmelk og paprika.",
+      "La det småkoke i 8 minutter, og legg i hysebitene.",
+      "Kok forsiktig i 5 minutter til fisken er gjennomkokt. Smak til med fiskesaus og limesaft.",
+      "Server med ris og strø over koriander."
+    ]
+  },
+  {
+    "id": "torsk-med-hvite-bonner-og-rosmarin",
+    "title": "Torsk med hvite bønner og rosmarin",
+    "category": "middag",
+    "mainProtein": "hvitfisk",
+    "minutes": 30,
+    "servings": 3,
+    "tags": [
+      "rask",
+      "middelhav"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.038",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.134",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.752",
+        "qty": 250,
+        "unit": "g",
+        "note": "halvert"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 3,
+        "unit": "fedd",
+        "note": "skivet"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "05.212",
+        "qty": 2.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.168",
+        "qty": 1,
+        "unit": "ts",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.550",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "12.111",
+        "qty": 0.5,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Varm olje i en bred panne og surr hvitløk og rosmarin i 1 minutt.",
+      "Tilsett cherrytomater og bønner og la det koke i 6 minutter.",
+      "Krydre torsken med salt og pepper, legg den oppå og sett på lokk.",
+      "Kok risen etter anvisningen. La fisken dampe i 8–10 minutter til den er gjennomkokt, og server med ris og sitronbåter."
+    ]
+  },
+  {
+    "id": "pannestekt-sei-med-sitronsaus-og-erter",
+    "title": "Pannestekt sei med sitronsaus og erter",
+    "category": "middag",
+    "mainProtein": "hvitfisk",
+    "minutes": 25,
+    "servings": 3,
+    "tags": [
+      "rask",
+      "klassisk"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.029",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.004",
+        "qty": 600,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.027",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.550",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "01.175",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "05.010",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.120",
+        "qty": 0.5,
+        "unit": "dl",
+        "note": "hakket"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Kok potetene møre i lettsaltet vann i 15 minutter, og ha i erter de siste 2 minuttene.",
+      "Vend seifiletene i mel og salt, og stek dem i smør i 3–4 minutter på hver side.",
+      "Ta fisken ut og hell fløte og sitronsaft i pannen. La det koke inn til en tykkere saus.",
+      "Server fisken med poteter, erter og saus. Dryss over dill."
+    ]
+  },
+  {
+    "id": "kremet-rekepasta-med-sitron-og-erter",
+    "title": "Kremet rekepasta med sitron og erter",
+    "category": "middag",
+    "mainProtein": "skalldyr",
+    "minutes": 20,
+    "servings": 3,
+    "tags": [
+      "rask",
+      "pasta"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.387",
+        "qty": 450,
+        "unit": "g"
+      },
+      {
+        "foodId": "05.016",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.027",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "01.175",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.550",
+        "qty": 1,
+        "unit": "stk",
+        "note": "skall og saft"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "01.200",
+        "qty": 3,
+        "unit": "ss",
+        "note": "revet"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.120",
+        "qty": 0.5,
+        "unit": "dl",
+        "note": "hakket"
+      }
+    ],
+    "steps": [
+      "Kok pastaen etter anvisningen, og ha i erter de siste 2 minuttene.",
+      "Fres hvitløk i smør, hell i fløte og sitronskall, og la det småkoke i 3 minutter.",
+      "Tilsett rekene og varm dem gjennom i 2 minutter.",
+      "Vend pasta og saus sammen, og server med parmesan, sitronsaft og dill."
+    ]
+  },
+  {
+    "id": "hvitloksscampi-med-spaghetti-og-persille",
+    "title": "Hvitløksscampi med spaghetti og persille",
+    "category": "middag",
+    "mainProtein": "skalldyr",
+    "minutes": 20,
+    "servings": 3,
+    "tags": [
+      "rask",
+      "pasta"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.340",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "foodId": "05.016",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 4,
+        "unit": "fedd",
+        "note": "skivet"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.115",
+        "qty": 1,
+        "unit": "stk",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.550",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.050",
+        "qty": 0.5,
+        "unit": "dl",
+        "note": "hakket"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Kok pastaen al dente og spar på 1 dl av kokevannet.",
+      "Varm olje i en stor panne og surr hvitløk og chili i 1 minutt.",
+      "Legg i scampien og stek i 2–3 minutter til den er rosa.",
+      "Vend inn pastaen med litt kokevann, sitronsaft og persille. Smak til med salt."
+    ]
+  },
+  {
+    "id": "rekestuing-med-dill-og-ris",
+    "title": "Rekestuing med dill og ris",
+    "category": "middag",
+    "mainProtein": "skalldyr",
+    "minutes": 25,
+    "servings": 3,
+    "tags": [
+      "klassisk",
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.387",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "foodId": "05.212",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "05.010",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "01.175",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.120",
+        "qty": 0.5,
+        "unit": "dl",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.729",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.027",
+        "qty": 1,
+        "unit": "dl"
+      }
+    ],
+    "steps": [
+      "Kok risen etter anvisningen.",
+      "Smelt smør, rør inn mel og tilsett kraft og fløte litt etter litt til sausen er jevn.",
+      "La den småkoke i 5 minutter, og tilsett erter og reker.",
+      "Varm gjennom i 2 minutter, smak til med sitronsaft og dill, og server med ris."
+    ]
+  },
+  {
+    "id": "tomatsuppe-med-scampi-og-basilikum",
+    "title": "Tomatsuppe med scampi og basilikum",
+    "category": "middag",
+    "mainProtein": "skalldyr",
+    "minutes": 30,
+    "servings": 3,
+    "tags": [
+      "suppe"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.340",
+        "qty": 450,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 2,
+        "unit": "boks"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "01.175",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.111",
+        "qty": 0.5,
+        "unit": "dl",
+        "note": "hakket"
+      },
+      {
+        "foodId": "05.016",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Kok pastaen etter anvisningen. Fres løk og hvitløk i olje til de er myke.",
+      "Tilsett tomater og kraft, og la det småkoke i 15 minutter. Mos suppen glatt med stavmikser.",
+      "Rør inn fløte og la den varme seg.",
+      "Stek scampien i en panne i 2 minutter på hver side, og legg den i suppen.",
+      "Ha pasta i tallerkenene, øs over suppen og strø over basilikum."
+    ]
+  },
+  {
+    "id": "ovnsbakt-fish-and-chips-med-hyse",
+    "title": "Ovnsbakt fish and chips med hyse",
+    "category": "middag",
+    "mainProtein": "hvitfisk",
+    "minutes": 40,
+    "servings": 3,
+    "tags": [
+      "ovn",
+      "barnevennlig"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.110",
+        "qty": 600,
+        "unit": "g",
+        "note": "i store biter"
+      },
+      {
+        "foodId": "06.004",
+        "qty": 700,
+        "unit": "g",
+        "note": "i staver"
+      },
+      {
+        "foodId": "05.342",
+        "qty": 80,
+        "unit": "g",
+        "note": "revet"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "05.010",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "01.088",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.550",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 220 grader. Vend potetstavene i olje og salt og stek dem i 30 minutter.",
+      "Vend fisken i mel, deretter i sammenpiskede egg og revet brød.",
+      "Legg fisken på en bakeplate og stek i 12 minutter til den er sprø.",
+      "Bland rømme med litt sitronsaft som saus og server med fisk og chips."
+    ]
+  },
+  {
+    "id": "torskebiffer-med-dillromme",
+    "title": "Torskebiffer med dillrømme og gulrot",
+    "category": "middag",
+    "mainProtein": "hvitfisk",
+    "minutes": 30,
+    "servings": 3,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.038",
+        "qty": 600,
+        "unit": "g",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "05.010",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "revet"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "01.088",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.120",
+        "qty": 0.5,
+        "unit": "dl",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.036",
+        "qty": 2,
+        "unit": "stk",
+        "note": "stekt i staver"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Bland torsk, egg, mel, løk og salt til en fast masse.",
+      "Form fire små biffer og stek dem i olje i 3–4 minutter på hver side.",
+      "Rør sammen rømme og dill til en saus.",
+      "Server med stekte gulrotstaver og dillrømme."
+    ]
+  },
+  {
+    "id": "rekewok-med-eggnudler-og-ingefaer",
+    "title": "Rekewok med eggnudler og ingefær",
+    "category": "middag",
+    "mainProtein": "skalldyr",
+    "minutes": 20,
+    "servings": 3,
+    "tags": [
+      "wok",
+      "rask",
+      "asiatisk"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.387",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "foodId": "05.330",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.018",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.036",
+        "qty": 2,
+        "unit": "stk",
+        "note": "i strimler"
+      },
+      {
+        "foodId": "06.108",
+        "qty": 1,
+        "unit": "ss",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.105",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Kok nudlene etter anvisningen og skyll dem.",
+      "Varm rapsolje i en wok og fres brokkoli og gulrot i 4 minutter.",
+      "Tilsett hvitløk, ingefær og reker og wok i 2 minutter.",
+      "Vend inn nudlene, soya og sesamolje og varm gjennom."
+    ]
+  },
+  {
+    "id": "thai-scampikarri-med-lime-og-koriander",
+    "title": "Thai scampikarri med lime og koriander",
+    "category": "middag",
+    "mainProtein": "skalldyr",
+    "minutes": 25,
+    "servings": 3,
+    "tags": [
+      "thai",
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.340",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.701",
+        "qty": 4,
+        "unit": "dl"
+      },
+      {
+        "foodId": "10.131",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "05.306",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.603",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.048",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i strimler"
+      },
+      {
+        "foodId": "06.027",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.121",
+        "qty": 0.5,
+        "unit": "dl",
+        "note": "hakket"
+      },
+      {
+        "foodId": "x.004",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Kok risen etter anvisningen.",
+      "Rør karripasta ut i kokosmelken i en kjele og kok i 5 minutter med paprika.",
+      "Legg i scampi og erter og kok i 3 minutter til scampien er rosa.",
+      "Smak til med fiskesaus og limesaft, og server over ris med koriander."
+    ]
+  },
+  {
+    "id": "fiskegrateng-med-sei-og-brokkoli",
+    "title": "Fiskegrateng med sei og brokkoli",
+    "category": "middag",
+    "mainProtein": "hvitfisk",
+    "minutes": 45,
+    "servings": 4,
+    "tags": [
+      "ovn",
+      "familie"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.029",
+        "qty": 800,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.018",
+        "qty": 300,
+        "unit": "g",
+        "note": "i buketter"
+      },
+      {
+        "foodId": "05.016",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.175",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "01.219",
+        "qty": 80,
+        "unit": "g"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "05.010",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "12.008",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 200 grader. Kok pasta og brokkoli i 6 minutter og dryss av vannet.",
+      "Pisk sammen fløte, egg, mel, sennep og salt.",
+      "Legg pasta, brokkoli og seibiter i en smurt form og hell eggeblandingen over.",
+      "Dryss over ost og stek i 25 minutter til gratengen er gylden."
+    ]
+  },
+  {
+    "id": "dampet-torsk-med-fennikel-og-gulrot",
+    "title": "Dampet torsk med fennikel og gulrot",
+    "category": "middag",
+    "mainProtein": "hvitfisk",
+    "minutes": 30,
+    "servings": 3,
+    "tags": [
+      "lett",
+      "middelhav"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.038",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.112",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i tynne skiver"
+      },
+      {
+        "foodId": "06.036",
+        "qty": 2,
+        "unit": "stk",
+        "note": "i tynne skiver"
+      },
+      {
+        "foodId": "06.550",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "05.225",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.050",
+        "qty": 0.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "12.111",
+        "qty": 0.5,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Fres fennikel og gulrot i olje i 6 minutter til de begynner å bli møre.",
+      "Hell over 1 dl vann, legg torsken oppå og krydre med salt og pepper.",
+      "Sett på lokk og damp i 8–10 minutter.",
+      "Lag couscous med 2 dl kokende vann, og server med fisken, sitron og persille."
+    ]
+  },
+  {
+    "id": "rekewraps-med-mais-og-limedressing",
+    "title": "Rekewraps med mais og limedressing",
+    "category": "middag",
+    "mainProtein": "skalldyr",
+    "minutes": 20,
+    "servings": 3,
+    "tags": [
+      "rask",
+      "meksikansk"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.387",
+        "qty": 450,
+        "unit": "g"
+      },
+      {
+        "foodId": "05.381",
+        "qty": 180,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.745",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.069",
+        "qty": 2,
+        "unit": "stk",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.603",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "01.088",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.115",
+        "qty": 1,
+        "unit": "stk",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.121",
+        "qty": 0.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.164",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Rør sammen rømme, limesaft og litt chili til en dressing.",
+      "Varm rekene i en tørr panne sammen med paprikapulver i 2 minutter.",
+      "Varm tortillaene kort i en panne.",
+      "Fyll dem med reker, mais, tomat og koriander, og drypp over dressingen."
+    ]
+  },
+  {
+    "id": "hysekarri-med-spinat-og-basmatiris",
+    "title": "Hysekarri med spinat og basmatiris",
+    "category": "middag",
+    "mainProtein": "hvitfisk",
+    "minutes": 30,
+    "servings": 3,
+    "tags": [
+      "rask",
+      "indisk"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.110",
+        "qty": 600,
+        "unit": "g",
+        "note": "i biter"
+      },
+      {
+        "foodId": "05.305",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.064",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.701",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.158",
+        "qty": 2,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.108",
+        "qty": 1,
+        "unit": "ss",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Kok risen etter anvisningen.",
+      "Fres løk, hvitløk og ingefær i olje, og rør inn karri.",
+      "Hell i kokosmelk og kok i 5 minutter. Legg i hysebitene og spinaten.",
+      "La det trekke i 6 minutter til fisken er gjennomkokt. Smak til med salt og server med ris."
+    ]
+  },
+  {
+    "id": "blaskjell-og-reker-i-tomatsaus",
+    "title": "Blåskjell og reker i tomatsaus med pasta",
+    "category": "middag",
+    "mainProtein": "skalldyr",
+    "minutes": 30,
+    "servings": 3,
+    "tags": [
+      "middelhav"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.053",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "foodId": "04.387",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 1,
+        "unit": "boks"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 3,
+        "unit": "fedd"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "hakket"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.050",
+        "qty": 0.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "05.016",
+        "qty": 250,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Kok pastaen etter anvisningen.",
+      "Fres løk og hvitløk i olje, tilsett tomater og la det småkoke i 8 minutter.",
+      "Legg i blåskjell, sett på lokk og damp i 5 minutter til skjellene åpner seg. Kast de som er lukket.",
+      "Vend inn rekene og pastaen, og strø over persille."
+    ]
+  },
+  {
+    "id": "seifilet-med-pesto-og-ovnsgronnsaker",
+    "title": "Seifilet med pesto og ovnsbakte grønnsaker",
+    "category": "middag",
+    "mainProtein": "hvitfisk",
+    "minutes": 35,
+    "servings": 3,
+    "tags": [
+      "ovn"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.029",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.144",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.085",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.048",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i biter"
+      },
+      {
+        "foodId": "06.752",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "05.212",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Sett ovnen på 200 grader. Bland grønnsakene med olje og salt og stek i 15 minutter.",
+      "Kok risen etter anvisningen.",
+      "Legg seifiletene på grønnsakene og smør pesto over fisken.",
+      "Stek i 10–12 minutter til fisken er gjennomkokt, og server med ris."
+    ]
+  },
+  {
+    "id": "lettsaltet-torsk-med-purre-og-potetmos",
+    "title": "Lettsaltet torsk med purre og potetmos",
+    "category": "middag",
+    "mainProtein": "hvitfisk",
+    "minutes": 40,
+    "servings": 3,
+    "tags": [
+      "klassisk"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.042",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.004",
+        "qty": 700,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.284",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "01.175",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.036",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "12.008",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.111",
+        "qty": 0.5,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Skrell og kok potetene og gulrøttene møre, og mos dem med halvparten av smøret.",
+      "Legg torsken i varmt, ikke kokende, vann i 8 minutter.",
+      "Surr purre i resten av smøret, tilsett fløte og sennep og kok i 3 minutter.",
+      "Server torsken med mos og purresaus, og krydre med pepper."
+    ]
+  },
+  {
+    "id": "wokket-ris-med-scampi-og-egg",
+    "title": "Wokket ris med scampi og egg",
+    "category": "middag",
+    "mainProtein": "skalldyr",
+    "minutes": 20,
+    "servings": 3,
+    "tags": [
+      "wok",
+      "rask",
+      "asiatisk"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.340",
+        "qty": 450,
+        "unit": "g"
+      },
+      {
+        "foodId": "05.212",
+        "qty": 3,
+        "unit": "dl",
+        "note": "kokt og avkjølt"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 3,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.027",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.113",
+        "qty": 4,
+        "unit": "stk",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd"
+      },
+      {
+        "foodId": "08.105",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Stek eggene som eggerøre i olje og legg dem til side.",
+      "Wok hvitløk og scampi i 2 minutter til scampien er rosa.",
+      "Tilsett risen, erter og soya, og wok i 4 minutter.",
+      "Vend inn egg, vårløk og sesamolje."
+    ]
+  },
+  {
+    "id": "stekt-kveite-med-asparges-og-sitronsmor",
+    "title": "Stekt kveite med asparges og sitronsmør",
+    "category": "middag",
+    "mainProtein": "hvitfisk",
+    "minutes": 25,
+    "servings": 2,
+    "tags": [
+      "festlig",
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.325",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.012",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.001",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.550",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.050",
+        "qty": 0.25,
+        "unit": "dl"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "12.111",
+        "qty": 0.5,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Kok nypotetene møre i 15 minutter.",
+      "Stek kveitefiletene i halvparten av smøret i 3–4 minutter på hver side.",
+      "Surr aspargesen i resten av smøret i 4 minutter og press over sitronsaft.",
+      "Server fisken med poteter og asparges, og strø over persille."
+    ]
+  },
+  {
+    "id": "klar-fiskesuppe-med-pollock-og-purre",
+    "title": "Klar fiskesuppe med pollock og purre",
+    "category": "middag",
+    "mainProtein": "hvitfisk",
+    "minutes": 30,
+    "servings": 3,
+    "tags": [
+      "suppe",
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.341",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.284",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.036",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.004",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 8,
+        "unit": "dl"
+      },
+      {
+        "foodId": "01.175",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.120",
+        "qty": 0.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.729",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Kok potet, gulrot og purre i kraft i 12 minutter til de er møre.",
+      "Skjær pollock i biter og legg dem i suppen.",
+      "La suppen trekke i 5 minutter uten å koke hardt.",
+      "Rør inn fløte og smør, smak til med salt og sitronsaft, og strø over dill."
+    ]
+  },
+  {
+    "id": "risbowl-med-reker-edamame-og-sesam",
+    "title": "Varm risbowl med reker, edamame og sesam",
+    "category": "middag",
+    "mainProtein": "skalldyr",
+    "minutes": 20,
+    "servings": 3,
+    "tags": [
+      "bowl",
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "04.387",
+        "qty": 450,
+        "unit": "g"
+      },
+      {
+        "foodId": "05.306",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.197",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.010",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.105",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.603",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "x.006",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Kok risen og edamamebønnene etter anvisningen.",
+      "Bland soya, sesamolje, limesaft og sriracha til en dressing.",
+      "Fordel ris, edamame, agurk og reker i bollene.",
+      "Drypp over dressingen."
+    ]
+  }
+]

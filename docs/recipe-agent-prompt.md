@@ -77,5 +77,7 @@ Rett feilene og kjør på nytt helt til svaret er `0 issues`.
 
 - Skriv **bare** til `data/recipes/{file}.json`. Ikke rør andre filer.
 - Ikke kjør git-kommandoer, og ikke slett filer (heller ikke med `rm`).
+- Lager du hjelpeskript, legger du dem bare i `{workDir}`. Den mappen er din
+  alene; andre agenter jobber samtidig i andre mapper.
 - Svar til slutt kort med antallet oppskrifter og den siste linjen fra
   valideringen.

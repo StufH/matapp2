@@ -1,0 +1,1646 @@
+[
+ {
+  "id": "kylling-parmigiana-ovn",
+  "title": "Kylling parmigiana med pasta",
+  "category": "middag",
+  "mainProtein": "kylling",
+  "minutes": 40,
+  "servings": 4,
+  "tags": [
+   "ovn",
+   "italiensk"
+  ],
+  "ingredients": [
+   {
+    "foodId": "03.205",
+    "qty": 600,
+    "unit": "g",
+    "note": "delt i to skiver"
+   },
+   {
+    "foodId": "05.016",
+    "qty": 240,
+    "unit": "g"
+   },
+   {
+    "foodId": "06.070",
+    "qty": 1,
+    "unit": "boks"
+   },
+   {
+    "foodId": "01.066",
+    "qty": 1,
+    "unit": "stk",
+    "note": "revet"
+   },
+   {
+    "foodId": "01.200",
+    "qty": 4,
+    "unit": "ss",
+    "note": "revet"
+   },
+   {
+    "foodId": "06.038",
+    "qty": 3,
+    "unit": "fedd",
+    "note": "finhakket"
+   },
+   {
+    "foodId": "06.163",
+    "qty": 1,
+    "unit": "ts"
+   },
+   {
+    "foodId": "08.019",
+    "qty": 1,
+    "unit": "ss"
+   }
+  ],
+  "steps": [
+   "Sett ovnen på 200 grader. Krydre kyllingfiletene med salt og pepper og stek dem gyldne i olivenolje i 2 minutter på hver side.",
+   "Surr hvitløk, hakkede tomater og oregano i en kjele i 8 minutter til du har en tykk saus.",
+   "Legg kyllingen i et ildfast fat, hell over sausen og strø over mozzarella og parmesan.",
+   "Stek i ovnen i 15–18 minutter til osten er gyllen og kyllingen er gjennomstekt.",
+   "Kok pastaen etter anvisningen på pakken og server med kyllingen."
+  ]
+ },
+ {
+  "id": "kylling-saltimbocca-spekeskinke",
+  "title": "Kylling saltimbocca med potetmos",
+  "category": "middag",
+  "mainProtein": "kylling",
+  "minutes": 35,
+  "servings": 4,
+  "tags": [
+   "italiensk",
+   "rask"
+  ],
+  "ingredients": [
+   {
+    "foodId": "03.205",
+    "qty": 600,
+    "unit": "g",
+    "note": "delt i fire"
+   },
+   {
+    "foodId": "03.512",
+    "qty": 80,
+    "unit": "g"
+   },
+   {
+    "foodId": "06.050",
+    "qty": 1,
+    "unit": "ss",
+    "note": "hakket"
+   },
+   {
+    "foodId": "06.004",
+    "qty": 800,
+    "unit": "g",
+    "note": "skrellet"
+   },
+   {
+    "foodId": "01.229",
+    "qty": 1.5,
+    "unit": "dl"
+   },
+   {
+    "foodId": "08.005",
+    "qty": 1,
+    "unit": "ss"
+   },
+   {
+    "foodId": "06.550",
+    "qty": 1,
+    "unit": "stk"
+   },
+   {
+    "foodId": "08.019",
+    "qty": 1,
+    "unit": "ss"
+   }
+  ],
+  "steps": [
+   "Kok potetene møre i lettsaltet vann i 20 minutter.",
+   "Bank kyllingfiletene tynne, legg serranoskinke på hver og fest med tannpirkere.",
+   "Stek kyllingrullene i olivenolje i 4–5 minutter på hver side til de er gjennomstekte.",
+   "Mos potetene med melk og smør, og smak til med salt.",
+   "Press sitron over kyllingen og server med potetmosen."
+  ]
+ },
+ {
+  "id": "kylling-cacciatore",
+  "title": "Kylling cacciatore med bulgur",
+  "category": "middag",
+  "mainProtein": "kylling",
+  "minutes": 50,
+  "servings": 4,
+  "tags": [
+   "italiensk",
+   "langkok"
+  ],
+  "ingredients": [
+   {
+    "foodId": "03.332",
+    "qty": 700,
+    "unit": "g",
+    "note": "i biter"
+   },
+   {
+    "foodId": "06.070",
+    "qty": 1,
+    "unit": "boks"
+   },
+   {
+    "foodId": "06.048",
+    "qty": 2,
+    "unit": "stk",
+    "note": "i strimler"
+   },
+   {
+    "foodId": "06.062",
+    "qty": 200,
+    "unit": "g",
+    "note": "i skiver"
+   },
+   {
+    "foodId": "06.042",
+    "qty": 1,
+    "unit": "stk",
+    "note": "i skiver"
+   },
+   {
+    "foodId": "06.038",
+    "qty": 3,
+    "unit": "fedd",
+    "note": "finhakket"
+   },
+   {
+    "foodId": "06.611",
+    "qty": 0.5,
+    "unit": "dl"
+   },
+   {
+    "foodId": "05.233",
+    "qty": 3,
+    "unit": "dl"
+   },
+   {
+    "foodId": "08.019",
+    "qty": 1,
+    "unit": "ss"
+   }
+  ],
+  "steps": [
+   "Brun kyllingbitene i olivenolje i en bred gryte og ta dem ut.",
+   "Stek løk, paprika, sopp og hvitløk i 6 minutter.",
+   "Ha i hakkede tomater, oliven og kyllingen, og la det småkoke under lokk i 25 minutter.",
+   "Kok bulgur etter anvisningen på pakken.",
+   "Server kyllingen over bulguren."
+  ]
+ },
+ {
+  "id": "kylling-piccata-sitron-kapers",
+  "title": "Kylling piccata med spagetti",
+  "category": "middag",
+  "mainProtein": "kylling",
+  "minutes": 30,
+  "servings": 4,
+  "tags": [
+   "italiensk",
+   "rask"
+  ],
+  "ingredients": [
+   {
+    "foodId": "03.205",
+    "qty": 600,
+    "unit": "g",
+    "note": "delt i skiver"
+   },
+   {
+    "foodId": "05.016",
+    "qty": 240,
+    "unit": "g"
+   },
+   {
+    "foodId": "06.129",
+    "qty": 2,
+    "unit": "ss"
+   },
+   {
+    "foodId": "06.729",
+    "qty": 0.5,
+    "unit": "dl"
+   },
+   {
+    "foodId": "01.175",
+    "qty": 1,
+    "unit": "dl"
+   },
+   {
+    "foodId": "08.005",
+    "qty": 1,
+    "unit": "ss"
+   },
+   {
+    "foodId": "06.050",
+    "qty": 2,
+    "unit": "ss",
+    "note": "hakket"
+   },
+   {
+    "foodId": "05.010",
+    "qty": 3,
+    "unit": "ss"
+   }
+  ],
+  "steps": [
+   "Kok pastaen etter anvisningen på pakken.",
+   "Vend kyllingskivene i hvetemel, salt og pepper, og stek dem i smør i 3 minutter på hver side.",
+   "Ta kyllingen ut og kok sitronsaft, kapers og matfløte i pannen i 3 minutter.",
+   "Legg kyllingen tilbake og strø over persille.",
+   "Server med pastaen."
+  ]
+ },
+ {
+  "id": "kylling-toscana-sopp-spinat",
+  "title": "Kylling alla toscana med spinat og soltørkede tomater",
+  "category": "middag",
+  "mainProtein": "kylling",
+  "minutes": 30,
+  "servings": 4,
+  "tags": [
+   "italiensk",
+   "rask"
+  ],
+  "ingredients": [
+   {
+    "foodId": "03.205",
+    "qty": 600,
+    "unit": "g",
+    "note": "i strimler"
+   },
+   {
+    "foodId": "06.103",
+    "qty": 12,
+    "unit": "stk",
+    "note": "hakket"
+   },
+   {
+    "foodId": "06.064",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "foodId": "01.175",
+    "qty": 2,
+    "unit": "dl"
+   },
+   {
+    "foodId": "06.038",
+    "qty": 3,
+    "unit": "fedd",
+    "note": "finhakket"
+   },
+   {
+    "foodId": "01.200",
+    "qty": 3,
+    "unit": "ss",
+    "note": "revet"
+   },
+   {
+    "foodId": "05.016",
+    "qty": 240,
+    "unit": "g"
+   },
+   {
+    "foodId": "08.019",
+    "qty": 1,
+    "unit": "ss"
+   }
+  ],
+  "steps": [
+   "Kok pastaen etter anvisningen på pakken.",
+   "Stek kyllingstrimlene i olivenolje til de er gylne, ca. 6 minutter.",
+   "Tilsett hvitløk og soltørkede tomater, og stek i 1 minutt.",
+   "Hell i matfløte og parmesan, og la det småkoke i 3 minutter før du rører ned spinaten.",
+   "Bland sausen med pastaen og server."
+  ]
+ },
+ {
+  "id": "kalkunpolpette-tomatsaus-pasta",
+  "title": "Kalkunpolpette i tomatsaus med spagetti",
+  "category": "middag",
+  "mainProtein": "kalkun",
+  "minutes": 40,
+  "servings": 4,
+  "tags": [
+   "italiensk",
+   "meal prep"
+  ],
+  "ingredients": [
+   {
+    "foodId": "03.204",
+    "qty": 600,
+    "unit": "g",
+    "note": "malt til deig"
+   },
+   {
+    "foodId": "05.016",
+    "qty": 240,
+    "unit": "g"
+   },
+   {
+    "foodId": "06.070",
+    "qty": 2,
+    "unit": "boks"
+   },
+   {
+    "foodId": "02.001",
+    "qty": 1,
+    "unit": "stk"
+   },
+   {
+    "foodId": "01.200",
+    "qty": 3,
+    "unit": "ss",
+    "note": "revet"
+   },
+   {
+    "foodId": "06.038",
+    "qty": 3,
+    "unit": "fedd",
+    "note": "finhakket"
+   },
+   {
+    "foodId": "06.042",
+    "qty": 1,
+    "unit": "stk",
+    "note": "finhakket"
+   },
+   {
+    "foodId": "06.163",
+    "qty": 1,
+    "unit": "ts"
+   },
+   {
+    "foodId": "08.019",
+    "qty": 1,
+    "unit": "ss"
+   }
+  ],
+  "steps": [
+   "Bland kalkunkjøtt, egg, parmesan, halvparten av hvitløken, salt og pepper, og form små boller.",
+   "Stek bollene i olivenolje til de er brune på alle sider.",
+   "Fres løk og resten av hvitløken, tilsett tomater og oregano, og la sausen småkoke i 10 minutter.",
+   "Legg bollene i sausen og la dem trekke i 10 minutter.",
+   "Kok pasta og server med bollene."
+  ]
+ },
+ {
+  "id": "kalkun-lasagne-spinat",
+  "title": "Kalkunlasagne med spinat og ricotta",
+  "category": "middag",
+  "mainProtein": "kalkun",
+  "minutes": 65,
+  "servings": 4,
+  "tags": [
+   "ovn",
+   "italiensk"
+  ],
+  "ingredients": [
+   {
+    "foodId": "03.204",
+    "qty": 500,
+    "unit": "g",
+    "note": "malt"
+   },
+   {
+    "foodId": "06.070",
+    "qty": 2,
+    "unit": "boks"
+   },
+   {
+    "foodId": "06.064",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "foodId": "01.266",
+    "qty": 250,
+    "unit": "g"
+   },
+   {
+    "foodId": "05.016",
+    "qty": 200,
+    "unit": "g",
+    "note": "kokt, som lagdeler"
+   },
+   {
+    "foodId": "01.066",
+    "qty": 1,
+    "unit": "stk",
+    "note": "revet"
+   },
+   {
+    "foodId": "06.042",
+    "qty": 1,
+    "unit": "stk",
+    "note": "finhakket"
+   },
+   {
+    "foodId": "06.038",
+    "qty": 2,
+    "unit": "fedd",
+    "note": "finhakket"
+   },
+   {
+    "foodId": "08.019",
+    "qty": 1,
+    "unit": "ss"
+   }
+  ],
+  "steps": [
+   "Sett ovnen på 200 grader. Stek løk og kalkun i olivenolje til kjøttet er brunt, og tilsett hvitløk og tomater. La det småkoke i 10 minutter.",
+   "Bland spinat og ricotta med en klype salt.",
+   "Legg kjøttsaus, pasta og ricottablanding i lag i et ildfast fat.",
+   "Strø mozzarella øverst og stek i 25 minutter til osten er gyllen.",
+   "La lasagnen hvile i 5 minutter før servering."
+  ]
+ },
+ {
+  "id": "kyllinglar-ovn-italiensk-poteter",
+  "title": "Italienske kyllinglår med rosmarinpoteter",
+  "category": "middag",
+  "mainProtein": "kylling",
+  "minutes": 55,
+  "servings": 4,
+  "tags": [
+   "ovn",
+   "uten gluten"
+  ],
+  "ingredients": [
+   {
+    "foodId": "03.332",
+    "qty": 800,
+    "unit": "g"
+   },
+   {
+    "foodId": "06.004",
+    "qty": 800,
+    "unit": "g",
+    "note": "delt i båter"
+   },
+   {
+    "foodId": "06.752",
+    "qty": 250,
+    "unit": "g"
+   },
+   {
+    "foodId": "06.038",
+    "qty": 4,
+    "unit": "fedd",
+    "note": "knust"
+   },
+   {
+    "foodId": "06.168",
+    "qty": 2,
+    "unit": "ts",
+    "note": "hakket"
+   },
+   {
+    "foodId": "06.611",
+    "qty": 0.5,
+    "unit": "dl"
+   },
+   {
+    "foodId": "08.019",
+    "qty": 2,
+    "unit": "ss"
+   },
+   {
+    "foodId": "06.550",
+    "qty": 1,
+    "unit": "stk",
+    "note": "i skiver"
+   }
+  ],
+  "steps": [
+   "Sett ovnen på 210 grader.",
+   "Bland potetbåter, kyllinglår, hvitløk, rosmarin og olivenolje i en stekeform, og krydre med salt og pepper.",
+   "Stek i 30 minutter, tilsett cherrytomater, oliven og sitron og stek 15 minutter til.",
+   "Sjekk at kyllingen er gjennomstekt og server rett fra formen."
+  ]
+ },
+ {
+  "id": "kylling-risotto-sopp-parmesan",
+  "title": "Kyllingrisotto med sopp og parmesan",
+  "category": "middag",
+  "mainProtein": "kylling",
+  "minutes": 40,
+  "servings": 4,
+  "tags": [
+   "italiensk"
+  ],
+  "ingredients": [
+   {
+    "foodId": "03.205",
+    "qty": 500,
+    "unit": "g",
+    "note": "i terninger"
+   },
+   {
+    "foodId": "05.384",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "foodId": "06.062",
+    "qty": 250,
+    "unit": "g",
+    "note": "i skiver"
+   },
+   {
+    "foodId": "12.004",
+    "qty": 9,
+    "unit": "dl",
+    "note": "varm"
+   },
+   {
+    "foodId": "06.124",
+    "qty": 80,
+    "unit": "g",
+    "note": "finhakket"
+   },
+   {
+    "foodId": "01.200",
+    "qty": 5,
+    "unit": "ss",
+    "note": "revet"
+   },
+   {
+    "foodId": "08.005",
+    "qty": 1,
+    "unit": "ss"
+   },
+   {
+    "foodId": "08.019",
+    "qty": 1,
+    "unit": "ss"
+   }
+  ],
+  "steps": [
+   "Stek kyllingen i olivenolje til den er gjennomstekt, og sett den til side.",
+   "Stek sopp og sjalottløk i smør i 5 minutter.",
+   "Rør inn risottorisen og ha i buljongen litt av gangen under omrøring i ca. 20 minutter.",
+   "Vend kyllingen og parmesan inn i risottoen og smak til med salt og pepper."
+  ]
+ },
+ {
+  "id": "kyllingtacos-lime-koriander",
+  "title": "Kyllingtacos med lime og koriander",
+  "category": "middag",
+  "mainProtein": "kylling",
+  "minutes": 25,
+  "servings": 4,
+  "tags": [
+   "meksikansk",
+   "rask"
+  ],
+  "ingredients": [
+   {
+    "foodId": "03.205",
+    "qty": 600,
+    "unit": "g",
+    "note": "i strimler"
+   },
+   {
+    "foodId": "x.009",
+    "qty": 1,
+    "unit": "pakke"
+   },
+   {
+    "foodId": "05.382",
+    "qty": 120,
+    "unit": "g"
+   },
+   {
+    "foodId": "06.069",
+    "qty": 3,
+    "unit": "stk",
+    "note": "i terninger"
+   },
+   {
+    "foodId": "06.059",
+    "qty": 0.5,
+    "unit": "stk",
+    "note": "strimlet"
+   },
+   {
+    "foodId": "01.087",
+    "qty": 1,
+    "unit": "dl"
+   },
+   {
+    "foodId": "06.603",
+    "qty": 2,
+    "unit": "stk"
+   },
+   {
+    "foodId": "06.121",
+    "qty": 1,
+    "unit": "ss",
+    "note": "hakket"
+   }
+  ],
+  "steps": [
+   "Vend kyllingstrimlene i tacokrydder.",
+   "Stek kyllingen i en varm panne i 6–8 minutter til den er gjennomstekt.",
+   "Bland rømme med saften av en lime og salt.",
+   "Fyll tacoskjellene med kylling, salat, tomat og rømme, og dryss over koriander.",
+   "Server med limebåter."
+  ]
+ },
+ {
+  "id": "kalkun-burrito-svarte-bonner",
+  "title": "Kalkunburrito med svarte bønner og ris",
+  "category": "middag",
+  "mainProtein": "kalkun",
+  "minutes": 35,
+  "servings": 4,
+  "tags": [
+   "meksikansk"
+  ],
+  "ingredients": [
+   {
+    "foodId": "03.204",
+    "qty": 500,
+    "unit": "g",
+    "note": "malt"
+   },
+   {
+    "foodId": "x.007",
+    "qty": 4,
+    "unit": "stk"
+   },
+   {
+    "foodId": "06.132",
+    "qty": 2,
+    "unit": "dl"
+   },
+   {
+    "foodId": "05.212",
+    "qty": 2,
+    "unit": "dl"
+   },
+   {
+    "foodId": "06.202",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "foodId": "01.219",
+    "qty": 1,
+    "unit": "dl"
+   },
+   {
+    "foodId": "06.736",
+    "qty": 1,
+    "unit": "dl"
+   },
+   {
+    "foodId": "x.009",
+    "qty": 2,
+    "unit": "ss"
+   }
+  ],
+  "steps": [
+   "Kok risen etter anvisningen på pakken.",
+   "Stek kalkunkjøttet i en tørr panne, tilsett tacokrydder og mais, og stek 5 minutter.",
+   "Varm bønnene og rør dem inn i risen.",
+   "Fyll tortillaene med ris, kjøtt, salsa og ost, og rull sammen.",
+   "Brun burritoene kort i pannen før servering."
+  ]
+ },
+ {
+  "id": "kylling-enchiladas-ost",
+  "title": "Kyllingenchiladas med salsa og ost",
+  "category": "middag",
+  "mainProtein": "kylling",
+  "minutes": 45,
+  "servings": 4,
+  "tags": [
+   "ovn",
+   "meksikansk"
+  ],
+  "ingredients": [
+   {
+    "foodId": "03.205",
+    "qty": 500,
+    "unit": "g",
+    "note": "kokt og strimlet"
+   },
+   {
+    "foodId": "05.248",
+    "qty": 8,
+    "unit": "stk"
+   },
+   {
+    "foodId": "06.202",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "foodId": "01.219",
+    "qty": 1.5,
+    "unit": "dl"
+   },
+   {
+    "foodId": "06.133",
+    "qty": 1.5,
+    "unit": "dl"
+   },
+   {
+    "foodId": "06.042",
+    "qty": 1,
+    "unit": "stk",
+    "note": "finhakket"
+   },
+   {
+    "foodId": "x.009",
+    "qty": 1,
+    "unit": "ss"
+   },
+   {
+    "foodId": "01.087",
+    "qty": 1,
+    "unit": "dl"
+   }
+  ],
+  "steps": [
+   "Sett ovnen på 200 grader. Bland kylling, løk, bønner, tacokrydder og en tredel av osten.",
+   "Fyll lefsene, rull dem og legg dem i et ildfast fat.",
+   "Hell salsa over og dryss resten av osten på toppen.",
+   "Stek i 20 minutter til osten er gyllen.",
+   "Server med en klatt rømme."
+  ]
+ },
+ {
+  "id": "kylling-fajitas-paprika",
+  "title": "Kyllingfajitas med paprika og løk",
+  "category": "middag",
+  "mainProtein": "kylling",
+  "minutes": 30,
+  "servings": 4,
+  "tags": [
+   "meksikansk",
+   "rask"
+  ],
+  "ingredients": [
+   {
+    "foodId": "03.205",
+    "qty": 600,
+    "unit": "g",
+    "note": "i strimler"
+   },
+   {
+    "foodId": "x.007",
+    "qty": 4,
+    "unit": "stk"
+   },
+   {
+    "foodId": "06.048",
+    "qty": 2,
+    "unit": "stk",
+    "note": "i strimler"
+   },
+   {
+    "foodId": "06.047",
+    "qty": 1,
+    "unit": "stk",
+    "note": "i strimler"
+   },
+   {
+    "foodId": "06.042",
+    "qty": 2,
+    "unit": "stk",
+    "note": "i båter"
+   },
+   {
+    "foodId": "06.164",
+    "qty": 1,
+    "unit": "ts"
+   },
+   {
+    "foodId": "06.266",
+    "qty": 1,
+    "unit": "ts"
+   },
+   {
+    "foodId": "06.603",
+    "qty": 1,
+    "unit": "stk"
+   },
+   {
+    "foodId": "08.235",
+    "qty": 1,
+    "unit": "ss"
+   },
+   {
+    "foodId": "01.087",
+    "qty": 1,
+    "unit": "dl"
+   }
+  ],
+  "steps": [
+   "Bland kylling med paprikapulver, spisskummen, salt og limesaft.",
+   "Stek kyllingen i rapsolje på høy varme i 6 minutter og ta den ut.",
+   "Stek paprika og løk i 5 minutter til de er møre men faste.",
+   "Varm tortillaene i en tørr panne.",
+   "Server kylling og grønnsaker i lefsene med rømme."
+  ]
+ },
+ {
+  "id": "kalkunchili-kidneybonner",
+  "title": "Kalkunchili med kidneybønner og mais",
+  "category": "middag",
+  "mainProtein": "kalkun",
+  "minutes": 45,
+  "servings": 4,
+  "tags": [
+   "meal prep",
+   "langkok"
+  ],
+  "ingredients": [
+   {
+    "foodId": "03.204",
+    "qty": 500,
+    "unit": "g",
+    "note": "malt"
+   },
+   {
+    "foodId": "06.133",
+    "qty": 3,
+    "unit": "dl"
+   },
+   {
+    "foodId": "06.070",
+    "qty": 1,
+    "unit": "boks"
+   },
+   {
+    "foodId": "06.736",
+    "qty": 1,
+    "unit": "dl"
+   },
+   {
+    "foodId": "06.042",
+    "qty": 1,
+    "unit": "stk",
+    "note": "finhakket"
+   },
+   {
+    "foodId": "06.152",
+    "qty": 1,
+    "unit": "ts"
+   },
+   {
+    "foodId": "06.266",
+    "qty": 1,
+    "unit": "ts"
+   },
+   {
+    "foodId": "06.080",
+    "qty": 2,
+    "unit": "ss"
+   },
+   {
+    "foodId": "05.212",
+    "qty": 2,
+    "unit": "dl"
+   },
+   {
+    "foodId": "01.087",
+    "qty": 0.5,
+    "unit": "dl"
+   }
+  ],
+  "steps": [
+   "Stek løk og kalkunkjøtt i en gryte til kjøttet er brunt.",
+   "Rør inn tomatpuré, chilipulver og spisskummen.",
+   "Tilsett hakkede tomater, bønner og mais, og la det småkoke i 25 minutter.",
+   "Kok risen etter anvisningen på pakken.",
+   "Server chilien med ris og en skje rømme."
+  ]
+ },
+ {
+  "id": "pollo-asado-kyllinglar-lime",
+  "title": "Pollo asado med lime og hvitløk",
+  "category": "middag",
+  "mainProtein": "kylling",
+  "minutes": 60,
+  "servings": 4,
+  "tags": [
+   "ovn",
+   "meksikansk"
+  ],
+  "ingredients": [
+   {
+    "foodId": "03.332",
+    "qty": 900,
+    "unit": "g"
+   },
+   {
+    "foodId": "06.603",
+    "qty": 3,
+    "unit": "stk"
+   },
+   {
+    "foodId": "06.038",
+    "qty": 4,
+    "unit": "fedd",
+    "note": "finhakket"
+   },
+   {
+    "foodId": "06.164",
+    "qty": 2,
+    "unit": "ts"
+   },
+   {
+    "foodId": "06.266",
+    "qty": 1,
+    "unit": "ts"
+   },
+   {
+    "foodId": "06.163",
+    "qty": 1,
+    "unit": "ts"
+   },
+   {
+    "foodId": "05.212",
+    "qty": 2,
+    "unit": "dl"
+   },
+   {
+    "foodId": "06.736",
+    "qty": 1.5,
+    "unit": "dl"
+   },
+   {
+    "foodId": "08.235",
+    "qty": 2,
+    "unit": "ss"
+   }
+  ],
+  "steps": [
+   "Bland limesaft, hvitløk, krydder og olje, og la kyllinglårene marinere i 15 minutter.",
+   "Sett ovnen på 200 grader og stek lårene i 40 minutter.",
+   "Kok risen og vend inn mais.",
+   "Server kyllingen med ris og limebåter."
+  ]
+ },
+ {
+  "id": "kylling-tinga-tostada-avokado",
+  "title": "Kylling tinga med avokado og tacoskjell",
+  "category": "middag",
+  "mainProtein": "kylling",
+  "minutes": 35,
+  "servings": 4,
+  "tags": [
+   "meksikansk"
+  ],
+  "ingredients": [
+   {
+    "foodId": "03.205",
+    "qty": 600,
+    "unit": "g",
+    "note": "kokt og strimlet"
+   },
+   {
+    "foodId": "06.070",
+    "qty": 1,
+    "unit": "boks"
+   },
+   {
+    "foodId": "06.125",
+    "qty": 2,
+    "unit": "stk",
+    "note": "hakket"
+   },
+   {
+    "foodId": "06.042",
+    "qty": 1,
+    "unit": "stk",
+    "note": "finhakket"
+   },
+   {
+    "foodId": "05.382",
+    "qty": 120,
+    "unit": "g"
+   },
+   {
+    "foodId": "06.524",
+    "qty": 250,
+    "unit": "g",
+    "note": "i skiver"
+   },
+   {
+    "foodId": "01.087",
+    "qty": 1,
+    "unit": "dl"
+   },
+   {
+    "foodId": "06.164",
+    "qty": 1,
+    "unit": "ts"
+   }
+  ],
+  "steps": [
+   "Stek løk til den er myk og tilsett jalapeño, tomater og paprikapulver.",
+   "La sausen koke inn i 8 minutter og bland inn kyllingen.",
+   "Varm tacoskjellene i ovnen i 3 minutter.",
+   "Fyll skjellene med kyllingblandingen, avokado og rømme."
+  ]
+ },
+ {
+  "id": "kalkun-fylt-paprika-meksikansk",
+  "title": "Fylt paprika med kalkun og svarte bønner",
+  "category": "middag",
+  "mainProtein": "kalkun",
+  "minutes": 50,
+  "servings": 4,
+  "tags": [
+   "ovn",
+   "meksikansk"
+  ],
+  "ingredients": [
+   {
+    "foodId": "03.204",
+    "qty": 500,
+    "unit": "g",
+    "note": "malt"
+   },
+   {
+    "foodId": "06.048",
+    "qty": 4,
+    "unit": "stk",
+    "note": "delt og uthulet"
+   },
+   {
+    "foodId": "06.132",
+    "qty": 1.5,
+    "unit": "dl"
+   },
+   {
+    "foodId": "05.212",
+    "qty": 1.5,
+    "unit": "dl"
+   },
+   {
+    "foodId": "06.202",
+    "qty": 250,
+    "unit": "g"
+   },
+   {
+    "foodId": "01.219",
+    "qty": 1.5,
+    "unit": "dl"
+   },
+   {
+    "foodId": "x.009",
+    "qty": 1,
+    "unit": "ss"
+   },
+   {
+    "foodId": "06.042",
+    "qty": 1,
+    "unit": "stk",
+    "note": "finhakket"
+   }
+  ],
+  "steps": [
+   "Kok risen. Sett ovnen på 200 grader.",
+   "Stek løk og kalkun, ha i tacokrydder, bønner og salsa og bland inn risen.",
+   "Fyll paprikahalvdelene og legg dem i et ildfast fat.",
+   "Dryss over ost og stek i 25 minutter."
+  ]
+ },
+ {
+  "id": "kylling-tortillasuppe-meksikansk",
+  "title": "Meksikansk tortillasuppe med kylling",
+  "category": "middag",
+  "mainProtein": "kylling",
+  "minutes": 35,
+  "servings": 4,
+  "tags": [
+   "suppe",
+   "meksikansk"
+  ],
+  "ingredients": [
+   {
+    "foodId": "03.205",
+    "qty": 500,
+    "unit": "g",
+    "note": "i terninger"
+   },
+   {
+    "foodId": "12.004",
+    "qty": 8,
+    "unit": "dl"
+   },
+   {
+    "foodId": "06.070",
+    "qty": 1,
+    "unit": "boks"
+   },
+   {
+    "foodId": "06.132",
+    "qty": 1.5,
+    "unit": "dl"
+   },
+   {
+    "foodId": "06.736",
+    "qty": 1,
+    "unit": "dl"
+   },
+   {
+    "foodId": "06.042",
+    "qty": 1,
+    "unit": "stk",
+    "note": "finhakket"
+   },
+   {
+    "foodId": "x.009",
+    "qty": 1,
+    "unit": "ss"
+   },
+   {
+    "foodId": "05.382",
+    "qty": 50,
+    "unit": "g",
+    "note": "knust"
+   },
+   {
+    "foodId": "06.524",
+    "qty": 150,
+    "unit": "g",
+    "note": "i terninger"
+   },
+   {
+    "foodId": "06.121",
+    "qty": 1,
+    "unit": "ss",
+    "note": "hakket"
+   }
+  ],
+  "steps": [
+   "Fres løk i en kjele og tilsett tacokrydder.",
+   "Hell i kraft og tomater og kok opp.",
+   "Legg i kylling, bønner og mais og la småkoke i 12 minutter.",
+   "Server med avokado, knust tacoskjell og koriander."
+  ]
+ },
+ {
+  "id": "kyllingfrikasse-gulrot-erter",
+  "title": "Kyllingfrikassé med gulrot og erter",
+  "category": "middag",
+  "mainProtein": "kylling",
+  "minutes": 40,
+  "servings": 4,
+  "tags": [
+   "norsk",
+   "kos"
+  ],
+  "ingredients": [
+   {
+    "foodId": "03.205",
+    "qty": 600,
+    "unit": "g",
+    "note": "i terninger"
+   },
+   {
+    "foodId": "06.036",
+    "qty": 300,
+    "unit": "g",
+    "note": "i skiver"
+   },
+   {
+    "foodId": "06.027",
+    "qty": 1.5,
+    "unit": "dl"
+   },
+   {
+    "foodId": "08.005",
+    "qty": 2,
+    "unit": "ss"
+   },
+   {
+    "foodId": "05.010",
+    "qty": 3,
+    "unit": "ss"
+   },
+   {
+    "foodId": "12.004",
+    "qty": 4,
+    "unit": "dl"
+   },
+   {
+    "foodId": "01.175",
+    "qty": 1,
+    "unit": "dl"
+   },
+   {
+    "foodId": "06.004",
+    "qty": 800,
+    "unit": "g",
+    "note": "skrellet"
+   }
+  ],
+  "steps": [
+   "Kok potetene møre i lettsaltet vann.",
+   "Surr kylling og gulrot i kraften i 12 minutter.",
+   "Smelt smør, rør inn hvetemel og jevn ut med kraften fra gryten.",
+   "Ha i erter og matfløte og la det koke i 3 minutter.",
+   "Server med potetene."
+  ]
+ },
+ {
+  "id": "kalkunkaker-kalkunkjott-brun-saus",
+  "title": "Kalkunkaker med brun saus og kokt kål",
+  "category": "middag",
+  "mainProtein": "kalkun",
+  "minutes": 40,
+  "servings": 4,
+  "tags": [
+   "norsk",
+   "kos"
+  ],
+  "ingredients": [
+   {
+    "foodId": "03.204",
+    "qty": 600,
+    "unit": "g",
+    "note": "malt"
+   },
+   {
+    "foodId": "05.010",
+    "qty": 3,
+    "unit": "ss"
+   },
+   {
+    "foodId": "01.236",
+    "qty": 1.5,
+    "unit": "dl"
+   },
+   {
+    "foodId": "06.037",
+    "qty": 0.5,
+    "unit": "stk",
+    "note": "i biter"
+   },
+   {
+    "foodId": "06.004",
+    "qty": 800,
+    "unit": "g",
+    "note": "skrellet"
+   },
+   {
+    "foodId": "08.005",
+    "qty": 2,
+    "unit": "ss"
+   },
+   {
+    "foodId": "12.004",
+    "qty": 3,
+    "unit": "dl"
+   },
+   {
+    "foodId": "10.126",
+    "qty": 1,
+    "unit": "ss"
+   }
+  ],
+  "steps": [
+   "Kok potetene møre.",
+   "Bland kalkunkjøtt, 2 ss mel, melk, salt og pepper til en jevn deig og form kaker.",
+   "Stek kakene i smør i 5 minutter på hver side.",
+   "Kok kålen mør i lettsaltet vann.",
+   "Kok opp kraft med soyasaus og resten av melet til en brun saus og server."
+  ]
+ },
+ {
+  "id": "ovnsbakt-kylling-rotgronnsaker",
+  "title": "Ovnsbakt kylling med rotgrønnsaker",
+  "category": "middag",
+  "mainProtein": "kylling",
+  "minutes": 70,
+  "servings": 4,
+  "tags": [
+   "norsk",
+   "ovn",
+   "uten gluten"
+  ],
+  "ingredients": [
+   {
+    "foodId": "03.332",
+    "qty": 900,
+    "unit": "g"
+   },
+   {
+    "foodId": "06.049",
+    "qty": 300,
+    "unit": "g",
+    "note": "i staver"
+   },
+   {
+    "foodId": "06.036",
+    "qty": 300,
+    "unit": "g",
+    "note": "i staver"
+   },
+   {
+    "foodId": "06.041",
+    "qty": 300,
+    "unit": "g",
+    "note": "i terninger"
+   },
+   {
+    "foodId": "06.004",
+    "qty": 500,
+    "unit": "g",
+    "note": "i båter"
+   },
+   {
+    "foodId": "06.172",
+    "qty": 1,
+    "unit": "ts"
+   },
+   {
+    "foodId": "08.019",
+    "qty": 2,
+    "unit": "ss"
+   },
+   {
+    "foodId": "12.022",
+    "qty": 1,
+    "unit": "ts"
+   }
+  ],
+  "steps": [
+   "Sett ovnen på 200 grader.",
+   "Legg grønnsakene i en stor langpanne og drypp over olivenolje, timian og salt.",
+   "Legg kyllinglårene oppå og stek i 45–50 minutter.",
+   "La det hvile i 5 minutter før servering."
+  ]
+ },
+ {
+  "id": "kyllingsuppe-grontsaker-norsk",
+  "title": "Norsk kyllingsuppe med grønnsaker og nudler",
+  "category": "middag",
+  "mainProtein": "kylling",
+  "minutes": 40,
+  "servings": 4,
+  "tags": [
+   "norsk",
+   "suppe"
+  ],
+  "ingredients": [
+   {
+    "foodId": "03.205",
+    "qty": 500,
+    "unit": "g",
+    "note": "i terninger"
+   },
+   {
+    "foodId": "06.036",
+    "qty": 250,
+    "unit": "g",
+    "note": "i skiver"
+   },
+   {
+    "foodId": "06.284",
+    "qty": 1,
+    "unit": "stk",
+    "note": "i skiver"
+   },
+   {
+    "foodId": "06.060",
+    "qty": 150,
+    "unit": "g",
+    "note": "i terninger"
+   },
+   {
+    "foodId": "12.004",
+    "qty": 12,
+    "unit": "dl"
+   },
+   {
+    "foodId": "05.330",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "foodId": "06.050",
+    "qty": 1,
+    "unit": "ss",
+    "note": "hakket"
+   },
+   {
+    "foodId": "06.004",
+    "qty": 300,
+    "unit": "g",
+    "note": "i terninger"
+   }
+  ],
+  "steps": [
+   "Kok opp kraften og legg i gulrot, sellerirot og poteter. La det småkoke i 10 minutter.",
+   "Ha i purre og kylling og la det koke i 10 minutter.",
+   "Tilsett eggnudlene og kok i 4 minutter.",
+   "Smak til med salt og pepper og dryss over persille."
+  ]
+ },
+ {
+  "id": "kalkunstek-tyttebaer-soyasaus",
+  "title": "Kalkunfilet med tyttebærsaus og potetgrateng",
+  "category": "middag",
+  "mainProtein": "kalkun",
+  "minutes": 60,
+  "servings": 4,
+  "tags": [
+   "norsk",
+   "ovn"
+  ],
+  "ingredients": [
+   {
+    "foodId": "03.204",
+    "qty": 700,
+    "unit": "g"
+   },
+   {
+    "foodId": "06.515",
+    "qty": 1,
+    "unit": "dl"
+   },
+   {
+    "foodId": "01.175",
+    "qty": 1.5,
+    "unit": "dl"
+   },
+   {
+    "foodId": "06.004",
+    "qty": 800,
+    "unit": "g",
+    "note": "i tynne skiver"
+   },
+   {
+    "foodId": "08.005",
+    "qty": 1,
+    "unit": "ss"
+   },
+   {
+    "foodId": "12.004",
+    "qty": 1,
+    "unit": "dl"
+   },
+   {
+    "foodId": "06.038",
+    "qty": 2,
+    "unit": "fedd",
+    "note": "finhakket"
+   }
+  ],
+  "steps": [
+   "Sett ovnen på 180 grader. Legg potetskiver og hvitløk i et fat og hell over fløte og kraft.",
+   "Stek potetene i 25 minutter.",
+   "Brun kalkunfileten i smør i 2 minutter på hver side og legg den ved siden av potetene.",
+   "Stek i 20 minutter til kalkunen er gjennomstekt.",
+   "Kok tyttebær med litt vann og server med skivet kalkun."
+  ]
+ },
+ {
+  "id": "kyllingform-brokkoli-ost",
+  "title": "Kyllinggrateng med brokkoli og potet",
+  "category": "middag",
+  "mainProtein": "kylling",
+  "minutes": 50,
+  "servings": 4,
+  "tags": [
+   "norsk",
+   "ovn"
+  ],
+  "ingredients": [
+   {
+    "foodId": "03.205",
+    "qty": 600,
+    "unit": "g",
+    "note": "i terninger"
+   },
+   {
+    "foodId": "06.018",
+    "qty": 400,
+    "unit": "g",
+    "note": "i buketter"
+   },
+   {
+    "foodId": "06.004",
+    "qty": 600,
+    "unit": "g",
+    "note": "kokt og i skiver"
+   },
+   {
+    "foodId": "01.027",
+    "qty": 1.5,
+    "unit": "dl",
+    "note": "revet"
+   },
+   {
+    "foodId": "01.175",
+    "qty": 1.5,
+    "unit": "dl"
+   },
+   {
+    "foodId": "06.042",
+    "qty": 1,
+    "unit": "stk",
+    "note": "finhakket"
+   },
+   {
+    "foodId": "12.008",
+    "qty": 1,
+    "unit": "ss"
+   }
+  ],
+  "steps": [
+   "Sett ovnen på 200 grader.",
+   "Bland fløte, sennep, salt og pepper.",
+   "Legg potet, kylling, brokkoli og løk i et ildfast fat og hell over fløtemiksen.",
+   "Dryss over ost og stek i 30 minutter."
+  ]
+ },
+ {
+  "id": "kalkunlapskaus-kalrot-gulrot",
+  "title": "Kalkunlapskaus med kålrot og gulrot",
+  "category": "middag",
+  "mainProtein": "kalkun",
+  "minutes": 50,
+  "servings": 4,
+  "tags": [
+   "norsk",
+   "langkok"
+  ],
+  "ingredients": [
+   {
+    "foodId": "03.204",
+    "qty": 600,
+    "unit": "g",
+    "note": "i terninger"
+   },
+   {
+    "foodId": "06.041",
+    "qty": 300,
+    "unit": "g",
+    "note": "i terninger"
+   },
+   {
+    "foodId": "06.036",
+    "qty": 300,
+    "unit": "g",
+    "note": "i terninger"
+   },
+   {
+    "foodId": "06.004",
+    "qty": 600,
+    "unit": "g",
+    "note": "i terninger"
+   },
+   {
+    "foodId": "06.042",
+    "qty": 1,
+    "unit": "stk",
+    "note": "hakket"
+   },
+   {
+    "foodId": "12.004",
+    "qty": 6,
+    "unit": "dl"
+   },
+   {
+    "foodId": "06.171",
+    "qty": 1,
+    "unit": "ts"
+   },
+   {
+    "foodId": "06.050",
+    "qty": 1,
+    "unit": "ss",
+    "note": "hakket"
+   }
+  ],
+  "steps": [
+   "Brun kalkunen med løk i en gryte i 5 minutter.",
+   "Hell på kraft og tilsett kålrot, gulrot og timian.",
+   "La det småkoke i 15 minutter, tilsett potetene og kok i 15 minutter til.",
+   "Dryss over persille og server."
+  ]
+ }
+]

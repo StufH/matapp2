@@ -1,0 +1,1639 @@
+[
+  {
+    "id": "kjottdeig-spaghetti-bolognese",
+    "title": "Klassisk spaghetti bolognese med storfe",
+    "category": "middag",
+    "mainProtein": "storfe",
+    "minutes": 45,
+    "servings": 4,
+    "tags": [
+      "familiemat",
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.397",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "foodId": "05.016",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.036",
+        "qty": 2,
+        "unit": "stk",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 3,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 1,
+        "unit": "boks"
+      },
+      {
+        "foodId": "06.080",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "01.200",
+        "qty": 0.5,
+        "unit": "dl",
+        "note": "revet"
+      }
+    ],
+    "steps": [
+      "Fres løk, gulrot og hvitløk i olivenolje i en stor kjele i 5 minutter.",
+      "Tilsett kjøttdeigen og brun den godt mens du rører i den.",
+      "Rør inn tomatpuré og hakkede tomater, og la sausen småkoke i 25 minutter.",
+      "Kok pastaen etter anvisningen på pakken og hell av vannet.",
+      "Server sausen over pastaen og strø over revet parmesan."
+    ]
+  },
+  {
+    "id": "kyllingdeig-tikka-med-basmatiris",
+    "title": "Kyllingdeig-tikka med basmatiris",
+    "category": "middag",
+    "mainProtein": "kylling",
+    "minutes": 30,
+    "servings": 3,
+    "tags": [
+      "indisk",
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.366",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "foodId": "05.305",
+        "qty": 2.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 3,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.108",
+        "qty": 1,
+        "unit": "ss",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.164",
+        "qty": 2,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 1,
+        "unit": "boks"
+      },
+      {
+        "foodId": "01.334",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.027",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Kok risen etter anvisningen på pakken.",
+      "Fres løk, hvitløk og ingefær i rapsolje til løken er myk.",
+      "Tilsett kyllingdeig og paprikapulver, og stek til kjøttet er gjennomstekt.",
+      "Hell i hakkede tomater og erter, og la det småkoke i 10 minutter.",
+      "Rør inn yoghurten og varm gjennom uten å koke. Server med risen."
+    ]
+  },
+  {
+    "id": "kalkungryte-med-kidneybonner",
+    "title": "Kalkungryte med kidneybønner og mais",
+    "category": "middag",
+    "mainProtein": "kalkun",
+    "minutes": 35,
+    "servings": 4,
+    "tags": [
+      "gryterett",
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.239",
+        "qty": 600,
+        "unit": "g",
+        "note": "kvernet eller finhakket"
+      },
+      {
+        "foodId": "06.133",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.736",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.048",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 1,
+        "unit": "boks"
+      },
+      {
+        "foodId": "x.009",
+        "qty": 1,
+        "unit": "pakke"
+      },
+      {
+        "foodId": "05.212",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Kok risen etter anvisningen på pakken.",
+      "Stek løk og kalkun i rapsolje til kjøttet er gjennomstekt.",
+      "Tilsett paprika og tacokrydder, og rør rundt i 2 minutter.",
+      "Hell i tomater, bønner og mais, og småkok i 15 minutter.",
+      "Server gryten med ris."
+    ]
+  },
+  {
+    "id": "kjottboller-i-brunsaus-med-potet",
+    "title": "Kjøttkaker i løksaus med kokte poteter",
+    "category": "middag",
+    "mainProtein": "storfe",
+    "minutes": 50,
+    "servings": 4,
+    "tags": [
+      "norsk",
+      "husmannskost"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.397",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.236",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "05.010",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 2,
+        "unit": "stk",
+        "note": "1 finhakket og 1 i skiver"
+      },
+      {
+        "foodId": "06.004",
+        "qty": 800,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.015",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.036",
+        "qty": 3,
+        "unit": "stk"
+      }
+    ],
+    "steps": [
+      "Bland kjøttdeig, melk, mel og finhakket løk, og krydre med salt og pepper.",
+      "Form kjøttkaker og stek dem i smør til de er gyldne og gjennomstekt.",
+      "Fres løkskivene i samme panne, og tilsett kraft og fløte. La sausen koke inn litt.",
+      "Kok potetene og gulrøttene møre i lett saltet vann.",
+      "Server kjøttkakene med saus, poteter og gulrot."
+    ]
+  },
+  {
+    "id": "kalkunburger-med-sotpotetfries",
+    "title": "Kalkunburger med søtpotetbåter",
+    "category": "middag",
+    "mainProtein": "kalkun",
+    "minutes": 40,
+    "servings": 4,
+    "tags": [
+      "ovn",
+      "burger"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.239",
+        "qty": 600,
+        "unit": "g",
+        "note": "kvernet"
+      },
+      {
+        "foodId": "05.061",
+        "qty": 4,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.136",
+        "qty": 3,
+        "unit": "stk",
+        "note": "i båter"
+      },
+      {
+        "foodId": "01.027",
+        "qty": 0.5,
+        "unit": "dl",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.059",
+        "qty": 4,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.069",
+        "qty": 2,
+        "unit": "stk",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.079",
+        "qty": 2,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Stek søtpotetbåtene i ovnen på 220 grader i 25 minutter med olivenolje og salt.",
+      "Form kalkunen til fire burgere og stek dem 4–5 minutter på hver side.",
+      "Strø cheddar over burgerne mot slutten av steketiden.",
+      "Legg salat, tomat og burger i brødene, og tilsett ketchup.",
+      "Server med søtpotetbåtene ved siden av."
+    ]
+  },
+  {
+    "id": "taco-med-kjottdeig-og-svarte-bonner",
+    "title": "Tacotirsdag med storfe og svarte bønner",
+    "category": "middag",
+    "mainProtein": "storfe",
+    "minutes": 25,
+    "servings": 4,
+    "tags": [
+      "taco",
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.397",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "foodId": "x.009",
+        "qty": 1,
+        "unit": "pakke"
+      },
+      {
+        "foodId": "06.132",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "x.007",
+        "qty": 8,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.202",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.087",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.059",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.069",
+        "qty": 2,
+        "unit": "stk",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.736",
+        "qty": 1,
+        "unit": "dl"
+      }
+    ],
+    "steps": [
+      "Brun kjøttdeigen i en tørr stekepanne.",
+      "Tilsett tacokrydder, bønner og litt vann, og småkok i 5 minutter.",
+      "Varm tortillaene i en tørr panne eller i ovnen.",
+      "Skjær salat og tomat, og sett frem rømme, salsa og mais.",
+      "La alle fylle sine egne tortillaer med kjøttblandingen og tilbehør."
+    ]
+  },
+  {
+    "id": "kyllingdeig-pad-thai-light",
+    "title": "Kyllingdeig-nudler med soya og ingefær",
+    "category": "middag",
+    "mainProtein": "kylling",
+    "minutes": 20,
+    "servings": 3,
+    "tags": [
+      "asiatisk",
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.366",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "foodId": "05.331",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.113",
+        "qty": 4,
+        "unit": "stk",
+        "note": "i ringer"
+      },
+      {
+        "foodId": "06.036",
+        "qty": 2,
+        "unit": "stk",
+        "note": "i strimler"
+      },
+      {
+        "foodId": "06.108",
+        "qty": 1,
+        "unit": "ss",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.105",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "10.177",
+        "qty": 2,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Bløtlegg risnudlene etter anvisningen og hell av vannet.",
+      "Stek kyllingdeigen i sesamolje til den er gjennomstekt.",
+      "Tilsett ingefær, hvitløk og gulrot, og stek i 3 minutter.",
+      "Hell i soyasaus og sweet chili, og vend inn nudlene.",
+      "Strø vårløk over og server med en gang."
+    ]
+  },
+  {
+    "id": "lasagne-med-kjottdeig-og-spinat",
+    "title": "Lasagne med storfe og spinat",
+    "category": "middag",
+    "mainProtein": "storfe",
+    "minutes": 70,
+    "servings": 4,
+    "tags": [
+      "ovn",
+      "familiemat"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.397",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "foodId": "05.226",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 1,
+        "unit": "boks"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.065",
+        "qty": 200,
+        "unit": "g",
+        "note": "tint"
+      },
+      {
+        "foodId": "01.087",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "01.066",
+        "qty": 1.5,
+        "unit": "dl",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.080",
+        "qty": 2,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Brun løk, hvitløk og kjøttdeig, og tilsett tomater og tomatpuré. Småkok i 15 minutter.",
+      "Rør inn spinaten og la den varme seg.",
+      "Legg lag på lag med pasta, kjøttsaus og rømme i et ildfast fat.",
+      "Dryss mozzarella på toppen.",
+      "Stek på 200 grader i 30 minutter til overflaten er gyllen."
+    ]
+  },
+  {
+    "id": "kyllingdeig-pasta-med-pesto",
+    "title": "Pasta med kyllingdeig, pesto og cherrytomater",
+    "category": "middag",
+    "mainProtein": "kylling",
+    "minutes": 20,
+    "servings": 3,
+    "tags": [
+      "rask",
+      "pasta"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.366",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "foodId": "x.003",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.144",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.752",
+        "qty": 200,
+        "unit": "g",
+        "note": "halverte"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "01.200",
+        "qty": 0.5,
+        "unit": "dl",
+        "note": "revet"
+      }
+    ],
+    "steps": [
+      "Kok proteinpastaen etter anvisningen og spar litt kokevann.",
+      "Stek kyllingdeigen i olivenolje med hvitløk til den er gjennomstekt.",
+      "Tilsett cherrytomatene og stek i 3 minutter.",
+      "Vend inn pasta, pesto og et par ss kokevann.",
+      "Server med revet parmesan."
+    ]
+  },
+  {
+    "id": "kalkunboller-i-tomatsaus-med-spaghetti",
+    "title": "Kalkunboller i tomatsaus med proteinspaghetti",
+    "category": "middag",
+    "mainProtein": "kalkun",
+    "minutes": 35,
+    "servings": 4,
+    "tags": [
+      "familiemat"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.239",
+        "qty": 600,
+        "unit": "g",
+        "note": "kvernet"
+      },
+      {
+        "foodId": "x.003",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 2,
+        "unit": "boks"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 3,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "05.003",
+        "qty": 0.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "01.200",
+        "qty": 0.5,
+        "unit": "dl",
+        "note": "revet"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Bland kalkun, havregryn, halvparten av løken og parmesan, og form små boller.",
+      "Stek bollene i olivenolje til de er gylne.",
+      "Fres resten av løk og hvitløk, og tilsett tomater. Småkok i 10 minutter.",
+      "Legg bollene i sausen og la dem trekke i 10 minutter.",
+      "Kok pastaen og server med bollene og sausen."
+    ]
+  },
+  {
+    "id": "chili-con-carne-med-ris",
+    "title": "Chili con carne med storfe og ris",
+    "category": "middag",
+    "mainProtein": "storfe",
+    "minutes": 50,
+    "servings": 4,
+    "tags": [
+      "meal prep",
+      "kryddret"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.397",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.133",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 1,
+        "unit": "boks"
+      },
+      {
+        "foodId": "06.080",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.048",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "06.152",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.164",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "05.212",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "01.087",
+        "qty": 1,
+        "unit": "dl"
+      }
+    ],
+    "steps": [
+      "Fres løk og kjøttdeig til kjøttet er brunt.",
+      "Tilsett paprika, chilipulver, paprikapulver og tomatpuré.",
+      "Hell i tomater og bønner, og småkok i 30 minutter.",
+      "Kok risen etter anvisningen på pakken.",
+      "Server chilien med ris og en klatt rømme."
+    ]
+  },
+  {
+    "id": "kyllingfrikadeller-med-tzatziki",
+    "title": "Kyllingfrikadeller med tzatziki og pita",
+    "category": "middag",
+    "mainProtein": "kylling",
+    "minutes": 30,
+    "servings": 3,
+    "tags": [
+      "gresk",
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.366",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "foodId": "05.188",
+        "qty": 3,
+        "unit": "stk"
+      },
+      {
+        "foodId": "01.334",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.010",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.259",
+        "qty": 1,
+        "unit": "klype",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.164",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.069",
+        "qty": 2,
+        "unit": "stk"
+      }
+    ],
+    "steps": [
+      "Bland kyllingdeig, paprikapulver og en hvitløksfedd, og form små frikadeller.",
+      "Stek frikadellene i olivenolje i 8–10 minutter til de er gjennomstekt.",
+      "Bland yoghurt, revet agurk, resten av hvitløken og mynte til tzatziki.",
+      "Varm pitabrødene.",
+      "Server frikadellene i pita med tomat og tzatziki."
+    ]
+  },
+  {
+    "id": "storfe-og-bonner-i-tortillagrateng",
+    "title": "Tortillagrateng med storfe og bønner",
+    "category": "middag",
+    "mainProtein": "storfe",
+    "minutes": 45,
+    "servings": 4,
+    "tags": [
+      "ovn",
+      "grateng"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.397",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "foodId": "x.007",
+        "qty": 6,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.132",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.202",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "x.009",
+        "qty": 1,
+        "unit": "pakke"
+      },
+      {
+        "foodId": "01.027",
+        "qty": 1,
+        "unit": "dl",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.048",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "01.087",
+        "qty": 1,
+        "unit": "dl"
+      }
+    ],
+    "steps": [
+      "Brun kjøttdeigen og rør inn tacokrydder, bønner og salsa.",
+      "Legg tortillaer og kjøttblanding i lag i et ildfast fat.",
+      "Del paprika i terninger og strø over.",
+      "Smør rømme over toppen og dryss over cheddar.",
+      "Stek på 200 grader i 20 minutter til osten er gylden."
+    ]
+  },
+  {
+    "id": "kalkunwok-med-hvitlok-og-brokkoli",
+    "title": "Kalkunwok med brokkoli og eggnudler",
+    "category": "middag",
+    "mainProtein": "kalkun",
+    "minutes": 20,
+    "servings": 3,
+    "tags": [
+      "wok",
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.239",
+        "qty": 500,
+        "unit": "g",
+        "note": "kvernet"
+      },
+      {
+        "foodId": "05.330",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.018",
+        "qty": 300,
+        "unit": "g",
+        "note": "i buketter"
+      },
+      {
+        "foodId": "06.048",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i strimler"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 3,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.105",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.108",
+        "qty": 1,
+        "unit": "ss",
+        "note": "revet"
+      }
+    ],
+    "steps": [
+      "Kok eggnudlene etter anvisningen og hell av vannet.",
+      "Stek kalkunen i sesamolje i en wok til den er gjennomstekt.",
+      "Tilsett brokkoli, paprika, hvitløk og ingefær, og wok i 4 minutter.",
+      "Hell over soyasaus og vend inn nudlene.",
+      "Server rett fra woken."
+    ]
+  },
+  {
+    "id": "ovnsbakt-kjottdeigpai-med-spinat",
+    "title": "Kjøttdeigpai med spinat og fetaost",
+    "category": "middag",
+    "mainProtein": "storfe",
+    "minutes": 55,
+    "servings": 4,
+    "tags": [
+      "ovn",
+      "pai"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.397",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "foodId": "10.130",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.064",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.188",
+        "qty": 1,
+        "unit": "dl",
+        "note": "smuldret"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 3,
+        "unit": "stk"
+      },
+      {
+        "foodId": "01.015",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "hakket"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Legg butterdeig i en pai-form og forstek på 200 grader i 10 minutter.",
+      "Brun løk og kjøttdeig i olivenolje, og tilsett spinaten til den faller sammen.",
+      "Pisk egg og fløte sammen og krydre.",
+      "Fordel kjøttblandingen og fetaost i paiskallet.",
+      "Hell over eggeblandingen og stek i 30 minutter."
+    ]
+  },
+  {
+    "id": "kyllingdeig-i-kokoskarri",
+    "title": "Kyllingdeig i kokoskarri med jasminris",
+    "category": "middag",
+    "mainProtein": "kylling",
+    "minutes": 30,
+    "servings": 3,
+    "tags": [
+      "karri",
+      "asiatisk"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.366",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.701",
+        "qty": 4,
+        "unit": "dl"
+      },
+      {
+        "foodId": "10.131",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "05.306",
+        "qty": 2.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.048",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i strimler"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.027",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.121",
+        "qty": 1,
+        "unit": "klype",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.603",
+        "qty": 0.5,
+        "unit": "stk"
+      }
+    ],
+    "steps": [
+      "Kok jasminrisen etter anvisningen på pakken.",
+      "Fres løk og karripasta, og tilsett kyllingdeigen. Stek til den er gjennomstekt.",
+      "Hell i kokosmelk, paprika og erter, og la det småkoke i 10 minutter.",
+      "Klem lime over karrien.",
+      "Server over risen med fersk koriander."
+    ]
+  },
+  {
+    "id": "kjottdeig-stroganoff-med-pasta",
+    "title": "Stroganoff på kjøttdeig med pasta",
+    "category": "middag",
+    "mainProtein": "storfe",
+    "minutes": 30,
+    "servings": 4,
+    "tags": [
+      "rask",
+      "familiemat"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.397",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "foodId": "05.016",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.126",
+        "qty": 300,
+        "unit": "g",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.080",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "01.087",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "12.008",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 1,
+        "unit": "dl"
+      }
+    ],
+    "steps": [
+      "Kok pastaen etter anvisningen.",
+      "Brun kjøttdeig og løk, og tilsett sopp. Stek til soppen er myk.",
+      "Rør inn tomatpuré, kraft og sennep.",
+      "Tilsett rømmen og varm opp uten å koke.",
+      "Server stroganoffen med pasta."
+    ]
+  },
+  {
+    "id": "kalkunkjottboller-med-bulgur",
+    "title": "Kalkunkjøttboller med bulgur og yoghurtsaus",
+    "category": "middag",
+    "mainProtein": "kalkun",
+    "minutes": 35,
+    "servings": 3,
+    "tags": [
+      "middelhav",
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.239",
+        "qty": 500,
+        "unit": "g",
+        "note": "kvernet"
+      },
+      {
+        "foodId": "05.233",
+        "qty": 2.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.050",
+        "qty": 1,
+        "unit": "ss",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.164",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "01.334",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd",
+        "note": "finhakket"
+      },
+      {
+        "foodId": "06.752",
+        "qty": 150,
+        "unit": "g",
+        "note": "halverte"
+      },
+      {
+        "foodId": "06.010",
+        "qty": 0.5,
+        "unit": "stk"
+      }
+    ],
+    "steps": [
+      "Kok bulguren i lett saltet vann i 12 minutter og hell av vannet.",
+      "Bland kalkun, persille, paprikapulver og en hvitløksfedd, og form boller.",
+      "Stek bollene i en panne til de er gjennomstekt.",
+      "Bland yoghurt og resten av hvitløken til en saus.",
+      "Server bollene med bulgur, tomat, agurk og yoghurtsaus."
+    ]
+  },
+  {
+    "id": "sloppy-joe-med-kjottdeig",
+    "title": "Sloppy joe med storfe og coleslaw",
+    "category": "middag",
+    "mainProtein": "storfe",
+    "minutes": 30,
+    "servings": 4,
+    "tags": [
+      "amerikansk",
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.397",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "foodId": "05.061",
+        "qty": 4,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.079",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.080",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.093",
+        "qty": 2,
+        "unit": "dl",
+        "note": "finstrimlet"
+      },
+      {
+        "foodId": "06.036",
+        "qty": 1,
+        "unit": "stk",
+        "note": "revet"
+      },
+      {
+        "foodId": "01.087",
+        "qty": 1,
+        "unit": "dl"
+      }
+    ],
+    "steps": [
+      "Brun løk og kjøttdeig i en stor panne.",
+      "Rør inn ketchup og tomatpuré, og småkok i 10 minutter.",
+      "Bland rødkål, gulrot og rømme til coleslaw.",
+      "Varm hamburgerbrødene.",
+      "Fyll brødene med kjøttblanding og coleslaw."
+    ]
+  },
+  {
+    "id": "kyllingdeig-fyllte-paprika",
+    "title": "Fylt paprika med kyllingdeig og ris",
+    "category": "middag",
+    "mainProtein": "kylling",
+    "minutes": 45,
+    "servings": 3,
+    "tags": [
+      "ovn"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.366",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.048",
+        "qty": 3,
+        "unit": "stk",
+        "note": "halvert og uthulet"
+      },
+      {
+        "foodId": "05.254",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 1,
+        "unit": "boks"
+      },
+      {
+        "foodId": "01.066",
+        "qty": 1,
+        "unit": "dl",
+        "note": "revet"
+      },
+      {
+        "foodId": "06.164",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Brun løk og kyllingdeig til kjøttet er gjennomstekt.",
+      "Rør inn kokt ris, paprikapulver og halvparten av tomatene.",
+      "Fyll paprikahalvdelene med blandingen.",
+      "Hell resten av tomatene i et ildfast fat og sett paprikaene oppi.",
+      "Strø mozzarella over og stek på 200 grader i 25 minutter."
+    ]
+  },
+  {
+    "id": "kjottdeig-risotto-med-parmesan",
+    "title": "Kjøttdeig-risotto med sopp og parmesan",
+    "category": "middag",
+    "mainProtein": "storfe",
+    "minutes": 40,
+    "servings": 4,
+    "tags": [
+      "italiensk"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.397",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "foodId": "05.384",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.126",
+        "qty": 200,
+        "unit": "g",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "hakket"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 8,
+        "unit": "dl"
+      },
+      {
+        "foodId": "01.200",
+        "qty": 1,
+        "unit": "dl",
+        "note": "revet"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Brun kjøttdeig, løk og sopp i smør.",
+      "Tilsett risottorisen og rør i et minutt.",
+      "Tilsett kraften litt etter litt, og rør til risen er mør, cirka 20 minutter.",
+      "Rør inn parmesan.",
+      "Server med en gang."
+    ]
+  },
+  {
+    "id": "kalkunwraps-med-hummus",
+    "title": "Kalkunwraps med hummus og grønnsaker",
+    "category": "middag",
+    "mainProtein": "kalkun",
+    "minutes": 20,
+    "servings": 3,
+    "tags": [
+      "rask",
+      "wrap"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.239",
+        "qty": 500,
+        "unit": "g",
+        "note": "kvernet"
+      },
+      {
+        "foodId": "05.381",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.679",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.059",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.069",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.010",
+        "qty": 0.5,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.164",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Stek kalkunen i olivenolje med paprikapulver til den er gjennomstekt.",
+      "Smør hummus på hver tortillalefse.",
+      "Del tomat og agurk i skiver og legg på sammen med salat.",
+      "Fordel kalkunen over.",
+      "Rull sammen og skjær i to."
+    ]
+  },
+  {
+    "id": "kjottdeig-moussaka-light",
+    "title": "Moussaka på kjøttdeig med aubergine",
+    "category": "middag",
+    "mainProtein": "storfe",
+    "minutes": 60,
+    "servings": 4,
+    "tags": [
+      "ovn",
+      "gresk"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.397",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.015",
+        "qty": 2,
+        "unit": "stk",
+        "note": "i skiver"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 1,
+        "unit": "boks"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "hakket"
+      },
+      {
+        "foodId": "01.334",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "01.200",
+        "qty": 0.5,
+        "unit": "dl",
+        "note": "revet"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 2,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Stek aubergineskivene i olivenolje til de er myke.",
+      "Brun løk og kjøttdeig, og tilsett tomater. Småkok i 10 minutter.",
+      "Legg aubergine og kjøttsaus i lag i et ildfast fat.",
+      "Bland yoghurt, egg og parmesan, og hell over.",
+      "Stek på 200 grader i 30 minutter til toppen er gyllen."
+    ]
+  },
+  {
+    "id": "kyllingdeig-lomper-med-agurk",
+    "title": "Kyllingdeigtaco i lompe med agurk",
+    "category": "middag",
+    "mainProtein": "kylling",
+    "minutes": 20,
+    "servings": 3,
+    "tags": [
+      "norsk",
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.366",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "foodId": "05.084",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.010",
+        "qty": 1,
+        "unit": "stk",
+        "note": "i strimler"
+      },
+      {
+        "foodId": "06.058",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "01.334",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.164",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.550",
+        "qty": 0.5,
+        "unit": "stk"
+      }
+    ],
+    "steps": [
+      "Stek kyllingdeigen i rapsolje med paprikapulver til den er gjennomstekt.",
+      "Bland yoghurt med litt sitronsaft.",
+      "Varm lompene.",
+      "Legg salat, agurk og kyllingdeig i lompene.",
+      "Topp med yoghurtsausen."
+    ]
+  },
+  {
+    "id": "kjottdeig-pannekake-gryte-med-kal",
+    "title": "Spisskålgryte med kjøttdeig og tomat",
+    "category": "middag",
+    "mainProtein": "storfe",
+    "minutes": 40,
+    "servings": 4,
+    "tags": [
+      "gryterett",
+      "langkok"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.397",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.067",
+        "qty": 0.5,
+        "unit": "stk",
+        "note": "i strimler"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 1,
+        "unit": "boks"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk",
+        "note": "hakket"
+      },
+      {
+        "foodId": "06.080",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.004",
+        "qty": 500,
+        "unit": "g",
+        "note": "i terninger"
+      },
+      {
+        "foodId": "08.235",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Brun løk og kjøttdeig i rapsolje i en stor kjele.",
+      "Tilsett kål og stek i 5 minutter.",
+      "Rør inn tomatpuré, tomater, kraft og poteter.",
+      "La gryten småkoke under lokk i 25 minutter.",
+      "Smak til med salt og pepper."
+    ]
+  }
+]

@@ -1,0 +1,1800 @@
+[
+  {
+    "id": "pulled-pork-i-ovn-med-coleslaw",
+    "title": "Pulled pork i ovn med coleslaw",
+    "category": "middag",
+    "mainProtein": "svin",
+    "minutes": 240,
+    "servings": 4,
+    "tags": [
+      "langkok",
+      "ovn",
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.083",
+        "qty": 1000,
+        "unit": "g"
+      },
+      {
+        "foodId": "09.001",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.164",
+        "qty": 2,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.154",
+        "qty": 2,
+        "unit": "ts"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 2,
+        "unit": "ts"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.037",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.036",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "01.011",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "12.027",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "05.061",
+        "qty": 4,
+        "unit": "stk"
+      }
+    ],
+    "steps": [
+      "Bland sukker, paprikapulver, hvitløkspulver og salt, og gni blandingen godt inn i kjøttet.",
+      "Legg kjøttet i en ildfast form med kraft, dekk tett med folie og stek ved 140 grader i 4 timer.",
+      "Riv kjøttet i striper med to gafler og vend det i kraften fra formen.",
+      "Riv kål og gulrot fint og bland med yoghurt og eddik til coleslaw.",
+      "Server kjøttet i hamburgerbrød med coleslaw."
+    ]
+  },
+  {
+    "id": "pulled-beef-fra-bogstek-med-bbq",
+    "title": "Pulled beef fra bogstek med BBQ-saus",
+    "category": "middag",
+    "mainProtein": "storfe",
+    "minutes": 210,
+    "servings": 4,
+    "tags": [
+      "langkok",
+      "ovn"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.221",
+        "qty": 900,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 2,
+        "unit": "stk",
+        "note": "i båter"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 4,
+        "unit": "fedd"
+      },
+      {
+        "foodId": "06.079",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "09.001",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "10.218",
+        "qty": 30,
+        "unit": "g"
+      },
+      {
+        "foodId": "12.027",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.164",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "x.007",
+        "qty": 4,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.093",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.011",
+        "qty": 1,
+        "unit": "dl"
+      }
+    ],
+    "steps": [
+      "Brun kjøttet raskt på alle sider i en stekepanne og legg det i en gryte.",
+      "Tilsett løk, hvitløk, ketchup, sukker, worcestersaus, eddik, paprika og kraft.",
+      "La gryten stå i ovnen ved 150 grader i 3 til 3,5 timer til kjøttet faller fra hverandre.",
+      "Riv kjøttet og rør det inn i saucen.",
+      "Server i varme tortillalefser med finstrimlet rødkål vendt i yoghurt."
+    ]
+  },
+  {
+    "id": "pulled-lam-med-spisskummen-og-couscous",
+    "title": "Pulled lam med spisskummen og couscous",
+    "category": "middag",
+    "mainProtein": "lam",
+    "minutes": 200,
+    "servings": 4,
+    "tags": [
+      "langkok",
+      "ovn"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.215",
+        "qty": 1000,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 4,
+        "unit": "fedd"
+      },
+      {
+        "foodId": "06.266",
+        "qty": 2,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.194",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.156",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "05.225",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.259",
+        "qty": 1,
+        "unit": "klype"
+      },
+      {
+        "foodId": "01.334",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 2,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Skjær løken i båter og legg den med hvitløk og lammebog i en gryte.",
+      "Strø over spisskummen, korianderfrø, kanel og salt, og tilsett hakkede tomater og kraft.",
+      "Stek tildekket ved 150 grader i 3 timer til kjøttet er mørt.",
+      "Riv kjøttet og bland det med litt av sausen.",
+      "Overhell couscousen med kokende vann, la den svelle og server med kjøttet og yoghurt."
+    ]
+  },
+  {
+    "id": "pulled-pork-tacos-med-lime-og-rodlok",
+    "title": "Pulled pork-tacos med lime og syltet løk",
+    "category": "middag",
+    "mainProtein": "svin",
+    "minutes": 200,
+    "servings": 4,
+    "tags": [
+      "langkok",
+      "ovn"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.083",
+        "qty": 1000,
+        "unit": "g"
+      },
+      {
+        "foodId": "x.009",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.603",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "12.027",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "09.002",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "05.248",
+        "qty": 8,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.121",
+        "qty": 4,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.202",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.011",
+        "qty": 1,
+        "unit": "dl"
+      }
+    ],
+    "steps": [
+      "Gni nakkekjøttet inn med tacokrydder og legg det i en form med hakkede tomater.",
+      "Dekk med folie og stek ved 150 grader i 3,5 timer.",
+      "Del løken i tynne ringer og la den stå i eddik, sukker og litt vann i 30 minutter.",
+      "Riv kjøttet og vend det i saften og presset lime.",
+      "Varm tortillaene og fyll dem med kjøtt, løk, salsa, koriander og yoghurt."
+    ]
+  },
+  {
+    "id": "biff-med-pepper-og-ovnspoteter",
+    "title": "Pepperbiff med ovnspoteter og sprøstekt løk",
+    "category": "middag",
+    "mainProtein": "storfe",
+    "minutes": 45,
+    "servings": 4,
+    "tags": [
+      "ovn"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.066",
+        "qty": 700,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.004",
+        "qty": 800,
+        "unit": "g"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.111",
+        "qty": 2,
+        "unit": "ts"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 2,
+        "unit": "ts"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.169",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "01.015",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk"
+      }
+    ],
+    "steps": [
+      "Del potetene i båter, vend dem i olje, salt og rosmarin, og stek dem ved 220 grader i 35 minutter.",
+      "Gni biffene inn med knust pepper og salt.",
+      "Stek biffene i smør i en het panne i 3 til 4 minutter på hver side, og la dem hvile under folie.",
+      "Stek løkringer sprø i samme panne og ta dem opp.",
+      "Hell kraft og fløte i pannen, kok inn til saus og server alt sammen."
+    ]
+  },
+  {
+    "id": "entrecote-med-chimichurri-og-sotpotet",
+    "title": "Entrecôte med persillesaus og søtpotetmos",
+    "category": "middag",
+    "mainProtein": "storfe",
+    "minutes": 35,
+    "servings": 3,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.054",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.136",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.050",
+        "qty": 4,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 4,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.119",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.115",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 2,
+        "unit": "ts"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.111",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Kok søtpotet i store biter i 15 minutter og mos dem med smør og salt.",
+      "Hakk persille, hvitløk og chili og rør det sammen med olje og rødvinseddik til en saus.",
+      "Krydre entrecôten med salt og pepper og stek den i en meget varm panne i 3 til 4 minutter på hver side.",
+      "La kjøttet hvile i 5 minutter og skjær det i skiver.",
+      "Server med moset søtpotet og sausen over."
+    ]
+  },
+  {
+    "id": "stekt-indrefilet-med-sopp-og-timian",
+    "title": "Indrefilet med soppsaus og timian",
+    "category": "middag",
+    "mainProtein": "storfe",
+    "minutes": 40,
+    "servings": 3,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.058",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.062",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.172",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.124",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "01.015",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.004",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 2,
+        "unit": "ts"
+      },
+      {
+        "foodId": "12.111",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Kok potetene møre i lettsaltet vann.",
+      "Brun indrefileten i smør på alle sider og stek den videre i ovnen ved 180 grader i 10 til 12 minutter.",
+      "Stek sopp og sjalottløk i samme panne sammen med timian.",
+      "Hell i kraft og fløte og kok til en jevn saus.",
+      "Skjær kjøttet i skiver og server med potetene og soppsausen."
+    ]
+  },
+  {
+    "id": "thai-biffsalat-med-lime-og-mynte",
+    "title": "Thai biffsalat med lime og mynte",
+    "category": "middag",
+    "mainProtein": "storfe",
+    "minutes": 25,
+    "servings": 3,
+    "tags": [
+      "rask",
+      "uten gluten"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.056",
+        "qty": 550,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.010",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.069",
+        "qty": 3,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.113",
+        "qty": 3,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.259",
+        "qty": 1,
+        "unit": "klype"
+      },
+      {
+        "foodId": "06.121",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.603",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "x.004",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.115",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "09.002",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "05.306",
+        "qty": 2.5,
+        "unit": "dl"
+      }
+    ],
+    "steps": [
+      "Kok jasminrisen etter anvisningen på pakken.",
+      "Stek flatbiffen i en sveitsende varm panne i 2 til 3 minutter på hver side og la den hvile.",
+      "Bland presset lime, fiskesaus, sukker og finhakket chili til dressing.",
+      "Skjær agurk, tomat og vårløk i biter og bland med urtene.",
+      "Skjær kjøttet i tynne skiver, vend det i dressingen og server med salaten og risen."
+    ]
+  },
+  {
+    "id": "biffgryte-med-rotgronnsaker-og-rodvin",
+    "title": "Biffgryte med rotgrønnsaker og timian",
+    "category": "middag",
+    "mainProtein": "storfe",
+    "minutes": 150,
+    "servings": 4,
+    "tags": [
+      "langkok",
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.476",
+        "qty": 800,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.036",
+        "qty": 4,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.041",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.080",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.172",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.177",
+        "qty": 2,
+        "unit": "klype"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.004",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 2,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Brun kjøttet i olje i en stor gryte og ta det ut.",
+      "Stek løk og tomatpuré i gryten i et par minutter.",
+      "Ha kjøttet tilbake med kraft, timian og laurbærblad, og la det småkoke i 1,5 time.",
+      "Tilsett gulrot, kålrot og potet i biter og kok i 40 minutter til alt er mørt.",
+      "Smak til med salt og server varmt."
+    ]
+  },
+  {
+    "id": "hakkebiff-med-lok-og-lottesaus",
+    "title": "Hakkebiff med løk og brun saus",
+    "category": "middag",
+    "mainProtein": "storfe",
+    "minutes": 35,
+    "servings": 4,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.397",
+        "qty": 800,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "05.010",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 4,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.004",
+        "qty": 900,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.027",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 2,
+        "unit": "ts"
+      },
+      {
+        "foodId": "12.111",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "01.015",
+        "qty": 0.5,
+        "unit": "dl"
+      }
+    ],
+    "steps": [
+      "Bland kjøttdeig, salt og pepper og form fire biffer.",
+      "Kok potetene og erter hver for seg.",
+      "Stek biffene i smør i 4 til 5 minutter på hver side og ta dem ut.",
+      "Stek løkringer myke i pannen, strø over mel og hell i kraft og fløte under omrøring.",
+      "Kok saucen i 5 minutter og server over biffene med poteter og erter."
+    ]
+  },
+  {
+    "id": "ovnsstekt-morbrad-med-remuladepoteter",
+    "title": "Ovnsstekt mørbrad med remuladepoteter",
+    "category": "middag",
+    "mainProtein": "storfe",
+    "minutes": 50,
+    "servings": 4,
+    "tags": [
+      "ovn"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.064",
+        "qty": 800,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.004",
+        "qty": 800,
+        "unit": "g"
+      },
+      {
+        "foodId": "08.013",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "12.008",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 2,
+        "unit": "ts"
+      },
+      {
+        "foodId": "12.111",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.076",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.050",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.113",
+        "qty": 2,
+        "unit": "stk"
+      }
+    ],
+    "steps": [
+      "Gni mørbraden inn med sennep, salt og pepper.",
+      "Brun den i olje på alle sider og stek videre ved 160 grader til kjernetemperaturen er 56 grader, ca. 20 minutter.",
+      "Kok potetene, og kutt dem i biter.",
+      "Bland remulade, hakket sylteagurk, vårløk og persille og vend det med potetene.",
+      "La kjøttet hvile 10 minutter og skjær det i skiver før servering."
+    ]
+  },
+  {
+    "id": "svinefilet-med-aeblesaus-og-kal",
+    "title": "Svinefilet med eplesaus og stekt grønnkål",
+    "category": "middag",
+    "mainProtein": "svin",
+    "minutes": 35,
+    "servings": 3,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.209",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.758",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.035",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.008",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.004",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 2,
+        "unit": "ts"
+      },
+      {
+        "foodId": "12.111",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Kok potetene møre i lettsaltet vann.",
+      "Krydre svinefileten og brun den i smør, og stek videre i ovnen ved 180 grader i 12 til 15 minutter.",
+      "Stek eple i skiver og løk i samme panne, tilsett sennep og kraft og la det koke inn til saus.",
+      "Stek grønnkålen i litt smør i 3 minutter.",
+      "Skjær kjøttet i skiver og server med saus, kål og poteter."
+    ]
+  },
+  {
+    "id": "svinefilet-i-bacon-med-pesto-og-pasta",
+    "title": "Baconsvøpt svinefilet med pestopasta",
+    "category": "middag",
+    "mainProtein": "svin",
+    "minutes": 40,
+    "servings": 3,
+    "tags": [
+      "ovn"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.086",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "foodId": "x.008",
+        "qty": 8,
+        "unit": "skive"
+      },
+      {
+        "foodId": "05.016",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.144",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.752",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "01.200",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "12.111",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.100",
+        "qty": 50,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Krydre svinefileten og surr baconskivene rundt.",
+      "Stek i ovnen ved 200 grader i 20 til 25 minutter og la den hvile.",
+      "Kok pastaen og bland den med pesto, halverte cherrytomater, ruccola og revet parmesan.",
+      "Skjær kjøttet i tykke skiver og server over pastaen."
+    ]
+  },
+  {
+    "id": "koreansk-svinefilet-med-gochujang",
+    "title": "Koreansk svinefilet med gochujang og ris",
+    "category": "middag",
+    "mainProtein": "svin",
+    "minutes": 30,
+    "servings": 3,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.209",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "foodId": "x.005",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "09.003",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "05.147",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 3,
+        "unit": "fedd"
+      },
+      {
+        "foodId": "05.212",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.018",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.113",
+        "qty": 3,
+        "unit": "stk"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Skjær svinefileten i tynne skiver og vend dem i gochujang, soya, honning og hvitløk.",
+      "Kok risen etter anvisningen på pakken.",
+      "Damp eller kok brokkoli i 3 minutter.",
+      "Stek kjøttet raskt i olje på høy varme i 4 til 5 minutter.",
+      "Server over ris med brokkoli, sesamfrø og vårløk."
+    ]
+  },
+  {
+    "id": "nakkekoteletter-med-sennepskrem-og-rodkal",
+    "title": "Nakkekoteletter med sennepskrem og rødkål",
+    "category": "middag",
+    "mainProtein": "svin",
+    "minutes": 40,
+    "servings": 4,
+    "tags": [],
+    "ingredients": [
+      {
+        "foodId": "03.083",
+        "qty": 4,
+        "unit": "stk"
+      },
+      {
+        "foodId": "12.008",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "01.015",
+        "qty": 1.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.093",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.758",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "12.027",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.004",
+        "qty": 800,
+        "unit": "g"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 2,
+        "unit": "ts"
+      },
+      {
+        "foodId": "12.111",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Kok potetene møre.",
+      "Skjær rødkål og eple tynt og la det trekke i eddik og salt i en kjele på lav varme i 25 minutter.",
+      "Stek koteletter i smør i 5 minutter på hver side.",
+      "Ta kotelettene opp og rør fløte og sennep inn i pannen til en saus.",
+      "Server koteletter med saus, rødkål og poteter."
+    ]
+  },
+  {
+    "id": "svineschnitzel-med-sitron-og-rodbeter",
+    "title": "Svineschnitzel med sitron og ovnsbakte rødbeter",
+    "category": "middag",
+    "mainProtein": "svin",
+    "minutes": 45,
+    "servings": 3,
+    "tags": [
+      "ovn"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.208",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "foodId": "02.001",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "05.010",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.550",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.057",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.100",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 2,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Del rødbetene i båter, vend dem i olje og salt og stek dem ved 200 grader i 35 minutter.",
+      "Pisk eggene på en dyp tallerken og ha mel på en annen.",
+      "Vend schnitzlene først i mel og så i egg.",
+      "Stek dem gyllene i smør i 3 minutter på hver side.",
+      "Server med sitronbåter, rødbeter og ruccola."
+    ]
+  },
+  {
+    "id": "stekt-lammekotelett-med-rosmarin-og-hvitlok",
+    "title": "Lammekoteletter med rosmarin og hvitløkspoteter",
+    "category": "middag",
+    "mainProtein": "lam",
+    "minutes": 40,
+    "servings": 3,
+    "tags": [
+      "ovn"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.266",
+        "qty": 10,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.169",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 4,
+        "unit": "fedd"
+      },
+      {
+        "foodId": "06.004",
+        "qty": 800,
+        "unit": "g"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "08.005",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 2,
+        "unit": "ts"
+      },
+      {
+        "foodId": "12.111",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.050",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.018",
+        "qty": 300,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Del potetene i båter og stek dem ved 220 grader med olje, hvitløk, salt og halvparten av rosmarinen i 30 minutter.",
+      "Gni koteletter med salt, pepper og resten av rosmarinen.",
+      "Stek dem i smør i 3 minutter på hver side for rosa kjøtt.",
+      "Kok brokkoli i 3 minutter.",
+      "Server koteletter med poteter, brokkoli og hakket persille."
+    ]
+  },
+  {
+    "id": "lammefilet-med-feta-og-sitron-og-bulgur",
+    "title": "Lammefilet med feta, sitron og bulgur",
+    "category": "middag",
+    "mainProtein": "lam",
+    "minutes": 35,
+    "servings": 3,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.212",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "foodId": "05.233",
+        "qty": 2.5,
+        "unit": "dl"
+      },
+      {
+        "foodId": "01.188",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.550",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.010",
+        "qty": 0.5,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.069",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.163",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.259",
+        "qty": 1,
+        "unit": "klype"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Kok bulgur etter anvisningen og la den avkjøles litt.",
+      "Gni lammefileten med oregano, salt og olje, og stek den i 3 til 4 minutter på hver side.",
+      "Hakk agurk og tomat og bland med bulguren, sitronsaft og mynte.",
+      "La kjøttet hvile og skjær det i skiver.",
+      "Server over bulguren med smuldret feta."
+    ]
+  },
+  {
+    "id": "lammegryte-med-kikerter-og-tomat",
+    "title": "Lammegryte med kikerter og tomat",
+    "category": "middag",
+    "mainProtein": "lam",
+    "minutes": 120,
+    "servings": 4,
+    "tags": [
+      "langkok",
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.215",
+        "qty": 800,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 3,
+        "unit": "fedd"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.128",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.266",
+        "qty": 2,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.156",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "05.305",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 2,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Skjær lammet i terninger og brun dem i olje i en gryte.",
+      "Tilsett hakket løk og hvitløk og stek i 3 minutter.",
+      "Rør inn krydder, hakkede tomater og kraft og kok under lokk i 75 minutter.",
+      "Tilsett kikertene de siste 15 minuttene.",
+      "Kok basmatiris og server ved siden av."
+    ]
+  },
+  {
+    "id": "lammelar-i-ovn-med-hvitlok-og-potet",
+    "title": "Lammelår i ovn med hvitløk og rosmarin",
+    "category": "middag",
+    "mainProtein": "lam",
+    "minutes": 150,
+    "servings": 4,
+    "tags": [
+      "ovn",
+      "langkok"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.014",
+        "qty": 1200,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 5,
+        "unit": "fedd"
+      },
+      {
+        "foodId": "06.169",
+        "qty": 2,
+        "unit": "ts"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.004",
+        "qty": 900,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.036",
+        "qty": 4,
+        "unit": "stk"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 2,
+        "unit": "ts"
+      },
+      {
+        "foodId": "12.111",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.550",
+        "qty": 1,
+        "unit": "stk"
+      }
+    ],
+    "steps": [
+      "Stikk små hull i lammelåret og press inn hvitløksbiter og rosmarin.",
+      "Gni kjøttet med olje, salt, pepper og sitronsaft.",
+      "Legg poteter og gulrot i en form, plasser kjøttet på toppen og hell kraft rundt.",
+      "Stek ved 160 grader i 2 timer til kjernetemperaturen er 70 grader.",
+      "La kjøttet hvile 15 minutter før du skjærer det."
+    ]
+  },
+  {
+    "id": "lammekjottdeig-gryte-med-aubergine",
+    "title": "Lammekjøttdeig med aubergine og tomat",
+    "category": "middag",
+    "mainProtein": "lam",
+    "minutes": 45,
+    "servings": 4,
+    "tags": [
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.479",
+        "qty": 800,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.015",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 3,
+        "unit": "fedd"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.156",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.163",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "05.016",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "01.200",
+        "qty": 4,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 2,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Skjær aubergine i terninger og stek dem i olje til de er myke.",
+      "Brun lammekjøttdeigen sammen med løk og hvitløk.",
+      "Tilsett aubergine, tomater, kanel, oregano og salt og la det småkoke i 20 minutter.",
+      "Kok pastaen.",
+      "Bland pasta og saus og dryss over parmesan."
+    ]
+  },
+  {
+    "id": "lammeflatbiff-med-kikertsalat",
+    "title": "Lammeflatbiff med kikertsalat og tzatziki",
+    "category": "middag",
+    "mainProtein": "lam",
+    "minutes": 30,
+    "servings": 3,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.211",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.128",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.069",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.010",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 0.5,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.673",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.266",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.550",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 1,
+        "unit": "ts"
+      }
+    ],
+    "steps": [
+      "Gni lammeflatbiffen med spisskummen og salt.",
+      "Stek den i olje i 3 til 4 minutter på hver side og la den hvile.",
+      "Bland kikerter, hakket tomat, agurk, løk og sitronsaft til salat.",
+      "Skjær kjøttet i skiver.",
+      "Server med salaten og tzatziki."
+    ]
+  },
+  {
+    "id": "ribbe-med-rodkal-og-poteter",
+    "title": "Ribbe med rødkål og poteter",
+    "category": "middag",
+    "mainProtein": "svin",
+    "minutes": 150,
+    "servings": 4,
+    "tags": [
+      "ovn",
+      "langkok"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.090",
+        "qty": 900,
+        "unit": "g"
+      },
+      {
+        "foodId": "12.022",
+        "qty": 2,
+        "unit": "ts"
+      },
+      {
+        "foodId": "12.111",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.004",
+        "qty": 900,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.093",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "foodId": "12.027",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "09.002",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "12.004",
+        "qty": 2,
+        "unit": "dl"
+      },
+      {
+        "foodId": "06.036",
+        "qty": 2,
+        "unit": "stk"
+      }
+    ],
+    "steps": [
+      "Gni ribba med salt og pepper og legg den i en form med kraft.",
+      "Stek ved 160 grader i 2 timer og skru opp til 225 grader de siste 15 minuttene for sprø svor.",
+      "Skjær kål tynt og kok den med eddik og sukker i 40 minutter.",
+      "Kok potetene og gulrot.",
+      "Server alt sammen med stekesaften."
+    ]
+  },
+  {
+    "id": "storfe-og-nudler-med-hoisin",
+    "title": "Storfestrimler med hoisin og eggnudler",
+    "category": "middag",
+    "mainProtein": "storfe",
+    "minutes": 25,
+    "servings": 3,
+    "tags": [
+      "rask"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.476",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "foodId": "05.330",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "foodId": "10.197",
+        "qty": 3,
+        "unit": "ss"
+      },
+      {
+        "foodId": "10.126",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.018",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.048",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.108",
+        "qty": 1,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 2,
+        "unit": "fedd"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.113",
+        "qty": 2,
+        "unit": "stk"
+      }
+    ],
+    "steps": [
+      "Kok nudlene etter anvisningen og skyll dem.",
+      "Stek kjøttstrimlene i olje på høy varme i 3 minutter.",
+      "Tilsett brokkoli, paprika, ingefær og hvitløk og wok i 3 minutter.",
+      "Hell i hoisinsaus og soya og vend inn nudlene.",
+      "Dryss over vårløk og server."
+    ]
+  },
+  {
+    "id": "chili-con-carne-med-bonner-og-ris",
+    "title": "Chili con carne med røde bønner og ris",
+    "category": "middag",
+    "mainProtein": "storfe",
+    "minutes": 60,
+    "servings": 4,
+    "tags": [
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "foodId": "03.397",
+        "qty": 700,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.042",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "foodId": "06.038",
+        "qty": 3,
+        "unit": "fedd"
+      },
+      {
+        "foodId": "06.070",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "foodId": "06.133",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "foodId": "x.009",
+        "qty": 2,
+        "unit": "ss"
+      },
+      {
+        "foodId": "06.152",
+        "qty": 1,
+        "unit": "ts"
+      },
+      {
+        "foodId": "06.736",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "05.212",
+        "qty": 3,
+        "unit": "dl"
+      },
+      {
+        "foodId": "01.011",
+        "qty": 1,
+        "unit": "dl"
+      },
+      {
+        "foodId": "08.019",
+        "qty": 1,
+        "unit": "ss"
+      }
+    ],
+    "steps": [
+      "Stek løk og hvitløk myke i olje, tilsett kjøttdeigen og brun den godt.",
+      "Rør inn tacokrydder og chilipulver.",
+      "Hell i hakkede tomater, kidneybønner og mais og la det småkoke i 30 minutter.",
+      "Kok risen.",
+      "Server chilien over ris med en klatt yoghurt."
+    ]
+  }
+]
