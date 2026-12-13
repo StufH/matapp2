@@ -1,0 +1,45 @@
+[
+  {
+    "id": "kylling-med-ris-og-brokkoli",
+    "title": "Hvitløkskylling med ris og brokkoli",
+    "category": "middag",
+    "mainProtein": "kylling",
+    "minutes": 25,
+    "servings": 2,
+    "tags": ["rask", "meal prep"],
+    "ingredients": [
+      { "foodId": "03.205", "qty": 400, "unit": "g", "note": "i biter" },
+      { "foodId": "05.212", "qty": 1.5, "unit": "dl" },
+      { "foodId": "06.018", "qty": 300, "unit": "g", "note": "i buketter" },
+      { "foodId": "06.038", "qty": 3, "unit": "fedd", "note": "finhakket" },
+      { "foodId": "10.126", "qty": 2, "unit": "ss" },
+      { "foodId": "08.019", "qty": 1, "unit": "ss" }
+    ],
+    "steps": [
+      "Kok risen etter anvisningen på pakken.",
+      "Stek kyllingbitene i olivenolje på høy varme i 6–8 minutter til de er gjennomstekt.",
+      "Tilsett hvitløk og brokkoli, og stek videre i 3 minutter.",
+      "Hell over soyasaus, rør rundt og server med risen."
+    ]
+  },
+  {
+    "id": "skyr-bowl-med-blabaer-og-havre",
+    "title": "Skyr-bowl med blåbær og havre",
+    "category": "frokost",
+    "mainProtein": "meieri",
+    "minutes": 5,
+    "servings": 1,
+    "tags": ["rask", "uten koking"],
+    "ingredients": [
+      { "foodId": "x.001", "qty": 2, "unit": "dl" },
+      { "foodId": "05.003", "qty": 0.5, "unit": "dl" },
+      { "foodId": "06.502", "qty": 1, "unit": "dl" },
+      { "foodId": "05.380", "qty": 1, "unit": "ss" },
+      { "foodId": "09.003", "qty": 1, "unit": "ts" }
+    ],
+    "steps": [
+      "Ha skyr i en skål.",
+      "Strø over havregryn, blåbær og chiafrø, og drypp over honning."
+    ]
+  }
+]
