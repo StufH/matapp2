@@ -19,9 +19,10 @@ export async function saveOwnRecipe(r: Recipe): Promise<void> {
 }
 
 export async function deleteOwnRecipe(id: string): Promise<{ removedMeals: number }> {
-  return db.transaction('rw', db.ownRecipes, db.plannedMeals, async () => {
+  return db.transaction('rw', db.ownRecipes, db.plannedMeals, db.photos, async () => {
     const removedMeals = await db.plannedMeals.filter((m) => m.recipeId === id).delete()
     await db.ownRecipes.delete(id)
+    await db.photos.delete(id)
     return { removedMeals }
   })
 }
@@ -35,9 +36,14 @@ export async function commitSwap(args: {
   mealId?: string
 }): Promise<Recipe> {
   const next = applySwap(args.recipe, args.index, args.toFoodId, args.grams)
-  await db.transaction('rw', db.ownRecipes, db.plannedMeals, async () => {
+  await db.transaction('rw', db.ownRecipes, db.plannedMeals, db.photos, async () => {
     await saveOwnRecipe(next)
     if (args.mealId) await db.plannedMeals.update(args.mealId, { recipeId: next.id })
+    // En ny egen versjon arver bildet fra originalen.
+    if (next.id !== args.recipe.id) {
+      const photo = await db.photos.get(args.recipe.id)
+      if (photo) await db.photos.put({ recipeId: next.id, blob: photo.blob })
+    }
   })
   return next
 }

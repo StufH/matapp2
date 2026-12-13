@@ -5,6 +5,8 @@ import { recipeNutrition } from '../core/nutrition'
 import type { Nutrients, Recipe } from '../core/types'
 import { foods } from '../data/foods'
 import { allRecipes, getRecipe } from '../db/recipes-repo'
+import { useEffect, useState } from 'react'
+import { getPhoto, photoIds } from '../db/photos-repo'
 
 export function useSettings(): Settings | undefined {
   return useLiveQuery(getSettings, [])
@@ -30,4 +32,25 @@ export function perServing(recipe: Recipe): Nutrients {
     perServingCache.set(recipe, n)
   }
   return n
+}
+
+/** Id-ene til oppskrifter som har eget bilde. Ett oppslag for hele listen. */
+export function usePhotoIds(): Set<string> | undefined {
+  return useLiveQuery(photoIds, [])
+}
+
+/** Object-URL til bildet, eller undefined. URL-en frigis når komponenten forsvinner. */
+export function usePhotoUrl(recipeId: string): string | undefined {
+  const blob = useLiveQuery(async () => (await getPhoto(recipeId)) ?? null, [recipeId])
+  const [url, setUrl] = useState<string | undefined>()
+  useEffect(() => {
+    if (!blob) {
+      setUrl(undefined)
+      return
+    }
+    const u = URL.createObjectURL(blob)
+    setUrl(u)
+    return () => URL.revokeObjectURL(u)
+  }, [blob])
+  return url
 }

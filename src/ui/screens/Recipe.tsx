@@ -1,5 +1,5 @@
 import { useLiveQuery } from 'dexie-react-hooks'
-import { useEffect, useState, type ReactNode } from 'react'
+import { useEffect, useId, useState, type ReactNode } from 'react'
 import { formatDayLabel, weekStart } from '../../core/dates'
 import { formatAmount, scaleIngredient } from '../../core/format'
 import { scaleNutrients } from '../../core/nutrition'
@@ -8,13 +8,15 @@ import { CATEGORY_LABEL } from '../../core/recipe-rules'
 import type { PlannedMeal, Recipe } from '../../core/types'
 import { db } from '../../db/db'
 import { removeMeal, updateMeal } from '../../db/plan-repo'
+import { removePhoto, setPhoto } from '../../db/photos-repo'
 import { deleteOwnRecipe } from '../../db/recipes-repo'
 import { foods } from '../../data/foods'
 import { NutritionRow } from '../components/NutritionRow'
 import { Stepper } from '../components/Stepper'
 import { Swatch } from '../components/Swatch'
 import { SwapSheet } from '../components/SwapSheet'
-import { perServing, useRecipe } from '../hooks'
+import { perServing, usePhotoUrl, useRecipe } from '../hooks'
+import { downscaleImage } from '../image'
 import { navigate, toHash, useRoute } from '../router'
 
 function BackLink() {
@@ -57,6 +59,7 @@ export function RecipeView({
   mealId?: string
 }) {
   const [swapIndex, setSwapIndex] = useState<number | null>(null)
+  const photoUrl = usePhotoUrl(recipe.id)
   const [local, setLocal] = useState(recipe.servings)
   useEffect(() => setLocal(recipe.servings), [recipe.id, recipe.servings])
   const portions: PortionControl = controlled ?? { value: local, onChange: setLocal, label: 'Porsjoner', step: 0.5, min: 0.5, max: 24 }
@@ -65,8 +68,9 @@ export function RecipeView({
 
   return (
     <article className="recipe">
+      {photoUrl ? <img className="recipe-photo" src={photoUrl} alt={`Bilde av ${recipe.title}`} /> : null}
       <div className="recipe-hero">
-        <Swatch mainProtein={recipe.mainProtein} size={72} />
+        {photoUrl ? null : <Swatch mainProtein={recipe.mainProtein} size={72} />}
         <div>
           <h1>{recipe.title}</h1>
           <p className="recipe-meta">
@@ -127,6 +131,8 @@ export function RecipeView({
         </ol>
       </section>
 
+      <PhotoControls recipeId={recipe.id} hasPhoto={Boolean(photoUrl)} />
+
       {recipe.source === 'egen' ? <OwnActions recipe={recipe} mealId={mealId} /> : null}
 
       {swapIndex != null ? (
@@ -154,6 +160,44 @@ export function RecipeView({
         </p>
       ) : null}
     </article>
+  )
+}
+
+function PhotoControls({ recipeId, hasPhoto }: { recipeId: string; hasPhoto: boolean }) {
+  const [state, setState] = useState<'idle' | 'busy' | 'error'>('idle')
+  const inputId = useId()
+  async function onFile(file: File | undefined) {
+    if (!file) return
+    setState('busy')
+    try {
+      await setPhoto(recipeId, await downscaleImage(file))
+      setState('idle')
+    } catch {
+      setState('error')
+    }
+  }
+  return (
+    <section className="photo-controls" aria-label="Bilde">
+      <input
+        id={inputId}
+        className="sr-only"
+        type="file"
+        accept="image/*"
+        onChange={(e) => {
+          onFile(e.target.files?.[0])
+          e.target.value = ''
+        }}
+      />
+      <label htmlFor={inputId} className="btn" aria-disabled={state === 'busy'}>
+        {state === 'busy' ? 'Lagrer bildet …' : hasPhoto ? 'Bytt bilde' : 'Legg til bilde'}
+      </label>
+      {hasPhoto ? (
+        <button type="button" className="btn btn-quiet danger-text" onClick={() => removePhoto(recipeId)}>
+          Fjern bilde
+        </button>
+      ) : null}
+      {state === 'error' ? <p className="field-error">Bildet kunne ikke leses. Prøv et annet bilde.</p> : null}
+    </section>
   )
 }
 

@@ -8,7 +8,7 @@ import { clearDayOverride, removeMeal, setDayOverride } from '../../db/plan-repo
 import { toHash } from '../router'
 import { ProteinBar } from './ProteinBar'
 import { SlotEditor } from './SlotEditor'
-import { Swatch } from './Swatch'
+import { RecipeThumb } from './RecipeThumb'
 
 interface Props {
   date: string
@@ -18,10 +18,10 @@ interface Props {
   recipesById: Map<string, Recipe>
   settings: Settings
   isToday: boolean
-  photoUrl?: (recipeId: string) => string | undefined
+  photoIds?: Set<string>
 }
 
-function MealRow({ meal, recipe, photoUrl }: { meal: PlannedMeal; recipe?: Recipe; photoUrl?: string }) {
+function MealRow({ meal, recipe, hasPhoto }: { meal: PlannedMeal; recipe?: Recipe; hasPhoto?: boolean }) {
   if (!recipe) {
     return (
       <div className="meal-row missing">
@@ -35,14 +35,14 @@ function MealRow({ meal, recipe, photoUrl }: { meal: PlannedMeal; recipe?: Recip
   const mine = mealMyNutrients(meal, recipe, foods)
   return (
     <a className="meal-row" href={toHash({ name: 'oppskrift', params: { id: recipe.id }, query: { meal: meal.id } })}>
-      <Swatch mainProtein={recipe.mainProtein} size={36} photoUrl={photoUrl} />
+      <RecipeThumb recipeId={recipe.id} mainProtein={recipe.mainProtein} size={36} hasPhoto={hasPhoto} />
       <span className="meal-title">{recipe.title}</span>
       <span className="meal-protein num">{formatNumber(mine.protein, 0)} g</span>
     </a>
   )
 }
 
-export function DayCard({ date, slots, hasOverride, meals, recipesById, settings, isToday, photoUrl }: Props) {
+export function DayCard({ date, slots, hasOverride, meals, recipesById, settings, isToday, photoIds }: Props) {
   const [editing, setEditing] = useState(false)
   const { nutrients } = dayTotals(date, meals, recipesById, foods)
   const progress = goalProgress(nutrients, settings)
@@ -67,7 +67,7 @@ export function DayCard({ date, slots, hasOverride, meals, recipesById, settings
               <span className="slot-label">{slot.name}</span>
               <div className="slot-meals">
                 {here.map((m) => (
-                  <MealRow key={m.id} meal={m} recipe={recipesById.get(m.recipeId)} photoUrl={photoUrl?.(m.recipeId)} />
+                  <MealRow key={m.id} meal={m} recipe={recipesById.get(m.recipeId)} hasPhoto={photoIds?.has(m.recipeId)} />
                 ))}
                 {here.length === 0 ? (
                   <a className="add-meal" href={toHash({ name: 'bibliotek', query: { date, slot: slot.id } })} aria-label={`Legg til ${slot.name.toLowerCase()} ${formatDayLabel(date)}`}>
@@ -83,7 +83,7 @@ export function DayCard({ date, slots, hasOverride, meals, recipesById, settings
             <span className="slot-label">Andre</span>
             <div className="slot-meals">
               {orphans.map((m) => (
-                <MealRow key={m.id} meal={m} recipe={recipesById.get(m.recipeId)} photoUrl={photoUrl?.(m.recipeId)} />
+                <MealRow key={m.id} meal={m} recipe={recipesById.get(m.recipeId)} hasPhoto={photoIds?.has(m.recipeId)} />
               ))}
             </div>
           </li>

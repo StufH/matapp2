@@ -5,7 +5,7 @@ import type { Recipe } from '../../core/types'
 import { foods } from '../../data/foods'
 import { RecipeCard } from '../components/RecipeCard'
 import { ScreenHead } from '../components/ScreenHead'
-import { perServing, useAllRecipes } from '../hooks'
+import { perServing, useAllRecipes, usePhotoIds } from '../hooks'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { formatDayLabel, weekStart } from '../../core/dates'
 import { formatNumber } from '../../core/numbers'
@@ -28,11 +28,11 @@ export interface LibraryPickerProps {
   head?: ReactNode
   intro?: ReactNode
   order?: (recipes: Recipe[]) => Recipe[]
-  photoUrl?: (recipe: Recipe) => string | undefined
 }
 
-export function LibraryList({ onPick, initialFilter, title = 'Bibliotek', sub, head, intro, order, photoUrl }: LibraryPickerProps) {
+export function LibraryList({ onPick, initialFilter, title = 'Bibliotek', sub, head, intro, order }: LibraryPickerProps) {
   const recipes = useAllRecipes()
+  const photos = usePhotoIds()
   const [filter, setFilterState] = useState<RecipeFilter>(initialFilter ?? remembered)
   const setFilter = (f: RecipeFilter) => {
     setFilterState(f)
@@ -97,7 +97,7 @@ export function LibraryList({ onPick, initialFilter, title = 'Bibliotek', sub, h
               <RecipeCard
                 recipe={r}
                 perServing={perServing(r)}
-                photoUrl={photoUrl?.(r)}
+                hasPhoto={photos?.has(r.id)}
                 href={onPick ? undefined : toHash({ name: 'oppskrift', params: { id: r.id } })}
                 onSelect={onPick ? () => onPick(r) : undefined}
               />
@@ -121,6 +121,7 @@ function PickerScreen({ date, slotId }: { date: string; slotId: string }) {
   const meals = useLiveQuery(() => mealsForWeek(ws), [ws])
   const override = useLiveQuery(async () => (await db.dayOverrides.get(date)) ?? null, [date])
   const recipes = useAllRecipes()
+  const photos = usePhotoIds()
   const [busy, setBusy] = useState(false)
 
   const ready = settings && meals && override !== undefined && recipes
@@ -187,7 +188,7 @@ function PickerScreen({ date, slotId }: { date: string; slotId: string }) {
           <ul className="list recipe-list" aria-label="Forslag">
             {suggestions.map((r) => (
               <li key={r.id}>
-                <RecipeCard recipe={r} perServing={perServing(r)} onSelect={() => pick(r)} />
+                <RecipeCard recipe={r} perServing={perServing(r)} hasPhoto={photos?.has(r.id)} onSelect={() => pick(r)} />
               </li>
             ))}
           </ul>

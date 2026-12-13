@@ -5,7 +5,7 @@ import { slotsFor } from '../../core/plan'
 import { mealsForWeek, overridesForWeek } from '../../db/plan-repo'
 import { DayCard } from '../components/DayCard'
 import { ScreenHead } from '../components/ScreenHead'
-import { useAllRecipes, useSettings } from '../hooks'
+import { useAllRecipes, usePhotoIds, useSettings } from '../hooks'
 import { navigate, useRoute } from '../router'
 
 export function WeekScreen() {
@@ -16,6 +16,7 @@ export function WeekScreen() {
   const meals = useLiveQuery(() => mealsForWeek(ws), [ws])
   const overrides = useLiveQuery(() => overridesForWeek(ws), [ws])
   const recipes = useAllRecipes()
+  const photoIds = usePhotoIds()
   const recipesById = useMemo(() => new Map((recipes ?? []).map((r) => [r.id, r])), [recipes])
 
   const go = (key: string) => navigate({ name: 'uke', query: key === weekStart(today) ? {} : { uke: key } })
@@ -62,6 +63,7 @@ export function WeekScreen() {
                 recipesById={recipesById}
                 settings={settings}
                 isToday={date === today}
+                photoIds={photoIds}
               />
             )
           })}

@@ -1,20 +1,20 @@
 import { formatNumber } from '../../core/numbers'
 import { CATEGORY_LABEL } from '../../core/recipe-rules'
 import type { Nutrients, Recipe } from '../../core/types'
-import { Swatch } from './Swatch'
+import { RecipeThumb } from './RecipeThumb'
 
 interface Props {
   recipe: Recipe
   perServing: Nutrients
   href?: string
   onSelect?: () => void
-  photoUrl?: string
+  hasPhoto?: boolean
 }
 
-export function RecipeCard({ recipe, perServing, href, onSelect, photoUrl }: Props) {
+export function RecipeCard({ recipe, perServing, href, onSelect, hasPhoto }: Props) {
   const body = (
     <>
-      <Swatch mainProtein={recipe.mainProtein} photoUrl={photoUrl} />
+      <RecipeThumb recipeId={recipe.id} mainProtein={recipe.mainProtein} hasPhoto={hasPhoto} />
       <span className="rc-main">
         <span className="rc-title">{recipe.title}</span>
         <span className="rc-meta">
