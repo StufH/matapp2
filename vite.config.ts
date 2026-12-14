@@ -6,7 +6,7 @@ import { VitePWA } from 'vite-plugin-pwa'
 const paper = '#f2f4f3'
 
 export default defineConfig({
-  base: '/matapp/',
+  base: '/matapp2/',
   plugins: [
     react(),
     VitePWA({
@@ -17,8 +17,8 @@ export default defineConfig({
         short_name: 'Matapp',
         description: 'Proteinfokusert måltidsplanlegger',
         lang: 'nb',
-        start_url: '/matapp/',
-        scope: '/matapp/',
+        start_url: '/matapp2/',
+        scope: '/matapp2/',
         display: 'standalone',
         background_color: paper,
         theme_color: paper,

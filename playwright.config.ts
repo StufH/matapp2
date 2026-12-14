@@ -6,12 +6,12 @@ export default defineConfig({
   retries: 0,
   reporter: 'list',
   use: {
-    baseURL: 'http://localhost:4173/matapp/',
+    baseURL: 'http://localhost:4173/matapp2/',
     trace: 'off',
   },
   webServer: {
     command: 'npm run build && npx vite preview --port 4173 --strictPort',
-    url: 'http://localhost:4173/matapp/',
+    url: 'http://localhost:4173/matapp2/',
     reuseExistingServer: false,
     timeout: 180_000,
   },

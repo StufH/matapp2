@@ -2,7 +2,7 @@
 
 En personlig måltidsplanlegger med fokus på protein. Den har 500 oppskrifter, et eget proteinmål og porsjoner til hele husstanden. Handlelisten lages fra ukeplanen. Appen har ingen abonnement og ingen server. Alt lagres på telefonen.
 
-Appen ligger på **https://stufh.github.io/matapp/**
+Appen ligger på **https://stufh.github.io/matapp2/**
 
 ## Slik installerer du den på iPhone
 

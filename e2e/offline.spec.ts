@@ -27,8 +27,8 @@ test('manifestet beskriver en installerbar app', async ({ page }) => {
   expect(manifest).toMatchObject({
     name: 'Matapp',
     lang: 'nb',
-    start_url: '/matapp/',
-    scope: '/matapp/',
+    start_url: '/matapp2/',
+    scope: '/matapp2/',
     display: 'standalone',
   })
   const sizes = manifest.icons.map((i: { sizes: string }) => i.sizes)
