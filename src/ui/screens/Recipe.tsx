@@ -4,7 +4,7 @@ import { formatDayLabel, weekStart } from '../../core/dates'
 import { formatAmount, scaleIngredient } from '../../core/format'
 import { scaleNutrients } from '../../core/nutrition'
 import { formatNumber } from '../../core/numbers'
-import { CATEGORY_LABEL } from '../../core/recipe-rules'
+import { CATEGORY_LABEL, MAIN_PROTEIN_LABEL } from '../../core/recipe-rules'
 import type { PlannedMeal, Recipe } from '../../core/types'
 import { db } from '../../db/db'
 import { removeMeal, updateMeal } from '../../db/plan-repo'
@@ -13,7 +13,7 @@ import { deleteOwnRecipe } from '../../db/recipes-repo'
 import { foods } from '../../data/foods'
 import { NutritionRow } from '../components/NutritionRow'
 import { Stepper } from '../components/Stepper'
-import { Swatch } from '../components/Swatch'
+import { ProteinMark } from '../components/RecipeThumb'
 import { SwapSheet } from '../components/SwapSheet'
 import { perServing, usePhotoUrl, useRecipe } from '../hooks'
 import { downscaleImage } from '../image'
@@ -70,10 +70,13 @@ export function RecipeView({
     <article className="recipe">
       {photoUrl ? <img className="recipe-photo" src={photoUrl} alt={`Bilde av ${recipe.title}`} /> : null}
       <div className="recipe-hero">
-        {photoUrl ? null : <Swatch mainProtein={recipe.mainProtein} size={72} />}
         <div>
           <h1>{recipe.title}</h1>
           <p className="recipe-meta">
+            <span className="meta-protein">
+              <ProteinMark mainProtein={recipe.mainProtein} dot />
+              {MAIN_PROTEIN_LABEL[recipe.mainProtein]}
+            </span>
             <span>{CATEGORY_LABEL[recipe.category]}</span>
             <span>{recipe.minutes} min</span>
             {recipe.source === 'egen' ? <span className="rc-own">Min versjon</span> : null}

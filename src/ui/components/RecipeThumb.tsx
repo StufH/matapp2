@@ -1,13 +1,29 @@
+import type { CSSProperties } from 'react'
 import type { MainProtein } from '../../core/types'
 import { usePhotoUrl } from '../hooks'
-import { Swatch } from './Swatch'
+import { PROTEIN_COLOR } from '../protein-style'
 
-function PhotoSwatch({ recipeId, mainProtein, size }: { recipeId: string; mainProtein: MainProtein; size: number }) {
-  const url = usePhotoUrl(recipeId)
-  return <Swatch mainProtein={mainProtein} photoUrl={url} size={size} />
+/** Smal fargestripe (eller prikk) som merker hovedproteinet. */
+export function ProteinMark({ mainProtein, dot }: { mainProtein: MainProtein; dot?: boolean }) {
+  return (
+    <span
+      className={dot ? 'protein-mark dot' : 'protein-mark'}
+      aria-hidden="true"
+      style={{ '--mark': PROTEIN_COLOR[mainProtein] } as CSSProperties}
+    />
+  )
 }
 
-/** Fargekort med ikon, eller eget bilde når oppskriften har det. */
+function PhotoThumb({ recipeId, size }: { recipeId: string; size: number }) {
+  const url = usePhotoUrl(recipeId)
+  return (
+    <span className="thumb" aria-hidden="true" style={{ width: size, height: size }}>
+      {url ? <img src={url} alt="" /> : null}
+    </span>
+  )
+}
+
+/** Eget bilde når oppskriften har det, ellers fargestripen for hovedproteinet. */
 export function RecipeThumb({ recipeId, mainProtein, hasPhoto, size = 48 }: { recipeId: string; mainProtein: MainProtein; hasPhoto?: boolean; size?: number }) {
-  return hasPhoto ? <PhotoSwatch recipeId={recipeId} mainProtein={mainProtein} size={size} /> : <Swatch mainProtein={mainProtein} size={size} />
+  return hasPhoto ? <PhotoThumb recipeId={recipeId} size={size} /> : <ProteinMark mainProtein={mainProtein} />
 }

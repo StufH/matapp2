@@ -1,17 +1,18 @@
 import type { MainProtein } from '../core/types'
 
-export const PROTEIN_STYLE: Record<MainProtein, { emoji: string; color: string }> = {
-  kylling: { emoji: '🍗', color: 'var(--p-kylling)' },
-  kalkun: { emoji: '🦃', color: 'var(--p-kalkun)' },
-  storfe: { emoji: '🥩', color: 'var(--p-storfe)' },
-  svin: { emoji: '🐖', color: 'var(--p-svin)' },
-  lam: { emoji: '🐑', color: 'var(--p-lam)' },
-  laks: { emoji: '🐟', color: 'var(--p-laks)' },
-  hvitfisk: { emoji: '🎣', color: 'var(--p-hvitfisk)' },
-  skalldyr: { emoji: '🦐', color: 'var(--p-skalldyr)' },
-  egg: { emoji: '🥚', color: 'var(--p-egg)' },
-  meieri: { emoji: '🥛', color: 'var(--p-meieri)' },
-  belgvekster: { emoji: '🫘', color: 'var(--p-belgvekster)' },
-  tofu: { emoji: '🌱', color: 'var(--p-tofu)' },
-  blandet: { emoji: '🍽️', color: 'var(--p-blandet)' },
+/** Fargen som merker hovedproteinet (en smal stripe i lister, en prikk på oppskriften). */
+export const PROTEIN_COLOR: Record<MainProtein, string> = {
+  kylling: 'var(--p-kylling)',
+  kalkun: 'var(--p-kalkun)',
+  storfe: 'var(--p-storfe)',
+  svin: 'var(--p-svin)',
+  lam: 'var(--p-lam)',
+  laks: 'var(--p-laks)',
+  hvitfisk: 'var(--p-hvitfisk)',
+  skalldyr: 'var(--p-skalldyr)',
+  egg: 'var(--p-egg)',
+  meieri: 'var(--p-meieri)',
+  belgvekster: 'var(--p-belgvekster)',
+  tofu: 'var(--p-tofu)',
+  blandet: 'var(--p-blandet)',
 }

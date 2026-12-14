@@ -15,12 +15,6 @@ test('appen virker uten nett etter første lasting', async ({ page, context }) =
   await page.getByRole('searchbox', { name: 'Søk i oppskrifter' }).fill('kylling')
   const hits = page.getByRole('list', { name: 'Oppskrifter' }).getByRole('link')
   await expect(hits.first()).toContainText(/kylling/i)
-
-  const fontLoaded = await page.evaluate(async () => {
-    await document.fonts.ready
-    return [...document.fonts].some((f) => f.family.includes('Schibsted') && f.status === 'loaded')
-  })
-  expect(fontLoaded).toBe(true)
 })
 
 test('manifestet beskriver en installerbar app', async ({ page }) => {

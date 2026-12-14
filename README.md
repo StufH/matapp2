@@ -36,4 +36,4 @@ Et push til `main` bygger appen og publiserer den på GitHub Pages (`.github/wor
 
 Næringsdata: Matvaretabellen, Mattilsynet (www.matvaretabellen.no)
 
-Oppskriftene er skrevet for denne appen. Skrifttypen er Schibsted Grotesk (SIL Open Font License).
+Oppskriftene er skrevet for denne appen.

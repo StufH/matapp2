@@ -11,8 +11,9 @@ export function ProteinBar({ protein, goal, kcal, kcalGoal }: Props) {
   const ratio = goal > 0 ? protein / goal : 0
   const pct = Math.min(100, ratio * 100)
   const p = formatNumber(protein, 0)
+  const done = goal > 0 && Math.round(protein) >= goal
   return (
-    <div className="protein-bar">
+    <div className={done ? 'protein-bar done' : 'protein-bar'}>
       <div className="pb-numbers">
         <span className="pb-protein num">
           <strong>{p}</strong> / {formatNumber(goal, 0)} g
@@ -22,7 +23,7 @@ export function ProteinBar({ protein, goal, kcal, kcalGoal }: Props) {
         </span>
       </div>
       <div
-        className={`band${goal > 0 && Math.round(protein) >= goal ? ' done' : ''}${protein <= 0 ? ' empty' : ''}`}
+        className={`band${done ? ' done' : ''}${protein <= 0 ? ' empty' : ''}`}
         role="meter"
         aria-label="Protein mot målet"
         aria-valuemin={0}
